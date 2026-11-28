@@ -1,5 +1,5 @@
 {
- "count": 4,
+ "count": 6,
  "date": "2026-11-27",
  "items": [
   {
@@ -114,6 +114,60 @@
    "title_en": "Lithuania's declaration to stage three in 2 days",
    "title_zh": "立陶宛2天内对台表态连升三级",
    "url": "https://www.toutiao.com/trending/7711688340478672938/"
+  },
+  {
+   "day": "2026-11-27",
+   "evidence": [
+    "Dropped off while hot 热度高时突然消失: peak #4, last ranks #4 → #4 → #4 → #4 → #4 → #4",
+    "Re-check after 10 min 复查: still gone from the list; search link still loads (HTTP 200) at Nov 27, 10:45 AM ET",
+    "Re-check after 1 h 复查: still gone from the list; search link still loads (HTTP 200) at Nov 27, 11:37 AM ET"
+   ],
+   "evidence_strength": "standard",
+   "first_missing_et": "Nov 27, 10:32 AM ET",
+   "first_missing_iso": "2026-11-27T10:32:00-05:00",
+   "first_seen_et": "Nov 27, 9:36 AM ET",
+   "key": "toutiao|妻子出轨生子丈夫选择共同抚养|2026-11-27T10:32:00-05:00",
+   "label": "Dropped off",
+   "label_zh": "已下榜",
+   "last_seen_et": "Nov 27, 10:28 AM ET",
+   "minutes_on_list": 52,
+   "notable": false,
+   "official_line": "No official comment found",
+   "official_line_zh": "未找到官方回应",
+   "peak_rank": 4,
+   "platform": "toutiao",
+   "platform_name": "Toutiao 今日头条",
+   "slug": "toutiao-6b113c8f96aa",
+   "title_en": "The wife is cheating and the husband chooses to raise the child together.",
+   "title_zh": "妻子出轨生子丈夫选择共同抚养",
+   "url": "https://www.toutiao.com/trending/7712754315182293554/"
+  },
+  {
+   "day": "2026-11-27",
+   "evidence": [
+    "Dropped off while hot 热度高时突然消失: peak #6, last ranks #6 → #8 → #8 → #8 → #8 → #8",
+    "Re-check after 10 min 复查: still gone from the list; link check inconclusive at Nov 27, 8:29 PM ET",
+    "Re-check after 1 h 复查: still gone from the list; link check inconclusive at Nov 27, 9:31 PM ET"
+   ],
+   "evidence_strength": "standard",
+   "first_missing_et": "Nov 27, 7:45 PM ET",
+   "first_missing_iso": "2026-11-27T19:45:00-05:00",
+   "first_seen_et": "Nov 27, 6:20 PM ET",
+   "key": "weibo|厉娜这么重要一段话怎么给剪掉了|2026-11-27T19:45:00-05:00",
+   "label": "Dropped off",
+   "label_zh": "已下榜",
+   "last_seen_et": "Nov 27, 7:40 PM ET",
+   "minutes_on_list": 80,
+   "notable": false,
+   "official_line": "No official comment found",
+   "official_line_zh": "未找到官方回应",
+   "peak_rank": 6,
+   "platform": "weibo",
+   "platform_name": "Weibo 微博",
+   "slug": "weibo-9fee2817d35c",
+   "title_en": "Why did you cut off something so important?",
+   "title_zh": "厉娜这么重要一段话怎么给剪掉了",
+   "url": "https://s.weibo.com/weibo?q=%23%E5%8E%89%E5%A8%9C%E8%BF%99%E4%B9%88%E9%87%8D%E8%A6%81%E4%B8%80%E6%AE%B5%E8%AF%9D%E6%80%8E%E4%B9%88%E7%BB%99%E5%89%AA%E6%8E%89%E4%BA%86%23&t=31&band_rank=8"
   }
  ]
 }
