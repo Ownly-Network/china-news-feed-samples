@@ -1,30 +1,52 @@
 {
- "generated_at_et": "2026-11-29 08:24 ET",
+ "generated_at_et": "2026-11-29 10:49 ET",
  "window_hours": 24,
  "label": "dropped off (likely censored when there is hard evidence)",
  "note": "Left a hot list from the top 10 without sliding, early for that list, still gone 1 h later. A signal, not proof. Items with hard evidence are labeled Likely censored; the rest Dropped off.",
- "count": 2,
+ "count": 3,
  "cut": {
-  "flagged": 60,
-  "came back once before": 1,
+  "flagged": 70,
+  "came back once before": 3,
   "gone under 60 min": 4,
-  "not in the top 10 when it left": 18,
+  "not in the top 10 when it left": 21,
   "slid down before leaving": 1,
-  "on the list a normal length of time": 22,
-  "inside the list's normal rotation": 1,
-  "still on another hot list": 5,
-  "left with other flagged topics (batch drop)": 1,
+  "on the list a normal length of time": 27,
+  "inside the list's normal rotation": 0,
+  "still on another hot list": 4,
+  "left with other flagged topics (batch drop)": 2,
   "retitled": 4,
   "topic still on the list": 1,
   "same story as a kept item": 0,
-  "kept": 2
+  "kept": 3
  },
  "items": [
   {
    "platform": "toutiao",
    "platform_name": "Toutiao 今日头条",
+   "title_zh": "园区刺鼻黄水直排河道致鱼虾死亡",
+   "title_en": "The garden stings its nose and yellow water, and it flows straight down the river, killing the shrimp.",
+   "label": "Dropped off",
+   "label_zh": "已下榜",
+   "evidence_strength": "standard",
+   "peak_rank": 7,
+   "first_seen_et": "Nov 29, 4:20 AM ET",
+   "last_seen_et": "Nov 29, 5:05 AM ET",
+   "first_missing_et": "Nov 29, 5:10 AM ET",
+   "minutes_on_list": 45,
+   "url": "https://www.toutiao.com/trending/7713490390565306907/",
+   "official_line": "No official comment found",
+   "official_line_zh": "未找到官方回应",
+   "evidence": [
+    "Dropped off while hot 热度高时突然消失: peak #7, last ranks #10 → #10 → #10 → #9 → #7 → #7",
+    "Re-check after 10 min 复查: still gone from the list; search link still loads (HTTP 200) at Nov 29, 8:36 AM ET",
+    "Re-check after 1 h 复查: still gone from the list; search link still loads (HTTP 200) at Nov 29, 8:37 AM ET"
+   ]
+  },
+  {
+   "platform": "toutiao",
+   "platform_name": "Toutiao 今日头条",
    "title_zh": "特朗普女婿称赞普京为何引乌政客不满",
-   "title_en": "",
+   "title_en": "Trump, son-in-law praises Putin.",
    "label": "Dropped off",
    "label_zh": "已下榜",
    "evidence_strength": "standard",
@@ -37,7 +59,9 @@
    "official_line": "No official comment found",
    "official_line_zh": "未找到官方回应",
    "evidence": [
-    "Dropped off while hot 热度高时突然消失: peak #8, last ranks #17 → #9 → #9 → #9 → #9 → #8"
+    "Dropped off while hot 热度高时突然消失: peak #8, last ranks #17 → #9 → #9 → #9 → #9 → #8",
+    "Re-check after 10 min 复查: still gone from the list; search link still loads (HTTP 200) at Nov 29, 8:37 AM ET",
+    "Re-check after 1 h 复查: still gone from the list; search link still loads (HTTP 200) at Nov 29, 8:53 AM ET"
    ]
   },
   {
