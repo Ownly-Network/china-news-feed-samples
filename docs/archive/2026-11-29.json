@@ -1,0 +1,31 @@
+{
+ "count": 1,
+ "date": "2026-11-29",
+ "items": [
+  {
+   "day": "2026-11-29",
+   "evidence": [
+    "Dropped off while hot 热度高时突然消失: peak #8, last ranks #17 → #9 → #9 → #9 → #9 → #8"
+   ],
+   "evidence_strength": "standard",
+   "first_missing_et": "Nov 29, 6:00 AM ET",
+   "first_missing_iso": "2026-11-29T06:00:00-05:00",
+   "first_seen_et": "Nov 29, 5:15 AM ET",
+   "key": "toutiao|特朗普女婿称赞普京为何引乌政客不满|2026-11-29T06:00:00-05:00",
+   "label": "Dropped off",
+   "label_zh": "已下榜",
+   "last_seen_et": "Nov 29, 5:55 AM ET",
+   "minutes_on_list": 40,
+   "notable": false,
+   "official_line": "No official comment found",
+   "official_line_zh": "未找到官方回应",
+   "peak_rank": 8,
+   "platform": "toutiao",
+   "platform_name": "Toutiao 今日头条",
+   "slug": "toutiao-f69e09c7bb85",
+   "title_en": "",
+   "title_zh": "特朗普女婿称赞普京为何引乌政客不满",
+   "url": "https://www.toutiao.com/trending/7713529404327988777/"
+  }
+ ]
+}

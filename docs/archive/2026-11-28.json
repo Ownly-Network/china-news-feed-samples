@@ -1,5 +1,5 @@
 {
- "count": 2,
+ "count": 3,
  "date": "2026-11-28",
  "items": [
   {
@@ -55,6 +55,38 @@
    "title_en": "Why don't Chinese colleges of higher education have a one-year master's degree?",
    "title_zh": "中国内地高校为什么不搞一年制的授课型硕士？",
    "url": "https://www.zhihu.com/question/1992892918743184729"
+  },
+  {
+   "day": "2026-11-28",
+   "evidence": [
+    "Dropped off while hot 热度高时突然消失: peak #9, last ranks #10 → #9 → #9 → #9 → #10 → #10",
+    "Re-check after 10 min 复查: still gone from the list; search link still loads (HTTP 200) at Nov 28, 9:33 PM ET",
+    "Re-check after 1 h 复查: still gone from the list; search link still loads (HTTP 200) at Nov 28, 9:58 PM ET"
+   ],
+   "evidence_strength": "standard",
+   "first_missing_et": "Nov 28, 8:55 PM ET",
+   "first_missing_iso": "2026-11-28T20:55:00-05:00",
+   "first_seen_et": "Nov 28, 7:38 PM ET",
+   "key": "baidu|丈夫遇害妻子仓促改嫁被怀疑15年|2026-11-28T20:55:00-05:00",
+   "label": "Dropped off",
+   "label_zh": "已下榜",
+   "last_seen_et": "Nov 28, 8:50 PM ET",
+   "minutes_on_list": 73,
+   "notable": false,
+   "official_line": {
+    "published": "2026-11-29 08:49:28",
+    "source": "NetEase News 网易新闻",
+    "title": "涵洞出现男尸 死者妻子仓促改嫁一度被怀疑是情杀帮凶",
+    "url": "https://www.163.com/dy/article/LCSV533O05561G0D.html"
+   },
+   "official_line_zh": null,
+   "peak_rank": 9,
+   "platform": "baidu",
+   "platform_name": "Baidu 百度",
+   "slug": "baidu-5d9e72cbe240",
+   "title_en": "The husband's wife was killed and she's been married for 15 years.",
+   "title_zh": "丈夫遇害妻子仓促改嫁被怀疑15年",
+   "url": "https://www.baidu.com/s?wd=%E4%B8%88%E5%A4%AB%E9%81%87%E5%AE%B3%E5%A6%BB%E5%AD%90%E4%BB%93%E4%BF%83%E6%94%B9%E5%AB%81%E8%A2%AB%E6%80%80%E7%96%9115%E5%B9%B4"
   }
  ]
 }
