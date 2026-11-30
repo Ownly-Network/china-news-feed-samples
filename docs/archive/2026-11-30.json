@@ -1,5 +1,5 @@
 {
- "count": 7,
+ "count": 9,
  "date": "2026-11-30",
  "items": [
   {
@@ -79,8 +79,13 @@
    "last_seen_et": "Nov 30, 5:10 AM ET",
    "minutes_on_list": 65,
    "notable": false,
-   "official_line": "No official comment found",
-   "official_line_zh": "未找到官方回应",
+   "official_line": {
+    "published": "2026-11-30 18:00:00",
+    "source": "Jiemian 界面新闻",
+    "title": "地方新闻精选 | 湖北丹水河污染事件4名嫌犯被抓 “701小孩替人挡灾”事件双方已调解",
+    "url": "https://www.jiemian.com/article/15391808.html"
+   },
+   "official_line_zh": null,
    "peak_rank": 5,
    "platform": "toutiao",
    "platform_name": "Toutiao 今日头条",
@@ -134,10 +139,10 @@
    "minutes_on_list": 70,
    "notable": true,
    "official_line": {
-    "published": "2026-11-30 23:03:03",
-    "source": "Tencent News 腾讯网",
-    "title": "张雪想给员工每人发一瓶茅台酒，单次只能买6箱，需连续41天下单？茅台已与张雪取得联系：每一客户单日每款产品可买10箱",
-    "url": "https://new.qq.com/rain/a/20261130V0GTZN00"
+    "published": "2026-11-30 16:53:01",
+    "source": "Phoenix 凤凰网",
+    "title": "张雪计划给所有员工发茅台并在线求助，茅台回应：我们尽力服务好",
+    "url": "https://news.ifeng.com/c/8yTnjBTEGpg"
    },
    "official_line_zh": null,
    "peak_rank": 2,
@@ -201,6 +206,60 @@
    "title_en": "Can we get in now?",
    "title_zh": "现在入市来得及吗",
    "url": "https://www.toutiao.com/trending/7713917379494809124/"
+  },
+  {
+   "day": "2026-11-30",
+   "evidence": [
+    "Dropped off while hot 热度高时突然消失: peak #8, last ranks #10 → #10 → #10 → #10 → #10 → #10",
+    "Re-check after 10 min 复查: still gone from the list; search link still loads (HTTP 200) at Nov 30, 11:20 AM ET",
+    "Re-check after 1 h 复查: still gone from the list; search link still loads (HTTP 200) at Nov 30, 12:10 PM ET"
+   ],
+   "evidence_strength": "standard",
+   "first_missing_et": "Nov 30, 11:09 AM ET",
+   "first_missing_iso": "2026-11-30T11:09:00-05:00",
+   "first_seen_et": "Nov 30, 8:54 AM ET",
+   "key": "baidu|《两京十五日》幕后的幕后曝光|2026-11-30T11:09:00-05:00",
+   "label": "Dropped off",
+   "label_zh": "已下榜",
+   "last_seen_et": "Nov 30, 11:05 AM ET",
+   "minutes_on_list": 131,
+   "notable": false,
+   "official_line": "No official comment found",
+   "official_line_zh": "未找到官方回应",
+   "peak_rank": 8,
+   "platform": "baidu",
+   "platform_name": "Baidu 百度",
+   "slug": "baidu-daeb2b2e707f",
+   "title_en": "Behind the scenes of the 15th of Beijing.",
+   "title_zh": "《两京十五日》幕后的幕后曝光",
+   "url": "https://www.baidu.com/s?wd=%E3%80%8A%E4%B8%A4%E4%BA%AC%E5%8D%81%E4%BA%94%E6%97%A5%E3%80%8B%E5%B9%95%E5%90%8E%E7%9A%84%E5%B9%95%E5%90%8E%E6%9B%9D%E5%85%89"
+  },
+  {
+   "day": "2026-11-30",
+   "evidence": [
+    "Dropped off while hot 热度高时突然消失: peak #2, last ranks #2 → #2 → #2 → #2 → #2 → #2",
+    "Re-check after 10 min 复查: still gone from the list; search link still loads (HTTP 200) at Nov 30, 11:36 AM ET",
+    "Re-check after 1 h 复查: still gone from the list; search link still loads (HTTP 200) at Nov 30, 12:24 PM ET"
+   ],
+   "evidence_strength": "standard",
+   "first_missing_et": "Nov 30, 11:24 AM ET",
+   "first_missing_iso": "2026-11-30T11:24:00-05:00",
+   "first_seen_et": "Nov 30, 10:46 AM ET",
+   "key": "bilibili|长江存储扩产规模或将翻倍|2026-11-30T11:24:00-05:00",
+   "label": "Dropped off",
+   "label_zh": "已下榜",
+   "last_seen_et": "Nov 30, 11:18 AM ET",
+   "minutes_on_list": 32,
+   "notable": true,
+   "official_line": "No official comment found",
+   "official_line_zh": "未找到官方回应",
+   "peak_rank": 2,
+   "platform": "bilibili",
+   "platform_name": "Bilibili 哔哩哔哩",
+   "slug": "bilibili-ad62086d6af5",
+   "title_en": "The Yangtze storage build-up may double.",
+   "title_zh": "长江存储扩产规模或将翻倍",
+   "url": "https://search.bilibili.com/all?keyword=%E9%95%BF%E6%B1%9F%E5%AD%98%E5%82%A8%E6%89%A9%E4%BA%A7%E8%A7%84%E6%A8%A1%E6%88%96%E5%B0%86%E7%BF%BB%E5%80%8D"
   }
  ]
 }
