@@ -1,5 +1,5 @@
 {
- "count": 6,
+ "count": 7,
  "date": "2026-11-30",
  "items": [
   {
@@ -134,10 +134,10 @@
    "minutes_on_list": 70,
    "notable": true,
    "official_line": {
-    "published": "2026-11-30 16:53:01",
-    "source": "Phoenix 凤凰网",
-    "title": "张雪计划给所有员工发茅台并在线求助，茅台回应：我们尽力服务好",
-    "url": "https://news.ifeng.com/c/8yTnjBTEGpg"
+    "published": "2026-11-30 22:09:39",
+    "source": "Tencent News 腾讯网",
+    "title": "茅台回应张雪采购诉求，表态将全力做好服务，张雪此前发视频称想采购茅台遇渠道限购",
+    "url": "https://new.qq.com/rain/a/20261130V0GGBG00"
    },
    "official_line_zh": null,
    "peak_rank": 2,
@@ -174,6 +174,33 @@
    "title_en": "Launched by China Enterprise 2026, China 500",
    "title_zh": "“2026中国企业500强”发布",
    "url": "https://www.baidu.com/s?wd=%E2%80%9C2026%E4%B8%AD%E5%9B%BD%E4%BC%81%E4%B8%9A500%E5%BC%BA%E2%80%9D%E5%8F%91%E5%B8%83"
+  },
+  {
+   "day": "2026-11-30",
+   "evidence": [
+    "Dropped off while hot 热度高时突然消失: peak #5, last ranks #6 → #6 → #6 → #6 → #6 → #8",
+    "Re-check after 10 min 复查: still gone from the list; search link still loads (HTTP 200) at Nov 30, 9:00 AM ET",
+    "Re-check after 1 h 复查: still gone from the list; search link still loads (HTTP 200) at Nov 30, 9:41 AM ET"
+   ],
+   "evidence_strength": "standard",
+   "first_missing_et": "Nov 30, 8:40 AM ET",
+   "first_missing_iso": "2026-11-30T08:40:00-05:00",
+   "first_seen_et": "Nov 30, 7:15 AM ET",
+   "key": "toutiao|现在入市来得及吗|2026-11-30T08:40:00-05:00",
+   "label": "Dropped off",
+   "label_zh": "已下榜",
+   "last_seen_et": "Nov 30, 8:36 AM ET",
+   "minutes_on_list": 81,
+   "notable": false,
+   "official_line": "No official comment found",
+   "official_line_zh": "未找到官方回应",
+   "peak_rank": 5,
+   "platform": "toutiao",
+   "platform_name": "Toutiao 今日头条",
+   "slug": "toutiao-3229ae30c8c2",
+   "title_en": "Can we get in now?",
+   "title_zh": "现在入市来得及吗",
+   "url": "https://www.toutiao.com/trending/7713917379494809124/"
   }
  ]
 }

@@ -1,23 +1,23 @@
 {
- "generated_at_et": "2026-11-30 09:33 ET",
+ "generated_at_et": "2026-11-30 10:41 ET",
  "window_hours": 24,
  "label": "dropped off (likely censored when there is hard evidence)",
  "note": "Left a hot list from the top 10 without sliding, early for that list, still gone 1 h later. A signal, not proof. Items with hard evidence are labeled Likely censored; the rest Dropped off.",
- "count": 6,
+ "count": 7,
  "cut": {
-  "flagged": 86,
+  "flagged": 88,
   "came back once before": 1,
-  "gone under 60 min": 6,
-  "not in the top 10 when it left": 34,
-  "slid down before leaving": 0,
-  "on the list a normal length of time": 25,
+  "gone under 60 min": 4,
+  "not in the top 10 when it left": 38,
+  "slid down before leaving": 1,
+  "on the list a normal length of time": 22,
   "inside the list's normal rotation": 0,
-  "still on another hot list": 4,
-  "left with other flagged topics (batch drop)": 4,
-  "retitled": 0,
+  "still on another hot list": 3,
+  "left with other flagged topics (batch drop)": 5,
+  "retitled": 1,
   "topic still on the list": 4,
   "same story as a kept item": 2,
-  "kept": 6
+  "kept": 7
  },
  "items": [
   {
@@ -35,10 +35,10 @@
    "minutes_on_list": 70,
    "url": "https://www.toutiao.com/trending/7713273397505163306/",
    "official_line": {
-    "source": "Phoenix 凤凰网",
-    "title": "张雪计划给所有员工发茅台并在线求助，茅台回应：我们尽力服务好",
-    "url": "https://news.ifeng.com/c/8yTnjBTEGpg",
-    "published": "2026-11-30 16:53:01"
+    "source": "Tencent News 腾讯网",
+    "title": "茅台回应张雪采购诉求，表态将全力做好服务，张雪此前发视频称想采购茅台遇渠道限购",
+    "url": "https://new.qq.com/rain/a/20261130V0GGBG00",
+    "published": "2026-11-30 22:09:39"
    },
    "official_line_zh": null,
    "evidence": [
@@ -95,6 +95,28 @@
      "url": "https://www.acbnews.com.au/australianews/20261130-107740.html",
      "published": null
     }
+   ]
+  },
+  {
+   "platform": "toutiao",
+   "platform_name": "Toutiao 今日头条",
+   "title_zh": "现在入市来得及吗",
+   "title_en": "Can we get in now?",
+   "label": "Dropped off",
+   "label_zh": "已下榜",
+   "evidence_strength": "standard",
+   "peak_rank": 5,
+   "first_seen_et": "Nov 30, 7:15 AM ET",
+   "last_seen_et": "Nov 30, 8:36 AM ET",
+   "first_missing_et": "Nov 30, 8:40 AM ET",
+   "minutes_on_list": 81,
+   "url": "https://www.toutiao.com/trending/7713917379494809124/",
+   "official_line": "No official comment found",
+   "official_line_zh": "未找到官方回应",
+   "evidence": [
+    "Dropped off while hot 热度高时突然消失: peak #5, last ranks #6 → #6 → #6 → #6 → #6 → #8",
+    "Re-check after 10 min 复查: still gone from the list; search link still loads (HTTP 200) at Nov 30, 9:00 AM ET",
+    "Re-check after 1 h 复查: still gone from the list; search link still loads (HTTP 200) at Nov 30, 9:41 AM ET"
    ]
   },
   {
