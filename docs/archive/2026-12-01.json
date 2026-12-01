@@ -64,6 +64,18 @@
     },
     {
      "published": null,
+     "source": "Bannedbook 禁闻网",
+     "type": "Still covered elsewhere 其他来源仍有报道",
+     "url": "https://www.bannedbook.org/bnews/bannedvideo/20261202/2386927.html"
+    },
+    {
+     "published": null,
+     "source": "Epoch Times Chinese 大纪元",
+     "type": "Still covered elsewhere 其他来源仍有报道",
+     "url": "https://www.epochtimes.com/b5/26/12/1/n14898855.htm"
+    },
+    {
+     "published": null,
      "source": "FT Chinese FT中文网",
      "type": "Still covered elsewhere 其他来源仍有报道",
      "url": "https://www.ftchinese.com/story/001111342"
@@ -115,6 +127,12 @@
      "source": "NZ Chinese Herald 新西兰中文先驱报",
      "type": "Still covered elsewhere 其他来源仍有报道",
      "url": "https://www.chineseherald.co.nz/news/property/nvidia-reportedly-considers-replacing-board-directors/"
+    },
+    {
+     "published": null,
+     "source": "8world News 8视界",
+     "type": "Still covered elsewhere 其他来源仍有报道",
+     "url": "https://www.8world.com/world/nvidias-huang-insists-he-did-nothing-wrong-in-high-stakes-congress-3357026"
     }
    ],
    "evidence_strength": "standard",

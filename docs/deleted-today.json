@@ -1,23 +1,23 @@
 {
- "generated_at_et": "2026-12-01 10:43 ET",
+ "generated_at_et": "2026-12-01 11:53 ET",
  "window_hours": 24,
  "label": "dropped off (likely censored when there is hard evidence)",
  "note": "Left a hot list from the top 10 without sliding, early for that list, still gone 1 h later. A signal, not proof. Items with hard evidence are labeled Likely censored; the rest Dropped off.",
- "count": 9,
+ "count": 8,
  "cut": {
-  "flagged": 90,
-  "came back once before": 0,
-  "gone under 60 min": 2,
-  "not in the top 10 when it left": 39,
+  "flagged": 93,
+  "came back once before": 1,
+  "gone under 60 min": 1,
+  "not in the top 10 when it left": 41,
   "slid down before leaving": 1,
-  "on the list a normal length of time": 20,
+  "on the list a normal length of time": 21,
   "inside the list's normal rotation": 1,
-  "still on another hot list": 8,
+  "still on another hot list": 9,
   "left with other flagged topics (batch drop)": 6,
   "retitled": 2,
   "topic still on the list": 2,
   "same story as a kept item": 0,
-  "kept": 9
+  "kept": 8
  },
  "items": [
   {
@@ -57,16 +57,22 @@
    "minutes_on_list": 78,
    "url": "https://www.baidu.com/s?wd=%E4%B8%AD%E5%9B%BD%E7%95%99%E5%AD%A6%E7%94%9F%E5%B0%86%E6%97%A5%E6%9C%AC%E5%A5%B3%E5%AD%90%E6%8E%A8%E4%B8%8B%E7%AB%99%E5%8F%B0%E6%92%9E%E6%AD%BB",
    "official_line": {
-    "source": "NetEase News 网易新闻",
-    "title": "中国留学生涉嫌将陌生女性推下站台致死 被当场逮捕",
-    "url": "https://www.163.com/news/article/LD2D4UMQ0001899O.html",
-    "published": "2026-12-01 11:00:52"
+    "source": "Tencent News 腾讯网",
+    "title": "20岁中国男留学生，将19岁女大学生推下站台，致其当场死亡！男子当场被捕，他称“以为只要在日本犯罪，妈妈就会来见我”",
+    "url": "https://new.qq.com/rain/a/20261201A0FIF900",
+    "published": "2026-12-01 22:19:22"
    },
    "official_line_zh": null,
    "evidence": [
     "Dropped off while hot 热度高时突然消失: peak #4, last ranks #7 → #7 → #7 → #7 → #6 → #6",
     "Re-check after 10 min 复查: still gone from the list; search link still loads (HTTP 200) at Dec 1, 6:39 AM ET",
-    "Re-check after 1 h 复查: still gone from the list; search link still loads (HTTP 200) at Dec 1, 6:39 AM ET"
+    "Re-check after 1 h 复查: still gone from the list; search link still loads (HTTP 200) at Dec 1, 6:39 AM ET",
+    {
+     "type": "Still covered elsewhere 其他来源仍有报道",
+     "source": "RFI Chinese 法广",
+     "url": "https://www.rfi.fr/cn/%E4%BA%9A%E6%B4%B2/20261201-%E4%B8%AD%E5%9B%BD%E7%95%99%E5%AD%A6%E7%94%9F%E6%B6%89%E5%AB%8C%E5%B0%8619%E5%B2%81%E6%97%A5%E6%9C%AC%E5%A5%B3%E5%A4%A7%E5%AD%A6%E7%94%9F%E6%8E%A8%E4%B8%8B%E9%93%81%E8%BD%A8%E4%BD%BF%E5%85%B6%E6%AD%BB%E4%BA%A1",
+     "published": null
+    }
    ]
   },
   {
@@ -150,6 +156,18 @@
     },
     {
      "type": "Still covered elsewhere 其他来源仍有报道",
+     "source": "Bannedbook 禁闻网",
+     "url": "https://www.bannedbook.org/bnews/bannedvideo/20261202/2386927.html",
+     "published": null
+    },
+    {
+     "type": "Still covered elsewhere 其他来源仍有报道",
+     "source": "Epoch Times Chinese 大纪元",
+     "url": "https://www.epochtimes.com/b5/26/12/1/n14898855.htm",
+     "published": null
+    },
+    {
+     "type": "Still covered elsewhere 其他来源仍有报道",
      "source": "FT Chinese FT中文网",
      "url": "https://www.ftchinese.com/story/001111342",
      "published": null
@@ -201,6 +219,12 @@
      "source": "NZ Chinese Herald 新西兰中文先驱报",
      "url": "https://www.chineseherald.co.nz/news/property/nvidia-reportedly-considers-replacing-board-directors/",
      "published": null
+    },
+    {
+     "type": "Still covered elsewhere 其他来源仍有报道",
+     "source": "8world News 8视界",
+     "url": "https://www.8world.com/world/nvidias-huang-insists-he-did-nothing-wrong-in-high-stakes-congress-3357026",
+     "published": null
     }
    ]
   },
@@ -251,28 +275,6 @@
     "Dropped off while hot 热度高时突然消失: peak #8, last ranks #8 → #8 → #8 → #8 → #8 → #8",
     "Re-check after 10 min 复查: still gone from the list; search link still loads (HTTP 200) at Dec 1, 7:26 AM ET",
     "Re-check after 1 h 复查: still gone from the list; search link still loads (HTTP 200) at Dec 1, 7:27 AM ET"
-   ]
-  },
-  {
-   "platform": "baidu",
-   "platform_name": "Baidu 百度",
-   "title_zh": "《两京十五日》幕后的幕后曝光",
-   "title_en": "Behind the scenes of the 15th of Beijing.",
-   "label": "Dropped off",
-   "label_zh": "已下榜",
-   "evidence_strength": "standard",
-   "peak_rank": 8,
-   "first_seen_et": "Nov 30, 8:54 AM ET",
-   "last_seen_et": "Nov 30, 11:05 AM ET",
-   "first_missing_et": "Nov 30, 11:09 AM ET",
-   "minutes_on_list": 131,
-   "url": "https://www.baidu.com/s?wd=%E3%80%8A%E4%B8%A4%E4%BA%AC%E5%8D%81%E4%BA%94%E6%97%A5%E3%80%8B%E5%B9%95%E5%90%8E%E7%9A%84%E5%B9%95%E5%90%8E%E6%9B%9D%E5%85%89",
-   "official_line": "No official comment found",
-   "official_line_zh": "未找到官方回应",
-   "evidence": [
-    "Dropped off while hot 热度高时突然消失: peak #8, last ranks #10 → #10 → #10 → #10 → #10 → #10",
-    "Re-check after 10 min 复查: still gone from the list; search link still loads (HTTP 200) at Nov 30, 11:20 AM ET",
-    "Re-check after 1 h 复查: still gone from the list; search link still loads (HTTP 200) at Nov 30, 12:10 PM ET"
    ]
   },
   {
