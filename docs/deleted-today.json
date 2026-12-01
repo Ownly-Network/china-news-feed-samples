@@ -1,120 +1,52 @@
 {
- "generated_at_et": "2026-11-30 20:41 ET",
+ "generated_at_et": "2026-12-01 06:36 ET",
  "window_hours": 24,
  "label": "dropped off (likely censored when there is hard evidence)",
  "note": "Left a hot list from the top 10 without sliding, early for that list, still gone 1 h later. A signal, not proof. Items with hard evidence are labeled Likely censored; the rest Dropped off.",
- "count": 9,
+ "count": 7,
  "cut": {
-  "flagged": 96,
+  "flagged": 103,
   "came back once before": 1,
-  "gone under 60 min": 3,
-  "not in the top 10 when it left": 49,
-  "slid down before leaving": 0,
-  "on the list a normal length of time": 19,
-  "inside the list's normal rotation": 0,
-  "still on another hot list": 3,
-  "left with other flagged topics (batch drop)": 5,
-  "retitled": 1,
-  "topic still on the list": 4,
-  "same story as a kept item": 2,
-  "kept": 9
+  "gone under 60 min": 1,
+  "not in the top 10 when it left": 46,
+  "slid down before leaving": 1,
+  "on the list a normal length of time": 25,
+  "inside the list's normal rotation": 1,
+  "still on another hot list": 8,
+  "left with other flagged topics (batch drop)": 9,
+  "retitled": 3,
+  "topic still on the list": 1,
+  "same story as a kept item": 0,
+  "kept": 7
  },
  "items": [
   {
-   "platform": "bilibili",
-   "platform_name": "Bilibili 哔哩哔哩",
-   "title_zh": "长江存储扩产规模或将翻倍",
-   "title_en": "The Yangtze storage build-up may double.",
-   "label": "Dropped off",
-   "label_zh": "已下榜",
-   "evidence_strength": "standard",
-   "peak_rank": 2,
-   "first_seen_et": "Nov 30, 10:46 AM ET",
-   "last_seen_et": "Nov 30, 11:18 AM ET",
-   "first_missing_et": "Nov 30, 11:24 AM ET",
-   "minutes_on_list": 32,
-   "url": "https://search.bilibili.com/all?keyword=%E9%95%BF%E6%B1%9F%E5%AD%98%E5%82%A8%E6%89%A9%E4%BA%A7%E8%A7%84%E6%A8%A1%E6%88%96%E5%B0%86%E7%BF%BB%E5%80%8D",
-   "official_line": "No official comment found",
-   "official_line_zh": "未找到官方回应",
-   "evidence": [
-    "Dropped off while hot 热度高时突然消失: peak #2, last ranks #2 → #2 → #2 → #2 → #2 → #2",
-    "Re-check after 10 min 复查: still gone from the list; search link still loads (HTTP 200) at Nov 30, 11:36 AM ET",
-    "Re-check after 1 h 复查: still gone from the list; search link still loads (HTTP 200) at Nov 30, 12:24 PM ET"
-   ]
-  },
-  {
-   "platform": "toutiao",
-   "platform_name": "Toutiao 今日头条",
-   "title_zh": "茅台回应“张雪求购飞天”",
-   "title_en": "Mao Tai responded to Zhang Xue's request for a flight.",
-   "label": "Dropped off",
-   "label_zh": "已下榜",
-   "evidence_strength": "standard",
-   "peak_rank": 2,
-   "first_seen_et": "Nov 30, 4:45 AM ET",
-   "last_seen_et": "Nov 30, 5:55 AM ET",
-   "first_missing_et": "Nov 30, 6:00 AM ET",
-   "minutes_on_list": 70,
-   "url": "https://www.toutiao.com/trending/7713273397505163306/",
-   "official_line": {
-    "source": "Tencent News 腾讯网",
-    "title": "盈利后全员发茅台+普涨10%！张雪机车福利出圈 对标胖东来引热议",
-    "url": "https://new.qq.com/rain/a/20261201V04YXB00",
-    "published": "2026-12-01 08:36:55"
-   },
-   "official_line_zh": null,
-   "evidence": [
-    "Dropped off while hot 热度高时突然消失: peak #2, last ranks #2 → #2 → #2 → #2 → #2 → #2",
-    "Re-check after 10 min 复查: still gone from the list; search link still loads (HTTP 200) at Nov 30, 8:29 AM ET",
-    "Re-check after 1 h 复查: still gone from the list; search link still loads (HTTP 200) at Nov 30, 8:34 AM ET"
-   ]
-  },
-  {
-   "platform": "toutiao",
-   "platform_name": "Toutiao 今日头条",
-   "title_zh": "当事女生否认被于东来亲吻",
-   "title_en": "The girl denied being kissed by Dong Ying.",
-   "label": "Dropped off",
-   "label_zh": "已下榜",
-   "evidence_strength": "standard",
-   "peak_rank": 2,
-   "first_seen_et": "Nov 30, 1:45 AM ET",
-   "last_seen_et": "Nov 30, 2:50 AM ET",
-   "first_missing_et": "Nov 30, 2:55 AM ET",
-   "minutes_on_list": 65,
-   "url": "https://www.toutiao.com/trending/7713070762438197311/",
-   "official_line": "No official comment found",
-   "official_line_zh": "未找到官方回应",
-   "evidence": [
-    "Dropped off while hot 热度高时突然消失: peak #2, last ranks #4 → #2 → #2 → #2 → #2 → #5",
-    "Re-check after 10 min 复查: still gone from the list; search link still loads (HTTP 200) at Nov 30, 7:16 AM ET",
-    "Re-check after 1 h 复查: still gone from the list; search link still loads (HTTP 200) at Nov 30, 7:17 AM ET"
-   ]
-  },
-  {
-   "platform": "toutiao",
-   "platform_name": "Toutiao 今日头条",
-   "title_zh": "A股连续两日大涨是否意味着行情反转",
-   "title_en": "Does the two-day boom in A mean a reversal of the situation?",
+   "platform": "baidu",
+   "platform_name": "Baidu 百度",
+   "title_zh": "中国留学生将日本女子推下站台撞死",
+   "title_en": "Chinese students pushed Japanese women off the platform and killed them.",
    "label": "Dropped off",
    "label_zh": "已下榜",
    "evidence_strength": "standard",
    "peak_rank": 4,
-   "first_seen_et": "Nov 30, 3:35 AM ET",
-   "last_seen_et": "Nov 30, 4:10 AM ET",
-   "first_missing_et": "Nov 30, 4:15 AM ET",
-   "minutes_on_list": 35,
-   "url": "https://www.toutiao.com/trending/7713875155163811364/",
-   "official_line": "No official comment found",
-   "official_line_zh": "未找到官方回应",
+   "first_seen_et": "Nov 30, 9:12 PM ET",
+   "last_seen_et": "Nov 30, 10:30 PM ET",
+   "first_missing_et": "Nov 30, 10:35 PM ET",
+   "minutes_on_list": 78,
+   "url": "https://www.baidu.com/s?wd=%E4%B8%AD%E5%9B%BD%E7%95%99%E5%AD%A6%E7%94%9F%E5%B0%86%E6%97%A5%E6%9C%AC%E5%A5%B3%E5%AD%90%E6%8E%A8%E4%B8%8B%E7%AB%99%E5%8F%B0%E6%92%9E%E6%AD%BB",
+   "official_line": {
+    "source": "Tencent News 腾讯网",
+    "title": "中国籍语校男生被逮捕！把19岁日本女孩推下站台，当场被电车撞死",
+    "url": "https://new.qq.com/rain/a/20261201A0C02W00",
+    "published": "2026-12-01 17:13:47"
+   },
+   "official_line_zh": null,
    "evidence": [
-    "Dropped off while hot 热度高时突然消失: peak #4, last ranks #32 → #25 → #23 → #4 → #8 → #7",
-    "Re-check after 10 min 复查: still gone from the list; link check inconclusive at Nov 30, 8:22 AM ET",
-    "Re-check after 1 h 复查: still gone from the list; search link still loads (HTTP 200) at Nov 30, 8:23 AM ET",
+    "Dropped off while hot 热度高时突然消失: peak #4, last ranks #7 → #7 → #7 → #7 → #6 → #6",
     {
      "type": "Still covered elsewhere 其他来源仍有报道",
-     "source": "ACB News 澳华财经在线",
-     "url": "https://www.acbnews.com.au/australianews/20261130-107740.html",
+     "source": "RFI Chinese 法广",
+     "url": "https://www.rfi.fr/cn/%E4%BA%9A%E6%B4%B2/20261201-%E4%B8%AD%E5%9B%BD%E7%95%99%E5%AD%A6%E7%94%9F%E6%B6%89%E5%AB%8C%E5%B0%8619%E5%B2%81%E6%97%A5%E6%9C%AC%E5%A5%B3%E5%A4%A7%E5%AD%A6%E7%94%9F%E6%8E%A8%E4%B8%8B%E9%93%81%E8%BD%A8%E4%BD%BF%E5%85%B6%E6%AD%BB%E4%BA%A1",
      "published": null
     }
    ]
@@ -166,28 +98,155 @@
   {
    "platform": "toutiao",
    "platform_name": "Toutiao 今日头条",
-   "title_zh": "701小孩替挡灾事件双方已调解",
-   "title_en": "701 children have been mediated for both sides of the disaster",
+   "title_zh": "黄仁勋被质询",
+   "title_en": "Jensen Huang questioned",
    "label": "Dropped off",
    "label_zh": "已下榜",
    "evidence_strength": "standard",
-   "peak_rank": 5,
-   "first_seen_et": "Nov 30, 4:05 AM ET",
-   "last_seen_et": "Nov 30, 5:10 AM ET",
-   "first_missing_et": "Nov 30, 5:15 AM ET",
-   "minutes_on_list": 65,
-   "url": "https://www.toutiao.com/trending/7713811236840833545/",
+   "peak_rank": 6,
+   "first_seen_et": "Nov 30, 10:40 PM ET",
+   "last_seen_et": "Dec 1, 12:25 AM ET",
+   "first_missing_et": "Dec 1, 12:30 AM ET",
+   "minutes_on_list": 105,
+   "url": "https://www.toutiao.com/trending/7713133443987406890/",
    "official_line": {
     "source": "Jiemian 界面新闻",
-    "title": "地方新闻精选 | 湖北丹水河污染事件4名嫌犯被抓 “701小孩替人挡灾”事件双方已调解",
-    "url": "https://www.jiemian.com/article/15391808.html",
-    "published": "2026-11-30 18:00:00"
+    "title": "曾拒绝黄仁勋回归，英伟达董事会或面临大调整",
+    "url": "https://www.jiemian.com/article/15394928.html",
+    "published": "2026-12-01 14:41:00"
    },
    "official_line_zh": null,
    "evidence": [
-    "Dropped off while hot 热度高时突然消失: peak #5, last ranks #5 → #5 → #5 → #5 → #5 → #5",
-    "Re-check after 10 min 复查: still gone from the list; search link still loads (HTTP 200) at Nov 30, 8:23 AM ET",
-    "Re-check after 1 h 复查: still gone from the list; search link still loads (HTTP 200) at Nov 30, 8:30 AM ET"
+    "Dropped off while hot 热度高时突然消失: peak #6, last ranks #7 → #7 → #7 → #6 → #6 → #6",
+    {
+     "type": "Still covered elsewhere 其他来源仍有报道",
+     "source": "Telegram: RFI 华语",
+     "url": "https://t.me/RFI_Cn/39269",
+     "published": null
+    },
+    {
+     "type": "Still covered elsewhere 其他来源仍有报道",
+     "source": "Sing Tao Daily Europe 星島日報 (歐洲版)",
+     "url": "https://www.singtao.co.uk/2026-11-30/%e9%bb%83%e4%bb%81%e5%8b%b3%e5%87%ba%e8%bb%8c%ef%bd%9c%e8%b5%b4%e5%9c%8b%e6%9c%83%e6%8e%a5%e5%8f%97%e8%b3%aa%e8%a9%a2%e5%89%8d%e5%a4%95-nvidia%e5%ae%a3%e5%b8%83%e6%96%b0%e6%99%b6%e7%89%87%e8%bf%bd/4768845",
+     "published": null
+    },
+    {
+     "type": "Still covered elsewhere 其他来源仍有报道",
+     "source": "VOA Chinese 美国之音",
+     "url": "https://www.voachinese.com/a/jensen-huang-to-face-congressional-questioning-nvidia-announces-creation-of-compliance-positions-20261130/8229559.html",
+     "published": null
+    },
+    {
+     "type": "Still covered elsewhere 其他来源仍有报道",
+     "source": "Telegram: 美国之音 VOA",
+     "url": "https://t.me/voachinese/15007",
+     "published": null
+    },
+    {
+     "type": "Still covered elsewhere 其他来源仍有报道",
+     "source": "Telegram: RFI 华语",
+     "url": "https://t.me/RFI_Cn/39287",
+     "published": null
+    },
+    {
+     "type": "Still covered elsewhere 其他来源仍有报道",
+     "source": "Telegram: 美国之音 VOA",
+     "url": "https://t.me/voachinese/15017",
+     "published": null
+    },
+    {
+     "type": "Still covered elsewhere 其他来源仍有报道",
+     "source": "BBC News Chinese BBC中文",
+     "url": "https://www.bbc.com/zhongwen/articles/cq8e0yexzd5go/trad?at_medium=RSS&at_campaign=rss",
+     "published": null
+    },
+    {
+     "type": "Still covered elsewhere 其他来源仍有报道",
+     "source": "FT Chinese FT中文网",
+     "url": "https://www.ftchinese.com/story/001111342",
+     "published": null
+    },
+    {
+     "type": "Still covered elsewhere 其他来源仍有报道",
+     "source": "FT Chinese FT中文网",
+     "url": "https://www.ftchinese.com/story/001111390",
+     "published": null
+    },
+    {
+     "type": "Still covered elsewhere 其他来源仍有报道",
+     "source": "RFA Mandarin 自由亚洲电台",
+     "url": "https://rfa.org/mandarin/xinwenkuaixun/2026/11/23/nvidia-jensen-huang-reinstatement/",
+     "published": null
+    },
+    {
+     "type": "Still covered elsewhere 其他来源仍有报道",
+     "source": "BBC News Chinese BBC中文",
+     "url": "https://www.bbc.com/zhongwen/articles/cq62p0n4er0wo/trad?at_medium=RSS&at_campaign=rss",
+     "published": null
+    },
+    {
+     "type": "Still covered elsewhere 其他来源仍有报道",
+     "source": "NTD 新唐人電視台",
+     "url": "https://www.ntdtv.com/b5/2026/11/30/a104155123.html",
+     "published": null
+    },
+    {
+     "type": "Still covered elsewhere 其他来源仍有报道",
+     "source": "YouTube: 希望之聲TV Sound of Hope",
+     "url": "https://www.youtube.com/watch?v=k5EL6PBRGIo",
+     "published": null
+    },
+    {
+     "type": "Still covered elsewhere 其他来源仍有报道",
+     "source": "DW Chinese 德国之声",
+     "url": "https://www.dw.com/zh/黄仁勋周二赴国会受质询-特朗普家族英伟达利益引关注/a-80097958?maca=chi-rss-chi-all-1127-rdf",
+     "published": null
+    },
+    {
+     "type": "Still covered elsewhere 其他来源仍有报道",
+     "source": "YouTube: 看中國 Vision Times",
+     "url": "https://www.youtube.com/watch?v=4ZKMfVhG0tw",
+     "published": null
+    },
+    {
+     "type": "Still covered elsewhere 其他来源仍有报道",
+     "source": "RFI Chinese 法广",
+     "url": "https://www.rfi.fr/cn/%E7%BE%8E%E6%B4%B2/20261130-%E8%8B%B1%E4%BC%9F%E8%BE%BE%E6%8B%9F%E8%AE%BE%E5%90%88%E8%A7%84%E4%B8%BB%E7%AE%A1%E5%90%91%E9%BB%84%E4%BB%81%E5%8B%8B%E6%B1%87%E6%8A%A5-%E7%9B%91%E7%9D%A3%E7%8B%AC%E7%AB%8B%E6%80%A7%E5%8F%97%E8%B4%A8%E7%96%91",
+     "published": null
+    },
+    {
+     "type": "Still covered elsewhere 其他来源仍有报道",
+     "source": "NZ Chinese Herald 新西兰中文先驱报",
+     "url": "https://www.chineseherald.co.nz/news/property/nvidia-reportedly-considers-replacing-board-directors/",
+     "published": null
+    }
+   ]
+  },
+  {
+   "platform": "baidu",
+   "platform_name": "Baidu 百度",
+   "title_zh": "与于东来酒吧热舞女子回应争议",
+   "title_en": "♪ To the bar ladies in Yuelai responding to the controversy",
+   "label": "Dropped off",
+   "label_zh": "已下榜",
+   "evidence_strength": "standard",
+   "peak_rank": 6,
+   "first_seen_et": "Nov 30, 7:10 PM ET",
+   "last_seen_et": "Nov 30, 8:25 PM ET",
+   "first_missing_et": "Nov 30, 8:30 PM ET",
+   "minutes_on_list": 75,
+   "url": "https://www.baidu.com/s?wd=%E4%B8%8E%E4%BA%8E%E4%B8%9C%E6%9D%A5%E9%85%92%E5%90%A7%E7%83%AD%E8%88%9E%E5%A5%B3%E5%AD%90%E5%9B%9E%E5%BA%94%E4%BA%89%E8%AE%AE",
+   "official_line": {
+    "source": "Tencent News 腾讯网",
+    "title": "于东来在酒吧与女子跳舞视频引争议，当事女子回应：二人只是凑近说话，并非网传亲吻",
+    "url": "https://new.qq.com/rain/a/20261201A0D7PB00",
+    "published": "2026-12-01 18:39:46"
+   },
+   "official_line_zh": null,
+   "evidence": [
+    "Dropped off while hot 热度高时突然消失: peak #6, last ranks #6 → #6 → #6 → #6 → #6 → #6",
+    "Re-check after 10 min 复查: still gone from the list; search link still loads (HTTP 200) at Nov 30, 8:44 PM ET",
+    "Re-check after 1 h 复查: still gone from the list; search link still loads (HTTP 200) at Nov 30, 9:36 PM ET"
    ]
   },
   {
@@ -213,25 +272,25 @@
    ]
   },
   {
-   "platform": "zhihu",
-   "platform_name": "Zhihu 知乎",
-   "title_zh": "为什么南方人喜欢开窗通风，即使是在最冷的冬天？",
-   "title_en": "Why do Southerners like to open windows, even in the coldest winters?",
+   "platform": "baidu",
+   "platform_name": "Baidu 百度",
+   "title_zh": "深圳一老幼共托园开园即满员",
+   "title_en": "Shenzhen's old and young together.",
    "label": "Dropped off",
    "label_zh": "已下榜",
    "evidence_strength": "standard",
    "peak_rank": 10,
-   "first_seen_et": "Nov 30, 2:55 AM ET",
-   "last_seen_et": "Nov 30, 5:15 AM ET",
-   "first_missing_et": "Nov 30, 5:20 AM ET",
-   "minutes_on_list": 140,
-   "url": "https://www.zhihu.com/question/68619237",
+   "first_seen_et": "Nov 30, 7:50 PM ET",
+   "last_seen_et": "Nov 30, 10:20 PM ET",
+   "first_missing_et": "Nov 30, 10:26 PM ET",
+   "minutes_on_list": 150,
+   "url": "https://www.baidu.com/s?wd=%E6%B7%B1%E5%9C%B3%E4%B8%80%E8%80%81%E5%B9%BC%E5%85%B1%E6%89%98%E5%9B%AD%E5%BC%80%E5%9B%AD%E5%8D%B3%E6%BB%A1%E5%91%98",
    "official_line": "No official comment found",
    "official_line_zh": "未找到官方回应",
    "evidence": [
-    "Dropped off while hot 热度高时突然消失: peak #10, last ranks #10 → #10 → #10 → #10 → #10 → #10",
-    "Re-check after 10 min 复查: still gone from the list; link check inconclusive at Nov 30, 8:23 AM ET",
-    "Re-check after 1 h 复查: still gone from the list; link check inconclusive at Nov 30, 8:30 AM ET"
+    "Dropped off while hot 热度高时突然消失: peak #10, last ranks #19 → #17 → #14 → #10 → #10 → #10",
+    "Re-check after 10 min 复查: still gone from the list; search link still loads (HTTP 200) at Dec 1, 6:05 AM ET",
+    "Re-check after 1 h 复查: still gone from the list; search link still loads (HTTP 200) at Dec 1, 6:05 AM ET"
    ]
   }
  ]
