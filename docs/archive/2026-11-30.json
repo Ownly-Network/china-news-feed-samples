@@ -1,5 +1,5 @@
 {
- "count": 12,
+ "count": 13,
  "date": "2026-11-30",
  "items": [
   {
@@ -320,13 +320,7 @@
    "evidence": [
     "Dropped off while hot 热度高时突然消失: peak #4, last ranks #7 → #7 → #7 → #7 → #6 → #6",
     "Re-check after 10 min 复查: still gone from the list; search link still loads (HTTP 200) at Dec 1, 6:39 AM ET",
-    "Re-check after 1 h 复查: still gone from the list; search link still loads (HTTP 200) at Dec 1, 6:39 AM ET",
-    {
-     "published": null,
-     "source": "RFI Chinese 法广",
-     "type": "Still covered elsewhere 其他来源仍有报道",
-     "url": "https://www.rfi.fr/cn/%E4%BA%9A%E6%B4%B2/20261201-%E4%B8%AD%E5%9B%BD%E7%95%99%E5%AD%A6%E7%94%9F%E6%B6%89%E5%AB%8C%E5%B0%8619%E5%B2%81%E6%97%A5%E6%9C%AC%E5%A5%B3%E5%A4%A7%E5%AD%A6%E7%94%9F%E6%8E%A8%E4%B8%8B%E9%93%81%E8%BD%A8%E4%BD%BF%E5%85%B6%E6%AD%BB%E4%BA%A1"
-    }
+    "Re-check after 1 h 复查: still gone from the list; search link still loads (HTTP 200) at Dec 1, 6:39 AM ET"
    ],
    "evidence_strength": "standard",
    "first_missing_et": "Nov 30, 10:35 PM ET",
@@ -352,6 +346,39 @@
    "title_en": "Chinese students pushed Japanese women off the platform and killed them.",
    "title_zh": "中国留学生将日本女子推下站台撞死",
    "url": "https://www.baidu.com/s?wd=%E4%B8%AD%E5%9B%BD%E7%95%99%E5%AD%A6%E7%94%9F%E5%B0%86%E6%97%A5%E6%9C%AC%E5%A5%B3%E5%AD%90%E6%8E%A8%E4%B8%8B%E7%AB%99%E5%8F%B0%E6%92%9E%E6%AD%BB"
+  },
+  {
+   "day": "2026-11-30",
+   "evidence": [
+    "Dropped off while hot 热度高时突然消失: peak #9, last ranks #9 → #9 → #9 → #9 → #9 → #9",
+    "Re-check after 10 min 复查: still gone from the list; search link still loads (HTTP 200) at Dec 1, 6:39 AM ET",
+    "Re-check after 1 h 复查: still gone from the list; search link still loads (HTTP 200) at Dec 1, 6:40 AM ET",
+    {
+     "published": "2026-12-01",
+     "source": "Weibo 微博 trending history 热搜历史 (GitHub, justjavac)",
+     "type": "Matching entry on a censorship tracker / archive 审查追踪记录",
+     "url": "https://s.weibo.com//weibo?q=%E6%98%9F%E5%85%89%E5%A4%A7%E8%B5%8F%E9%A6%96%E6%89%B9%E9%98%B5%E5%AE%B9%E5%AE%98%E5%AE%A3&t=31&band_rank=2&Refer=top"
+    }
+   ],
+   "evidence_strength": "standard",
+   "first_missing_et": "Nov 30, 11:45 PM ET",
+   "first_missing_iso": "2026-11-30T23:45:00-05:00",
+   "first_seen_et": "Nov 30, 10:20 PM ET",
+   "key": "baidu|2026尖叫之夜阵容持续官宣|2026-11-30T23:45:00-05:00",
+   "label": "Dropped off",
+   "label_zh": "已下榜",
+   "last_seen_et": "Nov 30, 11:40 PM ET",
+   "minutes_on_list": 80,
+   "notable": false,
+   "official_line": "No official comment found",
+   "official_line_zh": "未找到官方回应",
+   "peak_rank": 9,
+   "platform": "baidu",
+   "platform_name": "Baidu 百度",
+   "slug": "baidu-1632c34933ea",
+   "title_en": "2026 Night of Scream, continuing the announcement.",
+   "title_zh": "2026尖叫之夜阵容持续官宣",
+   "url": "https://www.baidu.com/s?wd=2026%E5%B0%96%E5%8F%AB%E4%B9%8B%E5%A4%9C%E9%98%B5%E5%AE%B9%E6%8C%81%E7%BB%AD%E5%AE%98%E5%AE%A3"
   }
  ]
 }

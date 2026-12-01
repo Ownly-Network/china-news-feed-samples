@@ -1,5 +1,5 @@
 {
- "count": 2,
+ "count": 3,
  "date": "2026-12-01",
  "items": [
   {
@@ -46,15 +46,15 @@
     },
     {
      "published": null,
-     "source": "NTD 新唐人電視台",
-     "type": "Still covered elsewhere 其他来源仍有报道",
-     "url": "https://www.ntdtv.com/b5/2026/12/01/a104155185.html"
-    },
-    {
-     "published": null,
      "source": "Telegram: 美国之音 VOA",
      "type": "Still covered elsewhere 其他来源仍有报道",
      "url": "https://t.me/voachinese/15017"
+    },
+    {
+     "published": null,
+     "source": "YouTube: 王剑每日观察 Wang Jian",
+     "type": "Still covered elsewhere 其他来源仍有报道",
+     "url": "https://www.youtube.com/shorts/75wJpqdlB7g"
     },
     {
      "published": null,
@@ -64,21 +64,69 @@
     },
     {
      "published": null,
+     "source": "8world News 8视界",
+     "type": "Still covered elsewhere 其他来源仍有报道",
+     "url": "https://www.8world.com/world/jensen-huang-closed-door-congressional-interview-3356901"
+    },
+    {
+     "published": null,
      "source": "China Times 中時新聞網",
      "type": "Still covered elsewhere 其他来源仍有报道",
      "url": "https://www.chinatimes.com/album/JensenHuangReturns/20261126004468-262203?chdtv&ctrack=mo_main_recmd_p04"
     },
     {
      "published": null,
-     "source": "DW Chinese 德国之声",
+     "source": "China Times 中時新聞網",
      "type": "Still covered elsewhere 其他来源仍有报道",
-     "url": "https://www.dw.com/zh/黄仁勋周二赴国会受质询-特朗普家族英伟达利益引关注/a-80097958?maca=chi-rss-chi-all-1127-rdf"
+     "url": "https://www.chinatimes.com/realtimenews/20261201004813-260408?ctrack=mo_main_recmd_p06"
     },
     {
      "published": null,
-     "source": "YouTube: 王剑每日观察 Wang Jian",
+     "source": "NTD 新唐人電視台",
      "type": "Still covered elsewhere 其他来源仍有报道",
-     "url": "https://www.youtube.com/shorts/75wJpqdlB7g"
+     "url": "https://www.ntdtv.com/b5/2026/12/01/a104155185.html"
+    },
+    {
+     "published": null,
+     "source": "YouTube: 美国之音中文网 VOA Chinese",
+     "type": "Still covered elsewhere 其他来源仍有报道",
+     "url": "https://www.youtube.com/shorts/Tdmc_88bG_o"
+    },
+    {
+     "published": null,
+     "source": "World Journal 世界日報 (US)",
+     "type": "Still covered elsewhere 其他来源仍有报道",
+     "url": "https://www.worldjournal.com/wj/story/121208/9913872"
+    },
+    {
+     "published": null,
+     "source": "Ming Pao 明報",
+     "type": "Still covered elsewhere 其他来源仍有报道",
+     "url": "https://news.google.com/rss/articles/CBMivANBVV95cUxNQ213MURlcjlpX2cxTzRmd25pV2czbVBuc1lOcTczS2JSb0xqTFNyc0NsYkRPX1ZKUEYyMTBEU3RZMkJUTG9CbnAyVE9pcTJhV2o1REdmTWNxWnJYLTFJY1JqTmJWYy1oSHVVazk4ajBwS3BESVJKV0FVc29zcXJqQ0lHd2ZYNWc5Q09ZcGVDSTJzRE5XN1FxSVlxUzZLOXZ3WEVoS044U2hVWFpCQWc1ZjFYQUNhVG1zcEZldlJaWk1scnQtekhZeFFSaGl6d3l6aHYyVVJqdHcyVzNOazBnWEVCMk1lb200N0hWNU5mTldnU0VQeEl4UnEwenRLVWl4T01ETFQ1Wkk4bC1COTEteGQ5TjM5ZUtwNUw2bW9YLWJiZW9qeFpLTW5kam1aNk9xd01lSzBFeExXdGw5VXpucHBrMkNlR29vS1FxVzN5VkNPeFFaalRxejBmZ1ZDWWFNT1dsR1lCOUh0T0JVOXo3OV9ESU1oUVE4Ukc2N19xZHpiTmRneGdUeDRBbDJlOEo5T0VBUEJoSklUNUE1RkhxLTFHUi0wV2VqeTMwMUlyRnZwUWZsSmE0U1RwRWY?oc=5"
+    },
+    {
+     "published": null,
+     "source": "NTD 新唐人電視台",
+     "type": "Still covered elsewhere 其他来源仍有报道",
+     "url": "https://www.ntdtv.com/b5/2026/12/01/a104155265.html"
+    },
+    {
+     "published": null,
+     "source": "United Daily News 聯合新聞網",
+     "type": "Still covered elsewhere 其他来源仍有报道",
+     "url": "https://udn.com/news/story/125066/9914061"
+    },
+    {
+     "published": null,
+     "source": "World Journal 世界日報 (US)",
+     "type": "Still covered elsewhere 其他来源仍有报道",
+     "url": "https://www.worldjournal.com/wj/story/121468/9914069"
+    },
+    {
+     "published": null,
+     "source": "DW Chinese 德国之声",
+     "type": "Still covered elsewhere 其他来源仍有报道",
+     "url": "https://www.dw.com/zh/黄仁勋周二赴国会受质询-特朗普家族英伟达利益引关注/a-80097958?maca=chi-rss-chi-all-1127-rdf"
     }
    ],
    "evidence_strength": "standard",
@@ -92,10 +140,10 @@
    "minutes_on_list": 105,
    "notable": false,
    "official_line": {
-    "published": "2026-12-01T08:13:10+00:00",
+    "published": "2026-12-01T14:11:11+00:00",
     "source": "YouTube: 中国新闻社 China News Service",
-    "title": "黄仁勋接受国会质询 美国众议院议长：拭目以待后续发展",
-    "url": "https://www.youtube.com/shorts/9_pW51_oT0s"
+    "title": "#黄仁勋穿西装打领带抵达美国国会 准备接受闭门质询 #黄仁勋 #英伟达",
+    "url": "https://www.youtube.com/shorts/ij3v-5PStsA"
    },
    "official_line_zh": null,
    "peak_rank": 6,
@@ -132,6 +180,33 @@
    "title_en": "China Rare Earth Line Cover",
    "title_zh": "中国稀土直线封板",
    "url": "https://www.toutiao.com/trending/7714211369062810122/"
+  },
+  {
+   "day": "2026-12-01",
+   "evidence": [
+    "Dropped off while hot 热度高时突然消失: peak #8, last ranks #19 → #17 → #18 → #15 → #8 → #9",
+    "Re-check after 10 min 复查: still gone from the list; search link still loads (HTTP 200) at Dec 1, 8:40 AM ET",
+    "Re-check after 1 h 复查: still gone from the list; search link still loads (HTTP 200) at Dec 1, 9:17 AM ET"
+   ],
+   "evidence_strength": "standard",
+   "first_missing_et": "Dec 1, 8:10 AM ET",
+   "first_missing_iso": "2026-12-01T08:10:00-05:00",
+   "first_seen_et": "Dec 1, 7:24 AM ET",
+   "key": "toutiao|娃哈哈核心基地停工意味着什么|2026-12-01T08:10:00-05:00",
+   "label": "Dropped off",
+   "label_zh": "已下榜",
+   "last_seen_et": "Dec 1, 8:05 AM ET",
+   "minutes_on_list": 41,
+   "notable": false,
+   "official_line": "No official comment found",
+   "official_line_zh": "未找到官方回应",
+   "peak_rank": 8,
+   "platform": "toutiao",
+   "platform_name": "Toutiao 今日头条",
+   "slug": "toutiao-ddc47a1cc1cf",
+   "title_en": "What's the point of stopping work on the Wakha core?",
+   "title_zh": "娃哈哈核心基地停工意味着什么",
+   "url": "https://www.toutiao.com/trending/7714299301186244123/"
   }
  ]
 }
