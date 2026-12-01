@@ -278,13 +278,8 @@
    "last_seen_et": "Nov 30, 8:25 PM ET",
    "minutes_on_list": 75,
    "notable": false,
-   "official_line": {
-    "published": "2026-12-01 18:39:46",
-    "source": "Tencent News 腾讯网",
-    "title": "于东来在酒吧与女子跳舞视频引争议，当事女子回应：二人只是凑近说话，并非网传亲吻",
-    "url": "https://new.qq.com/rain/a/20261201A0D7PB00"
-   },
-   "official_line_zh": null,
+   "official_line": "No official comment found",
+   "official_line_zh": "未找到官方回应",
    "peak_rank": 6,
    "platform": "baidu",
    "platform_name": "Baidu 百度",
@@ -324,6 +319,8 @@
    "day": "2026-11-30",
    "evidence": [
     "Dropped off while hot 热度高时突然消失: peak #4, last ranks #7 → #7 → #7 → #7 → #6 → #6",
+    "Re-check after 10 min 复查: still gone from the list; search link still loads (HTTP 200) at Dec 1, 6:39 AM ET",
+    "Re-check after 1 h 复查: still gone from the list; search link still loads (HTTP 200) at Dec 1, 6:39 AM ET",
     {
      "published": null,
      "source": "RFI Chinese 法广",
@@ -342,10 +339,10 @@
    "minutes_on_list": 78,
    "notable": false,
    "official_line": {
-    "published": "2026-12-01 17:13:47",
-    "source": "Tencent News 腾讯网",
-    "title": "中国籍语校男生被逮捕！把19岁日本女孩推下站台，当场被电车撞死",
-    "url": "https://new.qq.com/rain/a/20261201A0C02W00"
+    "published": "2026-12-01 11:00:52",
+    "source": "NetEase News 网易新闻",
+    "title": "中国留学生涉嫌将陌生女性推下站台致死 被当场逮捕",
+    "url": "https://www.163.com/news/article/LD2D4UMQ0001899O.html"
    },
    "official_line_zh": null,
    "peak_rank": 4,
