@@ -1,19 +1,19 @@
 {
- "generated_at_et": "2026-11-30 18:23 ET",
+ "generated_at_et": "2026-11-30 20:41 ET",
  "window_hours": 24,
  "label": "dropped off (likely censored when there is hard evidence)",
  "note": "Left a hot list from the top 10 without sliding, early for that list, still gone 1 h later. A signal, not proof. Items with hard evidence are labeled Likely censored; the rest Dropped off.",
  "count": 9,
  "cut": {
-  "flagged": 83,
+  "flagged": 96,
   "came back once before": 1,
-  "gone under 60 min": 1,
-  "not in the top 10 when it left": 39,
+  "gone under 60 min": 3,
+  "not in the top 10 when it left": 49,
   "slid down before leaving": 0,
-  "on the list a normal length of time": 18,
+  "on the list a normal length of time": 19,
   "inside the list's normal rotation": 0,
-  "still on another hot list": 2,
-  "left with other flagged topics (batch drop)": 6,
+  "still on another hot list": 3,
+  "left with other flagged topics (batch drop)": 5,
   "retitled": 1,
   "topic still on the list": 4,
   "same story as a kept item": 2,
@@ -57,10 +57,10 @@
    "minutes_on_list": 70,
    "url": "https://www.toutiao.com/trending/7713273397505163306/",
    "official_line": {
-    "source": "Phoenix 凤凰网",
-    "title": "张雪计划给所有员工发茅台并在线求助，茅台回应：我们尽力服务好",
-    "url": "https://news.ifeng.com/c/8yTnjBTEGpg",
-    "published": "2026-11-30 16:53:01"
+    "source": "Tencent News 腾讯网",
+    "title": "盈利后全员发茅台+普涨10%！张雪机车福利出圈 对标胖东来引热议",
+    "url": "https://new.qq.com/rain/a/20261201V04YXB00",
+    "published": "2026-12-01 08:36:55"
    },
    "official_line_zh": null,
    "evidence": [
@@ -105,17 +105,18 @@
    "first_missing_et": "Nov 30, 4:15 AM ET",
    "minutes_on_list": 35,
    "url": "https://www.toutiao.com/trending/7713875155163811364/",
-   "official_line": {
-    "source": "Wen Wei Po 文匯報 (HK)",
-    "title": "（有片）A股行情回顾丨连续两天放量后，深V走势是反弹还是反转？（1130）",
-    "url": "https://www.wenweipo.com/a/202611/30/AP6b0d3fdde4b028ec01963887.html",
-    "published": "2026-11-30"
-   },
-   "official_line_zh": null,
+   "official_line": "No official comment found",
+   "official_line_zh": "未找到官方回应",
    "evidence": [
     "Dropped off while hot 热度高时突然消失: peak #4, last ranks #32 → #25 → #23 → #4 → #8 → #7",
     "Re-check after 10 min 复查: still gone from the list; link check inconclusive at Nov 30, 8:22 AM ET",
-    "Re-check after 1 h 复查: still gone from the list; search link still loads (HTTP 200) at Nov 30, 8:23 AM ET"
+    "Re-check after 1 h 复查: still gone from the list; search link still loads (HTTP 200) at Nov 30, 8:23 AM ET",
+    {
+     "type": "Still covered elsewhere 其他来源仍有报道",
+     "source": "ACB News 澳华财经在线",
+     "url": "https://www.acbnews.com.au/australianews/20261130-107740.html",
+     "published": null
+    }
    ]
   },
   {
