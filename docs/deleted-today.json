@@ -1,5 +1,5 @@
 {
- "generated_at_et": "2026-12-02 12:47 ET",
+ "generated_at_et": "2026-12-02 14:10 ET",
  "window_hours": 24,
  "label": "dropped off (likely censored when there is hard evidence)",
  "note": "Left a hot list from the top 10 without sliding, early for that list, still gone 1 h later. A signal, not proof. Items with hard evidence are labeled Likely censored; the rest Dropped off.",
@@ -7,8 +7,8 @@
  "cut": {
   "flagged": 103,
   "came back once before": 6,
-  "gone under 60 min": 1,
-  "not in the top 10 when it left": 32,
+  "gone under 60 min": 0,
+  "not in the top 10 when it left": 33,
   "slid down before leaving": 1,
   "on the list a normal length of time": 31,
   "inside the list's normal rotation": 2,
@@ -78,13 +78,8 @@
    "first_missing_et": "Dec 1, 8:45 PM ET",
    "minutes_on_list": 55,
    "url": "https://www.toutiao.com/trending/7714331052781847090/",
-   "official_line": {
-    "source": "Tencent News 腾讯网",
-    "title": "张雪回应发茅台：年货人均约5000，年终奖人均约1.5万",
-    "url": "https://new.qq.com/rain/a/20261202A0GLIQ00",
-    "published": "2026-12-02 22:57:11"
-   },
-   "official_line_zh": null,
+   "official_line": "No official comment found",
+   "official_line_zh": "未找到官方回应",
    "evidence": [
     "Dropped off while hot 热度高时突然消失: peak #6, last ranks #6 → #6 → #6 → #6 → #6 → #6",
     "Re-check after 10 min 复查: still gone from the list; search link still loads (HTTP 200) at Dec 1, 9:18 PM ET",
@@ -127,23 +122,12 @@
    "first_missing_et": "Dec 2, 9:00 AM ET",
    "minutes_on_list": 34,
    "url": "https://www.toutiao.com/trending/7714657321271430682/",
-   "official_line": {
-    "source": "Tencent News 腾讯网",
-    "title": "娃哈哈多地工厂陷入停产风波！老员工坦言搞不懂宗馥莉，忧心工资无着落",
-    "url": "https://new.qq.com/rain/a/20261203A01GT000",
-    "published": "2026-12-03 01:11:34"
-   },
-   "official_line_zh": null,
+   "official_line": "No official comment found",
+   "official_line_zh": "未找到官方回应",
    "evidence": [
     "Dropped off while hot 热度高时突然消失: peak #9, last ranks #9 → #9 → #10 → #10 → #9 → #9",
     "Re-check after 10 min 复查: still gone from the list; link check inconclusive at Dec 2, 9:24 AM ET",
-    "Re-check after 1 h 复查: still gone from the list; search link still loads (HTTP 200) at Dec 2, 10:01 AM ET",
-    {
-     "type": "Still covered elsewhere 其他来源仍有报道",
-     "source": "China Times 中時新聞網",
-     "url": "https://www.chinatimes.com/realtimenews/20261202005151-260410?ctrack=mo_main_recmd_p09",
-     "published": null
-    }
+    "Re-check after 1 h 复查: still gone from the list; search link still loads (HTTP 200) at Dec 2, 10:01 AM ET"
    ]
   }
  ]
