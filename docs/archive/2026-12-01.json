@@ -1,5 +1,5 @@
 {
- "count": 7,
+ "count": 8,
  "date": "2026-12-01",
  "items": [
   {
@@ -285,8 +285,13 @@
    "last_seen_et": "Dec 1, 8:05 AM ET",
    "minutes_on_list": 41,
    "notable": false,
-   "official_line": "No official comment found",
-   "official_line_zh": "未找到官方回应",
+   "official_line": {
+    "published": "2026-12-02 11:45:51",
+    "source": "Tencent News 腾讯网",
+    "title": "娃哈哈下沙基地停工17天，员工收入与复产时间待解",
+    "url": "https://new.qq.com/rain/a/20261202A07SLK00"
+   },
+   "official_line_zh": null,
    "peak_rank": 8,
    "platform": "toutiao",
    "platform_name": "Toutiao 今日头条",
@@ -353,7 +358,8 @@
    "day": "2026-12-01",
    "evidence": [
     "Dropped off while hot 热度高时突然消失: peak #8, last ranks #47 → #48 → #8 → #8 → #8 → #8",
-    "Re-check after 10 min 复查: still gone from the list; search link still loads (HTTP 200) at Dec 1, 8:10 PM ET"
+    "Re-check after 10 min 复查: still gone from the list; search link still loads (HTTP 200) at Dec 1, 8:10 PM ET",
+    "Re-check after 1 h 复查: still gone from the list; search link still loads (HTTP 200) at Dec 1, 9:17 PM ET"
    ],
    "evidence_strength": "standard",
    "first_missing_et": "Dec 1, 7:35 PM ET",
@@ -374,6 +380,33 @@
    "title_en": "",
    "title_zh": "赵心童晋级英锦赛16强",
    "url": "https://www.baidu.com/s?wd=%E8%B5%B5%E5%BF%83%E7%AB%A5%E6%99%8B%E7%BA%A7%E8%8B%B1%E9%94%A6%E8%B5%9B16%E5%BC%BA"
+  },
+  {
+   "day": "2026-12-01",
+   "evidence": [
+    "Dropped off while hot 热度高时突然消失: peak #6, last ranks #6 → #6 → #6 → #6 → #6 → #6",
+    "Re-check after 10 min 复查: still gone from the list; search link still loads (HTTP 200) at Dec 1, 9:18 PM ET",
+    "Re-check after 1 h 复查: still gone from the list; search link still loads (HTTP 200) at Dec 1, 9:46 PM ET"
+   ],
+   "evidence_strength": "standard",
+   "first_missing_et": "Dec 1, 8:45 PM ET",
+   "first_missing_iso": "2026-12-01T20:45:00-05:00",
+   "first_seen_et": "Dec 1, 7:45 PM ET",
+   "key": "toutiao|张雪公布公司年货年终奖|2026-12-01T20:45:00-05:00",
+   "label": "Dropped off",
+   "label_zh": "已下榜",
+   "last_seen_et": "Dec 1, 8:40 PM ET",
+   "minutes_on_list": 55,
+   "notable": false,
+   "official_line": "No official comment found",
+   "official_line_zh": "未找到官方回应",
+   "peak_rank": 6,
+   "platform": "toutiao",
+   "platform_name": "Toutiao 今日头条",
+   "slug": "toutiao-6c2f8ccfe5cc",
+   "title_en": "Zhang Xue's final year award",
+   "title_zh": "张雪公布公司年货年终奖",
+   "url": "https://www.toutiao.com/trending/7714331052781847090/"
   }
  ]
 }
