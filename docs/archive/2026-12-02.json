@@ -1,0 +1,33 @@
+{
+ "count": 1,
+ "date": "2026-12-02",
+ "items": [
+  {
+   "day": "2026-12-02",
+   "evidence": [
+    "Dropped off while hot 热度高时突然消失: peak #6, last ranks #7 → #7 → #8 → #8 → #8 → #8",
+    "Re-check after 10 min 复查: still gone from the list; search link still loads (HTTP 200) at Dec 2, 6:34 AM ET",
+    "Re-check after 1 h 复查: still gone from the list; search link still loads (HTTP 200) at Dec 2, 7:14 AM ET"
+   ],
+   "evidence_strength": "standard",
+   "first_missing_et": "Dec 2, 4:35 AM ET",
+   "first_missing_iso": "2026-12-02T04:35:00-05:00",
+   "first_seen_et": "Dec 2, 3:07 AM ET",
+   "key": "toutiao|河北一SUV压在小车车顶|2026-12-02T04:35:00-05:00",
+   "label": "Dropped off",
+   "label_zh": "已下榜",
+   "last_seen_et": "Dec 2, 4:30 AM ET",
+   "minutes_on_list": 83,
+   "notable": false,
+   "official_line": "No official comment found",
+   "official_line_zh": "未找到官方回应",
+   "peak_rank": 6,
+   "platform": "toutiao",
+   "platform_name": "Toutiao 今日头条",
+   "slug": "toutiao-1e5c840a6d6f",
+   "title_en": "SUV in Hebei is on the roof of the car.",
+   "title_zh": "河北一SUV压在小车车顶",
+   "url": "https://www.toutiao.com/trending/7714540025400836659/"
+  }
+ ]
+}
