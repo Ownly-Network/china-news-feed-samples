@@ -1,5 +1,5 @@
 {
- "count": 5,
+ "count": 6,
  "date": "2026-12-01",
  "items": [
   {
@@ -279,7 +279,13 @@
    "evidence": [
     "Dropped off while hot 热度高时突然消失: peak #8, last ranks #8 → #8 → #8 → #8 → #8 → #8",
     "Re-check after 10 min 复查: still gone from the list; search link still loads (HTTP 200) at Dec 1, 7:26 AM ET",
-    "Re-check after 1 h 复查: still gone from the list; search link still loads (HTTP 200) at Dec 1, 7:27 AM ET"
+    "Re-check after 1 h 复查: still gone from the list; search link still loads (HTTP 200) at Dec 1, 7:27 AM ET",
+    {
+     "published": null,
+     "source": "NZ Chinese Herald 新西兰中文先驱报",
+     "type": "Still covered elsewhere 其他来源仍有报道",
+     "url": "https://www.chineseherald.co.nz/news/lifestyle/top-ten-popular-buzzwords-2026/"
+    }
    ],
    "evidence_strength": "standard",
    "first_missing_et": "Dec 1, 3:35 AM ET",
@@ -291,13 +297,8 @@
    "last_seen_et": "Dec 1, 3:30 AM ET",
    "minutes_on_list": 55,
    "notable": false,
-   "official_line": {
-    "published": "2026-12-02 04:47:26",
-    "source": "Tencent News 腾讯网",
-    "title": "今日数据精选：年度十大流行语“词元”登顶；上海“落叶不扫”景观道上线",
-    "url": "https://new.qq.com/rain/a/20261202A03QIW00"
-   },
-   "official_line_zh": null,
+   "official_line": "No official comment found",
+   "official_line_zh": "未找到官方回应",
    "peak_rank": 8,
    "platform": "toutiao",
    "platform_name": "Toutiao 今日头条",
@@ -386,6 +387,33 @@
    "title_en": "You're not married?",
    "title_zh": "何炅李维嘉吴昕你们三不结婚了吗",
    "url": "https://s.weibo.com/weibo?q=%23%E4%BD%95%E7%82%85%E6%9D%8E%E7%BB%B4%E5%98%89%E5%90%B4%E6%98%95%E4%BD%A0%E4%BB%AC%E4%B8%89%E4%B8%8D%E7%BB%93%E5%A9%9A%E4%BA%86%E5%90%97%23&t=31&band_rank=9"
+  },
+  {
+   "day": "2026-12-01",
+   "evidence": [
+    "Dropped off while hot 热度高时突然消失: peak #6, last ranks #7 → #7 → #7 → #7 → #7 → #7",
+    "Re-check after 10 min 复查: still gone from the list; search link still loads (HTTP 200) at Dec 1, 10:02 AM ET",
+    "Re-check after 1 h 复查: still gone from the list; search link still loads (HTTP 200) at Dec 1, 10:53 AM ET"
+   ],
+   "evidence_strength": "standard",
+   "first_missing_et": "Dec 1, 9:50 AM ET",
+   "first_missing_iso": "2026-12-01T09:50:00-05:00",
+   "first_seen_et": "Dec 1, 8:38 AM ET",
+   "key": "toutiao|35岁保时捷女销冠再夺第一|2026-12-01T09:50:00-05:00",
+   "label": "Dropped off",
+   "label_zh": "已下榜",
+   "last_seen_et": "Dec 1, 9:44 AM ET",
+   "minutes_on_list": 66,
+   "notable": false,
+   "official_line": "No official comment found",
+   "official_line_zh": "未找到官方回应",
+   "peak_rank": 6,
+   "platform": "toutiao",
+   "platform_name": "Toutiao 今日头条",
+   "slug": "toutiao-fe2dbd4b41f0",
+   "title_en": "Thirty-five-year-old Porsche girl wins first.",
+   "title_zh": "35岁保时捷女销冠再夺第一",
+   "url": "https://www.toutiao.com/trending/7714266647192060425/"
   }
  ]
 }
