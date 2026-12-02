@@ -1,5 +1,5 @@
 {
- "count": 1,
+ "count": 2,
  "date": "2026-12-02",
  "items": [
   {
@@ -28,6 +28,33 @@
    "title_en": "SUV in Hebei is on the roof of the car.",
    "title_zh": "河北一SUV压在小车车顶",
    "url": "https://www.toutiao.com/trending/7714540025400836659/"
+  },
+  {
+   "day": "2026-12-02",
+   "evidence": [
+    "Dropped off while hot 热度高时突然消失: peak #9, last ranks #9 → #9 → #10 → #10 → #9 → #9",
+    "Re-check after 10 min 复查: still gone from the list; link check inconclusive at Dec 2, 9:24 AM ET",
+    "Re-check after 1 h 复查: still gone from the list; search link still loads (HTTP 200) at Dec 2, 10:01 AM ET"
+   ],
+   "evidence_strength": "standard",
+   "first_missing_et": "Dec 2, 9:00 AM ET",
+   "first_missing_iso": "2026-12-02T09:00:00-05:00",
+   "first_seen_et": "Dec 2, 8:21 AM ET",
+   "key": "toutiao|娃哈哈多个工厂停产发生了什么|2026-12-02T09:00:00-05:00",
+   "label": "Dropped off",
+   "label_zh": "已下榜",
+   "last_seen_et": "Dec 2, 8:55 AM ET",
+   "minutes_on_list": 34,
+   "notable": false,
+   "official_line": "No official comment found",
+   "official_line_zh": "未找到官方回应",
+   "peak_rank": 9,
+   "platform": "toutiao",
+   "platform_name": "Toutiao 今日头条",
+   "slug": "toutiao-ae3dd94c3b1a",
+   "title_en": "What happened to the closure of the Vakha factory?",
+   "title_zh": "娃哈哈多个工厂停产发生了什么",
+   "url": "https://www.toutiao.com/trending/7714657321271430682/"
   }
  ]
 }
