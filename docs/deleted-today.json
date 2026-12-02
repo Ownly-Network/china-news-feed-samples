@@ -1,23 +1,23 @@
 {
- "generated_at_et": "2026-12-02 08:20 ET",
+ "generated_at_et": "2026-12-02 09:30 ET",
  "window_hours": 24,
  "label": "dropped off (likely censored when there is hard evidence)",
  "note": "Left a hot list from the top 10 without sliding, early for that list, still gone 1 h later. A signal, not proof. Items with hard evidence are labeled Likely censored; the rest Dropped off.",
- "count": 6,
+ "count": 5,
  "cut": {
-  "flagged": 95,
-  "came back once before": 6,
-  "gone under 60 min": 0,
-  "not in the top 10 when it left": 29,
+  "flagged": 104,
+  "came back once before": 7,
+  "gone under 60 min": 7,
+  "not in the top 10 when it left": 27,
   "slid down before leaving": 1,
-  "on the list a normal length of time": 25,
+  "on the list a normal length of time": 31,
   "inside the list's normal rotation": 2,
   "still on another hot list": 16,
-  "left with other flagged topics (batch drop)": 2,
+  "left with other flagged topics (batch drop)": 1,
   "retitled": 0,
-  "topic still on the list": 8,
+  "topic still on the list": 7,
   "same story as a kept item": 0,
-  "kept": 6
+  "kept": 5
  },
  "items": [
   {
@@ -133,28 +133,6 @@
     "Dropped off while hot 热度高时突然消失: peak #8, last ranks #47 → #48 → #8 → #8 → #8 → #8",
     "Re-check after 10 min 复查: still gone from the list; search link still loads (HTTP 200) at Dec 1, 8:10 PM ET",
     "Re-check after 1 h 复查: still gone from the list; search link still loads (HTTP 200) at Dec 1, 9:17 PM ET"
-   ]
-  },
-  {
-   "platform": "weibo",
-   "platform_name": "Weibo 微博",
-   "title_zh": "何炅李维嘉吴昕你们三不结婚了吗",
-   "title_en": "You're not married?",
-   "label": "Dropped off",
-   "label_zh": "已下榜",
-   "evidence_strength": "standard",
-   "peak_rank": 9,
-   "first_seen_et": "Dec 1, 7:50 AM ET",
-   "last_seen_et": "Dec 1, 8:38 AM ET",
-   "first_missing_et": "Dec 1, 8:43 AM ET",
-   "minutes_on_list": 48,
-   "url": "https://s.weibo.com/weibo?q=%23%E4%BD%95%E7%82%85%E6%9D%8E%E7%BB%B4%E5%98%89%E5%90%B4%E6%98%95%E4%BD%A0%E4%BB%AC%E4%B8%89%E4%B8%8D%E7%BB%93%E5%A9%9A%E4%BA%86%E5%90%97%23&t=31&band_rank=9",
-   "official_line": "No official comment found",
-   "official_line_zh": "未找到官方回应",
-   "evidence": [
-    "Dropped off while hot 热度高时突然消失: peak #9, last ranks #16 → #16 → #14 → #16 → #15 → #9",
-    "Re-check after 10 min 复查: still gone from the list; link check inconclusive at Dec 1, 9:11 AM ET",
-    "Re-check after 1 h 复查: still gone from the list; link check inconclusive at Dec 1, 9:46 AM ET"
    ]
   }
  ]
