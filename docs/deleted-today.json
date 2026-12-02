@@ -1,19 +1,19 @@
 {
- "generated_at_et": "2026-12-01 23:34 ET",
+ "generated_at_et": "2026-12-02 00:40 ET",
  "window_hours": 24,
  "label": "dropped off (likely censored when there is hard evidence)",
  "note": "Left a hot list from the top 10 without sliding, early for that list, still gone 1 h later. A signal, not proof. Items with hard evidence are labeled Likely censored; the rest Dropped off.",
  "count": 7,
  "cut": {
-  "flagged": 99,
-  "came back once before": 4,
-  "gone under 60 min": 11,
-  "not in the top 10 when it left": 28,
+  "flagged": 101,
+  "came back once before": 5,
+  "gone under 60 min": 8,
+  "not in the top 10 when it left": 31,
   "slid down before leaving": 2,
-  "on the list a normal length of time": 21,
+  "on the list a normal length of time": 23,
   "inside the list's normal rotation": 0,
-  "still on another hot list": 15,
-  "left with other flagged topics (batch drop)": 3,
+  "still on another hot list": 13,
+  "left with other flagged topics (batch drop)": 4,
   "retitled": 1,
   "topic still on the list": 7,
   "same story as a kept item": 0,
@@ -43,6 +43,28 @@
    ]
   },
   {
+   "platform": "baidu",
+   "platform_name": "Baidu 百度",
+   "title_zh": "董明珠痛骂的“造车害虫”到底是谁",
+   "title_en": "Who the hell is Dong Myung-ju's \"car pest\"?",
+   "label": "Dropped off",
+   "label_zh": "已下榜",
+   "evidence_strength": "standard",
+   "peak_rank": 4,
+   "first_seen_et": "Dec 1, 8:55 PM ET",
+   "last_seen_et": "Dec 1, 10:54 PM ET",
+   "first_missing_et": "Dec 1, 11:00 PM ET",
+   "minutes_on_list": 119,
+   "url": "https://www.baidu.com/s?wd=%E8%91%A3%E6%98%8E%E7%8F%A0%E7%97%9B%E9%AA%82%E7%9A%84%E2%80%9C%E9%80%A0%E8%BD%A6%E5%AE%B3%E8%99%AB%E2%80%9D%E5%88%B0%E5%BA%95%E6%98%AF%E8%B0%81",
+   "official_line": "No official comment found",
+   "official_line_zh": "未找到官方回应",
+   "evidence": [
+    "Dropped off while hot 热度高时突然消失: peak #4, last ranks #4 → #4 → #4 → #4 → #4 → #4",
+    "Re-check after 10 min 复查: still gone from the list; search link still loads (HTTP 200) at Dec 1, 11:20 PM ET",
+    "Re-check after 1 h 复查: still gone from the list; search link still loads (HTTP 200) at Dec 2, 12:14 AM ET"
+   ]
+  },
+  {
    "platform": "toutiao",
    "platform_name": "Toutiao 今日头条",
    "title_zh": "张雪公布公司年货年终奖",
@@ -56,8 +78,13 @@
    "first_missing_et": "Dec 1, 8:45 PM ET",
    "minutes_on_list": 55,
    "url": "https://www.toutiao.com/trending/7714331052781847090/",
-   "official_line": "No official comment found",
-   "official_line_zh": "未找到官方回应",
+   "official_line": {
+    "source": "Tencent News 腾讯网",
+    "title": "豪横！张雪公司年货不只有茅台，还有其他，还有年终奖，且非常高",
+    "url": "https://new.qq.com/rain/a/20261202A08JI500",
+    "published": "2026-12-02 12:39:51"
+   },
+   "official_line_zh": null,
    "evidence": [
     "Dropped off while hot 热度高时突然消失: peak #6, last ranks #6 → #6 → #6 → #6 → #6 → #6",
     "Re-check after 10 min 复查: still gone from the list; search link still loads (HTTP 200) at Dec 1, 9:18 PM ET",
@@ -124,9 +151,9 @@
    "url": "https://www.toutiao.com/trending/7714299301186244123/",
    "official_line": {
     "source": "Tencent News 腾讯网",
-    "title": "娃哈哈下沙基地停工17天，员工收入与复产时间待解",
-    "url": "https://new.qq.com/rain/a/20261202A07SLK00",
-    "published": "2026-12-02 11:45:51"
+    "title": "月薪六七千骤降到400多！娃哈哈下沙基地停工，员工工资该怎么算？",
+    "url": "https://new.qq.com/rain/a/20261202A08KMI00",
+    "published": "2026-12-02 12:42:53"
    },
    "official_line_zh": null,
    "evidence": [
@@ -155,28 +182,6 @@
     "Dropped off while hot 热度高时突然消失: peak #9, last ranks #16 → #16 → #14 → #16 → #15 → #9",
     "Re-check after 10 min 复查: still gone from the list; link check inconclusive at Dec 1, 9:11 AM ET",
     "Re-check after 1 h 复查: still gone from the list; link check inconclusive at Dec 1, 9:46 AM ET"
-   ]
-  },
-  {
-   "platform": "baidu",
-   "platform_name": "Baidu 百度",
-   "title_zh": "2026尖叫之夜阵容持续官宣",
-   "title_en": "2026 Night of Scream, continuing the announcement.",
-   "label": "Dropped off",
-   "label_zh": "已下榜",
-   "evidence_strength": "standard",
-   "peak_rank": 9,
-   "first_seen_et": "Nov 30, 10:20 PM ET",
-   "last_seen_et": "Nov 30, 11:40 PM ET",
-   "first_missing_et": "Nov 30, 11:45 PM ET",
-   "minutes_on_list": 80,
-   "url": "https://www.baidu.com/s?wd=2026%E5%B0%96%E5%8F%AB%E4%B9%8B%E5%A4%9C%E9%98%B5%E5%AE%B9%E6%8C%81%E7%BB%AD%E5%AE%98%E5%AE%A3",
-   "official_line": "No official comment found",
-   "official_line_zh": "未找到官方回应",
-   "evidence": [
-    "Dropped off while hot 热度高时突然消失: peak #9, last ranks #9 → #9 → #9 → #9 → #9 → #9",
-    "Re-check after 10 min 复查: still gone from the list; search link still loads (HTTP 200) at Dec 1, 6:39 AM ET",
-    "Re-check after 1 h 复查: still gone from the list; search link still loads (HTTP 200) at Dec 1, 6:40 AM ET"
    ]
   }
  ]
