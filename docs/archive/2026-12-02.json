@@ -34,7 +34,13 @@
    "evidence": [
     "Dropped off while hot 热度高时突然消失: peak #9, last ranks #9 → #9 → #10 → #10 → #9 → #9",
     "Re-check after 10 min 复查: still gone from the list; link check inconclusive at Dec 2, 9:24 AM ET",
-    "Re-check after 1 h 复查: still gone from the list; search link still loads (HTTP 200) at Dec 2, 10:01 AM ET"
+    "Re-check after 1 h 复查: still gone from the list; search link still loads (HTTP 200) at Dec 2, 10:01 AM ET",
+    {
+     "published": null,
+     "source": "China Times 中時新聞網",
+     "type": "Still covered elsewhere 其他来源仍有报道",
+     "url": "https://www.chinatimes.com/realtimenews/20261202005151-260410?ctrack=mo_main_recmd_p09"
+    }
    ],
    "evidence_strength": "standard",
    "first_missing_et": "Dec 2, 9:00 AM ET",
@@ -46,8 +52,13 @@
    "last_seen_et": "Dec 2, 8:55 AM ET",
    "minutes_on_list": 34,
    "notable": false,
-   "official_line": "No official comment found",
-   "official_line_zh": "未找到官方回应",
+   "official_line": {
+    "published": "2026-12-03 01:11:34",
+    "source": "Tencent News 腾讯网",
+    "title": "娃哈哈多地工厂陷入停产风波！老员工坦言搞不懂宗馥莉，忧心工资无着落",
+    "url": "https://new.qq.com/rain/a/20261203A01GT000"
+   },
+   "official_line_zh": null,
    "peak_rank": 9,
    "platform": "toutiao",
    "platform_name": "Toutiao 今日头条",
