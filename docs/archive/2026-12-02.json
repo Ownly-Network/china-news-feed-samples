@@ -66,6 +66,7 @@
    "day": "2026-12-02",
    "evidence": [
     "Dropped off while hot 热度高时突然消失: peak #9, last ranks #9 → #9 → #9 → #9 → #9 → #9",
+    "Re-check after 10 min 复查: still gone from the list; search link still loads (HTTP 200) at Dec 3, 8:06 AM ET",
     {
      "published": "2026-12-03",
      "source": "Weibo 微博 trending history 热搜历史 (GitHub, justjavac)",
@@ -95,7 +96,7 @@
    "platform": "toutiao",
    "platform_name": "Toutiao 今日头条",
    "slug": "toutiao-85f4b5c84b14",
-   "title_en": "",
+   "title_en": "iOS input method is referred to as the Hollow of Terror",
    "title_zh": "iOS输入法被指文字恐怖谷",
    "url": "https://www.toutiao.com/trending/7714892242690932774/"
   },
