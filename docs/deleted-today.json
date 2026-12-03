@@ -1,23 +1,23 @@
 {
- "generated_at_et": "2026-12-03 08:11 ET",
+ "generated_at_et": "2026-12-03 09:20 ET",
  "window_hours": 24,
  "label": "dropped off (likely censored when there is hard evidence)",
  "note": "Left a hot list from the top 10 without sliding, early for that list, still gone 1 h later. A signal, not proof. Items with hard evidence are labeled Likely censored; the rest Dropped off.",
- "count": 3,
+ "count": 2,
  "cut": {
-  "flagged": 74,
+  "flagged": 73,
   "came back once before": 7,
-  "gone under 60 min": 6,
-  "not in the top 10 when it left": 30,
+  "gone under 60 min": 5,
+  "not in the top 10 when it left": 28,
   "slid down before leaving": 2,
-  "on the list a normal length of time": 19,
+  "on the list a normal length of time": 22,
   "inside the list's normal rotation": 1,
-  "still on another hot list": 1,
-  "left with other flagged topics (batch drop)": 5,
+  "still on another hot list": 2,
+  "left with other flagged topics (batch drop)": 4,
   "retitled": 0,
   "topic still on the list": 0,
   "same story as a kept item": 0,
-  "kept": 3
+  "kept": 2
  },
  "items": [
   {
@@ -42,7 +42,9 @@
    },
    "official_line_zh": null,
    "evidence": [
-    "Dropped off while hot 热度高时突然消失: peak #2, last ranks #2 → #2 → #2 → #2 → #2 → #2"
+    "Dropped off while hot 热度高时突然消失: peak #2, last ranks #2 → #2 → #2 → #2 → #2 → #2",
+    "Re-check after 10 min 复查: still gone from the list; search link still loads (HTTP 200) at Dec 3, 8:18 AM ET",
+    "Re-check after 1 h 复查: still gone from the list; search link still loads (HTTP 200) at Dec 3, 8:24 AM ET"
    ]
   },
   {
@@ -64,6 +66,7 @@
    "evidence": [
     "Dropped off while hot 热度高时突然消失: peak #9, last ranks #9 → #9 → #9 → #9 → #9 → #9",
     "Re-check after 10 min 复查: still gone from the list; search link still loads (HTTP 200) at Dec 3, 8:06 AM ET",
+    "Re-check after 1 h 复查: still gone from the list; search link still loads (HTTP 200) at Dec 3, 8:14 AM ET",
     {
      "type": "Matching entry on a censorship tracker / archive 审查追踪记录",
      "source": "Weibo 微博 trending history 热搜历史 (GitHub, justjavac)",
@@ -76,28 +79,6 @@
      "url": "https://s.weibo.com//weibo?q=%23%E8%8B%B9%E6%9E%9C%E5%AE%A2%E6%9C%8D%E5%9B%9E%E5%BA%94%E8%BE%93%E5%85%A5%E6%B3%95%E6%81%90%E6%80%96%E8%B0%B7%23&t=31&band_rank=8&Refer=top",
      "published": "2026-12-03"
     }
-   ]
-  },
-  {
-   "platform": "toutiao",
-   "platform_name": "Toutiao 今日头条",
-   "title_zh": "娃哈哈多个工厂停产发生了什么",
-   "title_en": "What happened to the closure of the Vakha factory?",
-   "label": "Dropped off",
-   "label_zh": "已下榜",
-   "evidence_strength": "standard",
-   "peak_rank": 9,
-   "first_seen_et": "Dec 2, 8:21 AM ET",
-   "last_seen_et": "Dec 2, 8:55 AM ET",
-   "first_missing_et": "Dec 2, 9:00 AM ET",
-   "minutes_on_list": 34,
-   "url": "https://www.toutiao.com/trending/7714657321271430682/",
-   "official_line": "No official comment found",
-   "official_line_zh": "未找到官方回应",
-   "evidence": [
-    "Dropped off while hot 热度高时突然消失: peak #9, last ranks #9 → #9 → #10 → #10 → #9 → #9",
-    "Re-check after 10 min 复查: still gone from the list; link check inconclusive at Dec 2, 9:24 AM ET",
-    "Re-check after 1 h 复查: still gone from the list; search link still loads (HTTP 200) at Dec 2, 10:01 AM ET"
    ]
   }
  ]

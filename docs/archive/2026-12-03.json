@@ -5,7 +5,9 @@
   {
    "day": "2026-12-03",
    "evidence": [
-    "Dropped off while hot 热度高时突然消失: peak #2, last ranks #2 → #2 → #2 → #2 → #2 → #2"
+    "Dropped off while hot 热度高时突然消失: peak #2, last ranks #2 → #2 → #2 → #2 → #2 → #2",
+    "Re-check after 10 min 复查: still gone from the list; search link still loads (HTTP 200) at Dec 3, 8:18 AM ET",
+    "Re-check after 1 h 复查: still gone from the list; search link still loads (HTTP 200) at Dec 3, 8:24 AM ET"
    ],
    "evidence_strength": "standard",
    "first_missing_et": "Dec 3, 2:35 AM ET",
