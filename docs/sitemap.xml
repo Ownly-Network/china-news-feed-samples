@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-<url><loc>https://ownly-network.github.io/china-news-feed-samples/</loc><lastmod>2026-12-02</lastmod></url>
+<url><loc>https://ownly-network.github.io/china-news-feed-samples/</loc><lastmod>2026-12-03</lastmod></url>
 <url><loc>https://ownly-network.github.io/china-news-feed-samples/privacy.html</loc></url>
-<url><loc>https://ownly-network.github.io/china-news-feed-samples/archive/index.html</loc><lastmod>2026-12-02</lastmod></url>
+<url><loc>https://ownly-network.github.io/china-news-feed-samples/archive/index.html</loc><lastmod>2026-12-03</lastmod></url>
 <url><loc>https://ownly-network.github.io/china-news-feed-samples/archive/2026-10-18.html</loc><lastmod>2026-10-18</lastmod></url>
 <url><loc>https://ownly-network.github.io/china-news-feed-samples/archive/2026-10-19.html</loc><lastmod>2026-10-19</lastmod></url>
 <url><loc>https://ownly-network.github.io/china-news-feed-samples/archive/2026-10-20.html</loc><lastmod>2026-10-20</lastmod></url>
@@ -49,6 +49,7 @@
 <url><loc>https://ownly-network.github.io/china-news-feed-samples/archive/2026-11-30.html</loc><lastmod>2026-11-30</lastmod></url>
 <url><loc>https://ownly-network.github.io/china-news-feed-samples/archive/2026-12-01.html</loc><lastmod>2026-12-01</lastmod></url>
 <url><loc>https://ownly-network.github.io/china-news-feed-samples/archive/2026-12-02.html</loc><lastmod>2026-12-02</lastmod></url>
+<url><loc>https://ownly-network.github.io/china-news-feed-samples/archive/2026-12-03.html</loc><lastmod>2026-12-03</lastmod></url>
 <url><loc>https://ownly-network.github.io/china-news-feed-samples/vanished/2026-10-18/zhihu-88589734f41c.html</loc><lastmod>2026-10-18</lastmod></url>
 <url><loc>https://ownly-network.github.io/china-news-feed-samples/vanished/2026-10-18/bilibili-0107fabc8622.html</loc><lastmod>2026-10-18</lastmod></url>
 <url><loc>https://ownly-network.github.io/china-news-feed-samples/vanished/2026-10-18/zhihu-bd6a2051503d.html</loc><lastmod>2026-10-18</lastmod></url>
@@ -215,4 +216,6 @@
 <url><loc>https://ownly-network.github.io/china-news-feed-samples/vanished/2026-11-30/toutiao-c31096e3dd9b.html</loc><lastmod>2026-11-30</lastmod></url>
 <url><loc>https://ownly-network.github.io/china-news-feed-samples/vanished/2026-11-30/bilibili-ad62086d6af5.html</loc><lastmod>2026-11-30</lastmod></url>
 <url><loc>https://ownly-network.github.io/china-news-feed-samples/vanished/2026-12-01/toutiao-8c1a6ac31eab.html</loc><lastmod>2026-12-01</lastmod></url>
+<url><loc>https://ownly-network.github.io/china-news-feed-samples/vanished/2026-12-02/toutiao-049c8f0b6bb2.html</loc><lastmod>2026-12-02</lastmod></url>
+<url><loc>https://ownly-network.github.io/china-news-feed-samples/vanished/2026-12-03/toutiao-1d45b0cbf89c.html</loc><lastmod>2026-12-03</lastmod></url>
 </urlset>

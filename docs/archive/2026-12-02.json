@@ -1,5 +1,5 @@
 {
- "count": 2,
+ "count": 4,
  "date": "2026-12-02",
  "items": [
   {
@@ -61,6 +61,68 @@
    "title_en": "What happened to the closure of the Vakha factory?",
    "title_zh": "娃哈哈多个工厂停产发生了什么",
    "url": "https://www.toutiao.com/trending/7714657321271430682/"
+  },
+  {
+   "day": "2026-12-02",
+   "evidence": [
+    "Dropped off while hot 热度高时突然消失: peak #9, last ranks #9 → #9 → #9 → #9 → #9 → #9",
+    {
+     "published": "2026-12-03",
+     "source": "Weibo 微博 trending history 热搜历史 (GitHub, justjavac)",
+     "type": "Matching entry on a censorship tracker / archive 审查追踪记录",
+     "url": "https://s.weibo.com//weibo?q=iOS%E8%BE%93%E5%85%A5%E6%B3%95%20%E6%96%87%E5%AD%97%E6%81%90%E6%80%96%E8%B0%B7&t=31&band_rank=7&Refer=top"
+    },
+    {
+     "published": "2026-12-03",
+     "source": "Weibo 微博 trending history 热搜历史 (GitHub, justjavac)",
+     "type": "Matching entry on a censorship tracker / archive 审查追踪记录",
+     "url": "https://s.weibo.com//weibo?q=%23%E8%8B%B9%E6%9E%9C%E5%AE%A2%E6%9C%8D%E5%9B%9E%E5%BA%94%E8%BE%93%E5%85%A5%E6%B3%95%E6%81%90%E6%80%96%E8%B0%B7%23&t=31&band_rank=8&Refer=top"
+    }
+   ],
+   "evidence_strength": "standard",
+   "first_missing_et": "Dec 2, 11:45 PM ET",
+   "first_missing_iso": "2026-12-02T23:45:00-05:00",
+   "first_seen_et": "Dec 2, 10:55 PM ET",
+   "key": "toutiao|iOS输入法被指文字恐怖谷|2026-12-02T23:45:00-05:00",
+   "label": "Dropped off",
+   "label_zh": "已下榜",
+   "last_seen_et": "Dec 2, 11:40 PM ET",
+   "minutes_on_list": 45,
+   "notable": false,
+   "official_line": "No official comment found",
+   "official_line_zh": "未找到官方回应",
+   "peak_rank": 9,
+   "platform": "toutiao",
+   "platform_name": "Toutiao 今日头条",
+   "slug": "toutiao-85f4b5c84b14",
+   "title_en": "",
+   "title_zh": "iOS输入法被指文字恐怖谷",
+   "url": "https://www.toutiao.com/trending/7714892242690932774/"
+  },
+  {
+   "day": "2026-12-02",
+   "evidence": [
+    "Dropped off while hot 热度高时突然消失: peak #2, last ranks #2 → #2 → #2 → #2 → #2 → #2"
+   ],
+   "evidence_strength": "standard",
+   "first_missing_et": "Dec 2, 11:50 PM ET",
+   "first_missing_iso": "2026-12-02T23:50:00-05:00",
+   "first_seen_et": "Dec 2, 10:03 PM ET",
+   "key": "toutiao|张雪峰公司现状曝光|2026-12-02T23:50:00-05:00",
+   "label": "Dropped off",
+   "label_zh": "已下榜",
+   "last_seen_et": "Dec 2, 11:45 PM ET",
+   "minutes_on_list": 102,
+   "notable": true,
+   "official_line": "No official comment found",
+   "official_line_zh": "未找到官方回应",
+   "peak_rank": 2,
+   "platform": "toutiao",
+   "platform_name": "Toutiao 今日头条",
+   "slug": "toutiao-049c8f0b6bb2",
+   "title_en": "Zhang Snowflake's status is exposed.",
+   "title_zh": "张雪峰公司现状曝光",
+   "url": "https://www.toutiao.com/trending/7714338393135726655/"
   }
  ]
 }

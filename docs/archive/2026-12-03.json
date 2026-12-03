@@ -1,0 +1,36 @@
+{
+ "count": 1,
+ "date": "2026-12-03",
+ "items": [
+  {
+   "day": "2026-12-03",
+   "evidence": [
+    "Dropped off while hot 热度高时突然消失: peak #2, last ranks #2 → #2 → #2 → #2 → #2 → #2"
+   ],
+   "evidence_strength": "standard",
+   "first_missing_et": "Dec 3, 2:35 AM ET",
+   "first_missing_iso": "2026-12-03T02:35:00-05:00",
+   "first_seen_et": "Dec 3, 1:30 AM ET",
+   "key": "toutiao|于东来与迪厅亲密互动女子再见面|2026-12-03T02:35:00-05:00",
+   "label": "Dropped off",
+   "label_zh": "已下榜",
+   "last_seen_et": "Dec 3, 2:30 AM ET",
+   "minutes_on_list": 60,
+   "notable": true,
+   "official_line": {
+    "published": "2026-12-03 13:01:14",
+    "source": "NetEase News 网易新闻",
+    "title": "于东来与深圳迪厅亲密互动女子再见面 开车带她兜风",
+    "url": "https://www.163.com/dy/article/LD7MRN8N053469LG.html"
+   },
+   "official_line_zh": null,
+   "peak_rank": 2,
+   "platform": "toutiao",
+   "platform_name": "Toutiao 今日头条",
+   "slug": "toutiao-1d45b0cbf89c",
+   "title_en": "",
+   "title_zh": "于东来与迪厅亲密互动女子再见面",
+   "url": "https://www.toutiao.com/trending/7714595194746290218/"
+  }
+ ]
+}
