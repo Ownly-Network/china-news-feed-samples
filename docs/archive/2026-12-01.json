@@ -425,8 +425,13 @@
    "last_seen_et": "Dec 1, 10:54 PM ET",
    "minutes_on_list": 119,
    "notable": false,
-   "official_line": "No official comment found",
-   "official_line_zh": "未找到官方回应",
+   "official_line": {
+    "published": "",
+    "source": "Huxiu 虎嗅",
+    "title": "原创 董明珠痛骂的造车害虫，到底是谁？",
+    "url": "https://www.huxiu.com/article/4909572.html"
+   },
+   "official_line_zh": null,
    "peak_rank": 4,
    "platform": "baidu",
    "platform_name": "Baidu 百度",

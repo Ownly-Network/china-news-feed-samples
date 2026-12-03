@@ -46,8 +46,13 @@
    "last_seen_et": "Dec 2, 8:55 AM ET",
    "minutes_on_list": 34,
    "notable": false,
-   "official_line": "No official comment found",
-   "official_line_zh": "未找到官方回应",
+   "official_line": {
+    "published": "",
+    "source": "Huxiu 虎嗅",
+    "title": "停产风波中的娃哈哈员工：“搞不懂宗馥莉要干什么”",
+    "url": "https://www.huxiu.com/article/4909734.html"
+   },
+   "official_line_zh": null,
    "peak_rank": 9,
    "platform": "toutiao",
    "platform_name": "Toutiao 今日头条",
