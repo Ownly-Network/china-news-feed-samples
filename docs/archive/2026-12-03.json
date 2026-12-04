@@ -1,5 +1,5 @@
 {
- "count": 1,
+ "count": 2,
  "date": "2026-12-03",
  "items": [
   {
@@ -33,6 +33,39 @@
    "title_en": "I'll see you at the disco.",
    "title_zh": "于东来与迪厅亲密互动女子再见面",
    "url": "https://www.toutiao.com/trending/7714595194746290218/"
+  },
+  {
+   "day": "2026-12-03",
+   "evidence": [
+    "Dropped off while hot 热度高时突然消失: peak #3, last ranks #5 → #5 → #5 → #5 → #5 → #5",
+    "Re-check after 10 min 复查: still gone from the list; link check inconclusive at Dec 3, 6:26 PM ET",
+    "Re-check after 1 h 复查: still gone from the list; link check inconclusive at Dec 3, 7:14 PM ET",
+    {
+     "published": null,
+     "source": "International Daily News 国际日报 (Indonesia)",
+     "type": "Still covered elsewhere 其他来源仍有报道",
+     "url": "https://hmguojiribao.com/205275/"
+    }
+   ],
+   "evidence_strength": "standard",
+   "first_missing_et": "Dec 3, 6:10 PM ET",
+   "first_missing_iso": "2026-12-03T18:10:00-05:00",
+   "first_seen_et": "Dec 3, 1:40 PM ET",
+   "key": "zhihu|为什么这次蓝营输的特别惨？|2026-12-03T18:10:00-05:00",
+   "label": "Dropped off",
+   "label_zh": "已下榜",
+   "last_seen_et": "Dec 3, 6:05 PM ET",
+   "minutes_on_list": 265,
+   "notable": true,
+   "official_line": "No official comment found",
+   "official_line_zh": "未找到官方回应",
+   "peak_rank": 3,
+   "platform": "zhihu",
+   "platform_name": "Zhihu 知乎",
+   "slug": "zhihu-a8a81c059c90",
+   "title_en": "Why is this Blue Battalion losing so bad?",
+   "title_zh": "为什么这次蓝营输的特别惨？",
+   "url": "https://www.zhihu.com/question/2110393262230061000"
   }
  ]
 }

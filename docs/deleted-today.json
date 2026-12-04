@@ -1,23 +1,23 @@
 {
- "generated_at_et": "2026-12-03 18:24 ET",
+ "generated_at_et": "2026-12-03 19:33 ET",
  "window_hours": 24,
  "label": "dropped off (likely censored when there is hard evidence)",
  "note": "Left a hot list from the top 10 without sliding, early for that list, still gone 1 h later. A signal, not proof. Items with hard evidence are labeled Likely censored; the rest Dropped off.",
- "count": 2,
+ "count": 3,
  "cut": {
   "flagged": 73,
   "came back once before": 7,
-  "gone under 60 min": 0,
-  "not in the top 10 when it left": 30,
+  "gone under 60 min": 4,
+  "not in the top 10 when it left": 27,
   "slid down before leaving": 2,
-  "on the list a normal length of time": 22,
+  "on the list a normal length of time": 20,
   "inside the list's normal rotation": 2,
-  "still on another hot list": 3,
+  "still on another hot list": 2,
   "left with other flagged topics (batch drop)": 5,
-  "retitled": 0,
+  "retitled": 1,
   "topic still on the list": 0,
   "same story as a kept item": 0,
-  "kept": 2
+  "kept": 3
  },
  "items": [
   {
@@ -45,6 +45,34 @@
     "Dropped off while hot 热度高时突然消失: peak #2, last ranks #2 → #2 → #2 → #2 → #2 → #2",
     "Re-check after 10 min 复查: still gone from the list; search link still loads (HTTP 200) at Dec 3, 8:18 AM ET",
     "Re-check after 1 h 复查: still gone from the list; search link still loads (HTTP 200) at Dec 3, 8:24 AM ET"
+   ]
+  },
+  {
+   "platform": "zhihu",
+   "platform_name": "Zhihu 知乎",
+   "title_zh": "为什么这次蓝营输的特别惨？",
+   "title_en": "Why is this Blue Battalion losing so bad?",
+   "label": "Dropped off",
+   "label_zh": "已下榜",
+   "evidence_strength": "standard",
+   "peak_rank": 3,
+   "first_seen_et": "Dec 3, 1:40 PM ET",
+   "last_seen_et": "Dec 3, 6:05 PM ET",
+   "first_missing_et": "Dec 3, 6:10 PM ET",
+   "minutes_on_list": 265,
+   "url": "https://www.zhihu.com/question/2110393262230061000",
+   "official_line": "No official comment found",
+   "official_line_zh": "未找到官方回应",
+   "evidence": [
+    "Dropped off while hot 热度高时突然消失: peak #3, last ranks #5 → #5 → #5 → #5 → #5 → #5",
+    "Re-check after 10 min 复查: still gone from the list; link check inconclusive at Dec 3, 6:26 PM ET",
+    "Re-check after 1 h 复查: still gone from the list; link check inconclusive at Dec 3, 7:14 PM ET",
+    {
+     "type": "Still covered elsewhere 其他来源仍有报道",
+     "source": "International Daily News 国际日报 (Indonesia)",
+     "url": "https://hmguojiribao.com/205275/",
+     "published": null
+    }
    ]
   },
   {
