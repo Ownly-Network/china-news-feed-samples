@@ -1,5 +1,5 @@
 {
- "count": 2,
+ "count": 3,
  "date": "2026-12-04",
  "items": [
   {
@@ -55,6 +55,33 @@
    "title_en": "Free fish pay taxes for selling personal idle items.",
    "title_zh": "闲鱼回应卖个人闲置品要交税",
    "url": "https://www.toutiao.com/trending/7715306306819670578/"
+  },
+  {
+   "day": "2026-12-04",
+   "evidence": [
+    "Dropped off while hot 热度高时突然消失: peak #5, last ranks #22 → #5 → #6 → #8",
+    "Re-check after 10 min 复查: still gone from the list; search link still loads (HTTP 200) at Dec 4, 9:34 AM ET",
+    "Re-check after 1 h 复查: still gone from the list; search link still loads (HTTP 200) at Dec 4, 10:27 AM ET"
+   ],
+   "evidence_strength": "standard",
+   "first_missing_et": "Dec 4, 9:15 AM ET",
+   "first_missing_iso": "2026-12-04T09:15:00-05:00",
+   "first_seen_et": "Dec 4, 8:20 AM ET",
+   "key": "toutiao|泽连斯基宣布捷报自己人为何不买账|2026-12-04T09:15:00-05:00",
+   "label": "Dropped off",
+   "label_zh": "已下榜",
+   "last_seen_et": "Dec 4, 9:09 AM ET",
+   "minutes_on_list": 49,
+   "notable": false,
+   "official_line": "No official comment found",
+   "official_line_zh": "未找到官方回应",
+   "peak_rank": 5,
+   "platform": "toutiao",
+   "platform_name": "Toutiao 今日头条",
+   "slug": "toutiao-2dcb8630de4f",
+   "title_en": "Zelensky announces why his people don't pay.",
+   "title_zh": "泽连斯基宣布捷报自己人为何不买账",
+   "url": "https://www.toutiao.com/trending/7715401302087306771/"
   }
  ]
 }
