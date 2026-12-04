@@ -1,5 +1,5 @@
 {
- "count": 2,
+ "count": 3,
  "date": "2026-12-03",
  "items": [
   {
@@ -66,6 +66,33 @@
    "title_en": "Why is this Blue Battalion losing so bad?",
    "title_zh": "为什么这次蓝营输的特别惨？",
    "url": "https://www.zhihu.com/question/2110393262230061000"
+  },
+  {
+   "day": "2026-12-03",
+   "evidence": [
+    "Dropped off while hot 热度高时突然消失: peak #1, last ranks #1 → #1 → #1 → #1 → #1 → #1",
+    "Re-check after 10 min 复查: still gone from the list; search link still loads (HTTP 200) at Dec 3, 7:20 PM ET",
+    "Re-check after 1 h 复查: still gone from the list; search link still loads (HTTP 200) at Dec 3, 8:08 PM ET"
+   ],
+   "evidence_strength": "standard",
+   "first_missing_et": "Dec 3, 7:06 PM ET",
+   "first_missing_iso": "2026-12-03T19:06:00-05:00",
+   "first_seen_et": "Dec 3, 6:10 PM ET",
+   "key": "toutiao|美股收盘：网安股集体飙升超13%|2026-12-03T19:06:00-05:00",
+   "label": "Dropped off",
+   "label_zh": "已下榜",
+   "last_seen_et": "Dec 3, 7:02 PM ET",
+   "minutes_on_list": 52,
+   "notable": true,
+   "official_line": "No official comment found",
+   "official_line_zh": "未找到官方回应",
+   "peak_rank": 1,
+   "platform": "toutiao",
+   "platform_name": "Toutiao 今日头条",
+   "slug": "toutiao-f661d60547a0",
+   "title_en": "United States stock collection: Net shares up by 13%.",
+   "title_zh": "美股收盘：网安股集体飙升超13%",
+   "url": "https://www.toutiao.com/trending/7715213472568446527/"
   }
  ]
 }
