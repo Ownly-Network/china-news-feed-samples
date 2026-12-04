@@ -1,5 +1,5 @@
 {
- "count": 3,
+ "count": 4,
  "date": "2026-12-04",
  "items": [
   {
@@ -28,6 +28,33 @@
    "title_en": "Why does the United States keep the Chinese car out of the door forever?",
    "title_zh": "美国为何要把中国车永久挡在门外",
    "url": "https://www.toutiao.com/trending/7715283964058960411/"
+  },
+  {
+   "day": "2026-12-04",
+   "evidence": [
+    "Dropped off while hot 热度高时突然消失: peak #10, last ranks #10 → #10 → #10 → #10 → #10 → #10",
+    "Re-check after 10 min 复查: still gone from the list; search link still loads (HTTP 200) at Dec 4, 7:25 AM ET",
+    "Re-check after 1 h 复查: still gone from the list; search link still loads (HTTP 200) at Dec 4, 7:28 AM ET"
+   ],
+   "evidence_strength": "standard",
+   "first_missing_et": "Dec 4, 5:00 AM ET",
+   "first_missing_iso": "2026-12-04T05:00:00-05:00",
+   "first_seen_et": "Dec 4, 3:30 AM ET",
+   "key": "baidu|空军飞行员英姿飒爽气场十足|2026-12-04T05:00:00-05:00",
+   "label": "Dropped off",
+   "label_zh": "已下榜",
+   "last_seen_et": "Dec 4, 4:55 AM ET",
+   "minutes_on_list": 85,
+   "notable": false,
+   "official_line": "No official comment found",
+   "official_line_zh": "未找到官方回应",
+   "peak_rank": 10,
+   "platform": "baidu",
+   "platform_name": "Baidu 百度",
+   "slug": "baidu-5e0334260d42",
+   "title_en": "Air Force pilots have a very good air field.",
+   "title_zh": "空军飞行员英姿飒爽气场十足",
+   "url": "https://www.baidu.com/s?wd=%E7%A9%BA%E5%86%9B%E9%A3%9E%E8%A1%8C%E5%91%98%E8%8B%B1%E5%A7%BF%E9%A3%92%E7%88%BD%E6%B0%94%E5%9C%BA%E5%8D%81%E8%B6%B3"
   },
   {
    "day": "2026-12-04",
@@ -61,7 +88,13 @@
    "evidence": [
     "Dropped off while hot 热度高时突然消失: peak #5, last ranks #22 → #5 → #6 → #8",
     "Re-check after 10 min 复查: still gone from the list; search link still loads (HTTP 200) at Dec 4, 9:34 AM ET",
-    "Re-check after 1 h 复查: still gone from the list; search link still loads (HTTP 200) at Dec 4, 10:27 AM ET"
+    "Re-check after 1 h 复查: still gone from the list; search link still loads (HTTP 200) at Dec 4, 10:27 AM ET",
+    {
+     "published": null,
+     "source": "NTD 新唐人電視台",
+     "type": "Still covered elsewhere 其他来源仍有报道",
+     "url": "https://www.ntdtv.com/b5/2026/12/04/a104156289.html"
+    }
    ],
    "evidence_strength": "standard",
    "first_missing_et": "Dec 4, 9:15 AM ET",
