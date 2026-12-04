@@ -1,0 +1,60 @@
+{
+ "count": 2,
+ "date": "2026-12-04",
+ "items": [
+  {
+   "day": "2026-12-04",
+   "evidence": [
+    "Dropped off while hot 热度高时突然消失: peak #5, last ranks #34 → #6 → #22 → #5 → #13 → #5",
+    "Re-check after 10 min 复查: still gone from the list; search link still loads (HTTP 200) at Dec 4, 6:48 AM ET",
+    "Re-check after 1 h 复查: still gone from the list; search link still loads (HTTP 200) at Dec 4, 7:14 AM ET"
+   ],
+   "evidence_strength": "standard",
+   "first_missing_et": "Dec 4, 1:25 AM ET",
+   "first_missing_iso": "2026-12-04T01:25:00-05:00",
+   "first_seen_et": "Dec 4, 12:45 AM ET",
+   "key": "toutiao|美国为何要把中国车永久挡在门外|2026-12-04T01:25:00-05:00",
+   "label": "Dropped off",
+   "label_zh": "已下榜",
+   "last_seen_et": "Dec 4, 1:20 AM ET",
+   "minutes_on_list": 35,
+   "notable": false,
+   "official_line": "No official comment found",
+   "official_line_zh": "未找到官方回应",
+   "peak_rank": 5,
+   "platform": "toutiao",
+   "platform_name": "Toutiao 今日头条",
+   "slug": "toutiao-f764b6c08e6d",
+   "title_en": "Why does the United States keep the Chinese car out of the door forever?",
+   "title_zh": "美国为何要把中国车永久挡在门外",
+   "url": "https://www.toutiao.com/trending/7715283964058960411/"
+  },
+  {
+   "day": "2026-12-04",
+   "evidence": [
+    "Dropped off while hot 热度高时突然消失: peak #7, last ranks #7 → #7 → #7 → #7 → #7 → #7",
+    "Re-check after 10 min 复查: still gone from the list; search link still loads (HTTP 200) at Dec 4, 8:36 AM ET",
+    "Re-check after 1 h 复查: still gone from the list; search link still loads (HTTP 200) at Dec 4, 9:20 AM ET"
+   ],
+   "evidence_strength": "standard",
+   "first_missing_et": "Dec 4, 6:55 AM ET",
+   "first_missing_iso": "2026-12-04T06:55:00-05:00",
+   "first_seen_et": "Dec 4, 5:05 AM ET",
+   "key": "toutiao|闲鱼回应卖个人闲置品要交税|2026-12-04T06:55:00-05:00",
+   "label": "Dropped off",
+   "label_zh": "已下榜",
+   "last_seen_et": "Dec 4, 6:50 AM ET",
+   "minutes_on_list": 105,
+   "notable": false,
+   "official_line": "No official comment found",
+   "official_line_zh": "未找到官方回应",
+   "peak_rank": 7,
+   "platform": "toutiao",
+   "platform_name": "Toutiao 今日头条",
+   "slug": "toutiao-8e8426d72a99",
+   "title_en": "Free fish pay taxes for selling personal idle items.",
+   "title_zh": "闲鱼回应卖个人闲置品要交税",
+   "url": "https://www.toutiao.com/trending/7715306306819670578/"
+  }
+ ]
+}

@@ -1,5 +1,5 @@
 {
- "count": 3,
+ "count": 4,
  "date": "2026-12-03",
  "items": [
   {
@@ -93,6 +93,33 @@
    "title_en": "United States stock collection: Net shares up by 13%.",
    "title_zh": "美股收盘：网安股集体飙升超13%",
    "url": "https://www.toutiao.com/trending/7715213472568446527/"
+  },
+  {
+   "day": "2026-12-03",
+   "evidence": [
+    "Dropped off while hot 热度高时突然消失: peak #2, last ranks #2 → #2 → #2 → #2 → #2 → #2",
+    "Re-check after 10 min 复查: still gone from the list; link check inconclusive at Dec 3, 7:59 PM ET",
+    "Re-check after 1 h 复查: still gone from the list; search link still loads (HTTP 200) at Dec 3, 9:26 PM ET"
+   ],
+   "evidence_strength": "standard",
+   "first_missing_et": "Dec 3, 7:22 PM ET",
+   "first_missing_iso": "2026-12-03T19:22:00-05:00",
+   "first_seen_et": "Dec 3, 6:35 PM ET",
+   "key": "toutiao|张恒：羁押1023天最煎熬的是担心家人|2026-12-03T19:22:00-05:00",
+   "label": "Dropped off",
+   "label_zh": "已下榜",
+   "last_seen_et": "Dec 3, 7:17 PM ET",
+   "minutes_on_list": 42,
+   "notable": true,
+   "official_line": "No official comment found",
+   "official_line_zh": "未找到官方回应",
+   "peak_rank": 2,
+   "platform": "toutiao",
+   "platform_name": "Toutiao 今日头条",
+   "slug": "toutiao-ec2a6e6a8771",
+   "title_en": "Zhang Zhang: The worst part of the 1023 days of detention is worrying about family.",
+   "title_zh": "张恒：羁押1023天最煎熬的是担心家人",
+   "url": "https://www.toutiao.com/trending/7714849629964255753/"
   }
  ]
 }
