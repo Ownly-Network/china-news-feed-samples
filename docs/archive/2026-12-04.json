@@ -1,5 +1,5 @@
 {
- "count": 4,
+ "count": 5,
  "date": "2026-12-04",
  "items": [
   {
@@ -73,8 +73,13 @@
    "last_seen_et": "Dec 4, 6:50 AM ET",
    "minutes_on_list": 105,
    "notable": false,
-   "official_line": "No official comment found",
-   "official_line_zh": "未找到官方回应",
+   "official_line": {
+    "published": "2026-12-04T14:53:01Z",
+    "source": "IT Home IT之家",
+    "title": "税务部门明确：个人折价出售闲置物品无需缴纳个税",
+    "url": "https://www.ithome.com/1/037/302.htm"
+   },
+   "official_line_zh": null,
    "peak_rank": 7,
    "platform": "toutiao",
    "platform_name": "Toutiao 今日头条",
@@ -88,13 +93,7 @@
    "evidence": [
     "Dropped off while hot 热度高时突然消失: peak #5, last ranks #22 → #5 → #6 → #8",
     "Re-check after 10 min 复查: still gone from the list; search link still loads (HTTP 200) at Dec 4, 9:34 AM ET",
-    "Re-check after 1 h 复查: still gone from the list; search link still loads (HTTP 200) at Dec 4, 10:27 AM ET",
-    {
-     "published": null,
-     "source": "NTD 新唐人電視台",
-     "type": "Still covered elsewhere 其他来源仍有报道",
-     "url": "https://www.ntdtv.com/b5/2026/12/04/a104156289.html"
-    }
+    "Re-check after 1 h 复查: still gone from the list; search link still loads (HTTP 200) at Dec 4, 10:27 AM ET"
    ],
    "evidence_strength": "standard",
    "first_missing_et": "Dec 4, 9:15 AM ET",
@@ -115,6 +114,33 @@
    "title_en": "Zelensky announces why his people don't pay.",
    "title_zh": "泽连斯基宣布捷报自己人为何不买账",
    "url": "https://www.toutiao.com/trending/7715401302087306771/"
+  },
+  {
+   "day": "2026-12-04",
+   "evidence": [
+    "Dropped off while hot 热度高时突然消失: peak #5, last ranks #47 → #26 → #27 → #44 → #42 → #5",
+    "Re-check after 10 min 复查: still gone from the list; search link still loads (HTTP 200) at Dec 4, 12:09 PM ET",
+    "Re-check after 1 h 复查: still gone from the list; search link still loads (HTTP 200) at Dec 4, 1:04 PM ET"
+   ],
+   "evidence_strength": "standard",
+   "first_missing_et": "Dec 4, 11:50 AM ET",
+   "first_missing_iso": "2026-12-04T11:50:00-05:00",
+   "first_seen_et": "Dec 4, 9:57 AM ET",
+   "key": "toutiao|海外网友组团交中餐作业|2026-12-04T11:50:00-05:00",
+   "label": "Dropped off",
+   "label_zh": "已下榜",
+   "last_seen_et": "Dec 4, 11:43 AM ET",
+   "minutes_on_list": 106,
+   "notable": false,
+   "official_line": "No official comment found",
+   "official_line_zh": "未找到官方回应",
+   "peak_rank": 5,
+   "platform": "toutiao",
+   "platform_name": "Toutiao 今日头条",
+   "slug": "toutiao-0f1c5c52bbbd",
+   "title_en": "Overseas Friends Group delivers Chinese food homework",
+   "title_zh": "海外网友组团交中餐作业",
+   "url": "https://www.toutiao.com/trending/7714445032816837158/"
   }
  ]
 }

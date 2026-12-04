@@ -1,13 +1,13 @@
 {
- "generated_at_et": "2026-12-04 12:13 ET",
+ "generated_at_et": "2026-12-04 13:33 ET",
  "window_hours": 24,
  "label": "dropped off (likely censored when there is hard evidence)",
  "note": "Left a hot list from the top 10 without sliding, early for that list, still gone 1 h later. A signal, not proof. Items with hard evidence are labeled Likely censored; the rest Dropped off.",
- "count": 7,
+ "count": 8,
  "cut": {
   "flagged": 81,
   "came back once before": 1,
-  "gone under 60 min": 1,
+  "gone under 60 min": 0,
   "not in the top 10 when it left": 34,
   "slid down before leaving": 0,
   "on the list a normal length of time": 20,
@@ -17,7 +17,7 @@
   "retitled": 1,
   "topic still on the list": 5,
   "same story as a kept item": 0,
-  "kept": 7
+  "kept": 8
  },
  "items": [
   {
@@ -95,6 +95,28 @@
   {
    "platform": "toutiao",
    "platform_name": "Toutiao 今日头条",
+   "title_zh": "海外网友组团交中餐作业",
+   "title_en": "Overseas Friends Group delivers Chinese food homework",
+   "label": "Dropped off",
+   "label_zh": "已下榜",
+   "evidence_strength": "standard",
+   "peak_rank": 5,
+   "first_seen_et": "Dec 4, 9:57 AM ET",
+   "last_seen_et": "Dec 4, 11:43 AM ET",
+   "first_missing_et": "Dec 4, 11:50 AM ET",
+   "minutes_on_list": 106,
+   "url": "https://www.toutiao.com/trending/7714445032816837158/",
+   "official_line": "No official comment found",
+   "official_line_zh": "未找到官方回应",
+   "evidence": [
+    "Dropped off while hot 热度高时突然消失: peak #5, last ranks #47 → #26 → #27 → #44 → #42 → #5",
+    "Re-check after 10 min 复查: still gone from the list; search link still loads (HTTP 200) at Dec 4, 12:09 PM ET",
+    "Re-check after 1 h 复查: still gone from the list; search link still loads (HTTP 200) at Dec 4, 1:04 PM ET"
+   ]
+  },
+  {
+   "platform": "toutiao",
+   "platform_name": "Toutiao 今日头条",
    "title_zh": "泽连斯基宣布捷报自己人为何不买账",
    "title_en": "Zelensky announces why his people don't pay.",
    "label": "Dropped off",
@@ -111,13 +133,7 @@
    "evidence": [
     "Dropped off while hot 热度高时突然消失: peak #5, last ranks #22 → #5 → #6 → #8",
     "Re-check after 10 min 复查: still gone from the list; search link still loads (HTTP 200) at Dec 4, 9:34 AM ET",
-    "Re-check after 1 h 复查: still gone from the list; search link still loads (HTTP 200) at Dec 4, 10:27 AM ET",
-    {
-     "type": "Still covered elsewhere 其他来源仍有报道",
-     "source": "NTD 新唐人電視台",
-     "url": "https://www.ntdtv.com/b5/2026/12/04/a104156289.html",
-     "published": null
-    }
+    "Re-check after 1 h 复查: still gone from the list; search link still loads (HTTP 200) at Dec 4, 10:27 AM ET"
    ]
   },
   {
@@ -156,8 +172,13 @@
    "first_missing_et": "Dec 4, 6:55 AM ET",
    "minutes_on_list": 105,
    "url": "https://www.toutiao.com/trending/7715306306819670578/",
-   "official_line": "No official comment found",
-   "official_line_zh": "未找到官方回应",
+   "official_line": {
+    "source": "IT Home IT之家",
+    "title": "税务部门明确：个人折价出售闲置物品无需缴纳个税",
+    "url": "https://www.ithome.com/1/037/302.htm",
+    "published": "2026-12-04T14:53:01Z"
+   },
+   "official_line_zh": null,
    "evidence": [
     "Dropped off while hot 热度高时突然消失: peak #7, last ranks #7 → #7 → #7 → #7 → #7 → #7",
     "Re-check after 10 min 复查: still gone from the list; search link still loads (HTTP 200) at Dec 4, 8:36 AM ET",
