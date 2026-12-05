@@ -1,23 +1,23 @@
 {
- "generated_at_et": "2026-12-05 11:07 ET",
+ "generated_at_et": "2026-12-05 14:07 ET",
  "window_hours": 24,
  "label": "dropped off (likely censored when there is hard evidence)",
  "note": "Left a hot list from the top 10 without sliding, early for that list, still gone 1 h later. A signal, not proof. Items with hard evidence are labeled Likely censored; the rest Dropped off.",
- "count": 6,
+ "count": 4,
  "cut": {
-  "flagged": 121,
+  "flagged": 116,
   "came back once before": 3,
-  "gone under 60 min": 3,
+  "gone under 60 min": 0,
   "not in the top 10 when it left": 38,
   "slid down before leaving": 1,
-  "on the list a normal length of time": 30,
-  "inside the list's normal rotation": 2,
+  "on the list a normal length of time": 31,
+  "inside the list's normal rotation": 1,
   "still on another hot list": 21,
   "left with other flagged topics (batch drop)": 10,
   "retitled": 1,
   "topic still on the list": 6,
   "same story as a kept item": 0,
-  "kept": 6
+  "kept": 4
  },
  "items": [
   {
@@ -70,28 +70,6 @@
    ]
   },
   {
-   "platform": "toutiao",
-   "platform_name": "Toutiao 今日头条",
-   "title_zh": "海外网友组团交中餐作业",
-   "title_en": "Overseas Friends Group delivers Chinese food homework",
-   "label": "Dropped off",
-   "label_zh": "已下榜",
-   "evidence_strength": "standard",
-   "peak_rank": 5,
-   "first_seen_et": "Dec 4, 9:57 AM ET",
-   "last_seen_et": "Dec 4, 11:43 AM ET",
-   "first_missing_et": "Dec 4, 11:50 AM ET",
-   "minutes_on_list": 106,
-   "url": "https://www.toutiao.com/trending/7714445032816837158/",
-   "official_line": "No official comment found",
-   "official_line_zh": "未找到官方回应",
-   "evidence": [
-    "Dropped off while hot 热度高时突然消失: peak #5, last ranks #47 → #26 → #27 → #44 → #42 → #5",
-    "Re-check after 10 min 复查: still gone from the list; search link still loads (HTTP 200) at Dec 4, 12:09 PM ET",
-    "Re-check after 1 h 复查: still gone from the list; search link still loads (HTTP 200) at Dec 4, 1:04 PM ET"
-   ]
-  },
-  {
    "platform": "baidu",
    "platform_name": "Baidu 百度",
    "title_zh": "独居女孩遇害：房东2天后发现异常报警",
@@ -113,7 +91,9 @@
    },
    "official_line_zh": null,
    "evidence": [
-    "Dropped off while hot 热度高时突然消失: peak #6, last ranks #6 → #6 → #6 → #6 → #6 → #6"
+    "Dropped off while hot 热度高时突然消失: peak #6, last ranks #6 → #6 → #6 → #6 → #6 → #6",
+    "Re-check after 10 min 复查: still gone from the list; search link still loads (HTTP 200) at Dec 5, 11:15 AM ET",
+    "Re-check after 1 h 复查: still gone from the list; search link still loads (HTTP 200) at Dec 5, 11:24 AM ET"
    ]
   },
   {
@@ -138,30 +118,10 @@
     "Re-check after 1 h 复查: still gone from the list; search link still loads (HTTP 200) at Dec 5, 8:40 AM ET",
     {
      "type": "Matching entry on a censorship tracker / archive 审查追踪记录",
-     "source": "Weibo 微博 trending history 热搜历史 (GitHub, bhwa233)",
-     "url": "https://m.weibo.cn/search?containerid=100103type%3D1%26t%3D10%26q%3D%23%E6%B2%88%E6%B5%B7%E9%AB%98%E9%80%9F%E8%A2%AB%E5%9B%B0%E8%80%85%E5%A4%9A%E4%B8%BA%E5%A4%A7%E5%B7%B4%E8%BD%A6%E4%B8%8A%E4%BA%BA%E5%91%98%23&stream_entry_id=31&isnewpage=1&extparam=seat%3D1%26cate%3D5001%26realpos%3D4%26dgr%3D0%26stream_entry_id%3D31%26filter_type%3Drealtimehot%26pos%3D4%26band_rank%3D4%26flag%3D1%26q%3D%2523%25E6%25B2%2588%25E6%25B5%25B7%25E9%25AB%2598%25E9%2580%259F%25E8%25A2%25AB%25E5%259B%25B0%25E8%2580%2585%25E5%25A4%259A%25E4%25B8%25BA%25E5%25A4%25A7%25E5%25B7%25B4%25E8%25BD%25A6%25E4%25B8%258A%25E4%25BA%25BA%25E5%2591%2598%2523%26lcate%3D5001%26c_type%3D31%26display_time%3D1796455588%26pre_seqid%3D1796455588337014964588&launchid=10000360-page_H5",
-     "published": "2026-12-05"
+     "source": "FreeWeChat 自由微信",
+     "url": "https://freewechat.com/a/MzA4NTczOTMzMQ==/2651746638/1",
+     "published": ""
     }
-   ]
-  },
-  {
-   "platform": "baidu",
-   "platform_name": "Baidu 百度",
-   "title_zh": "L-15E高级教练机“回娘家”",
-   "title_en": "L-15E senior coach, \"Go home.\"",
-   "label": "Dropped off",
-   "label_zh": "已下榜",
-   "evidence_strength": "standard",
-   "peak_rank": 7,
-   "first_seen_et": "Dec 5, 6:55 AM ET",
-   "last_seen_et": "Dec 5, 8:05 AM ET",
-   "first_missing_et": "Dec 5, 8:10 AM ET",
-   "minutes_on_list": 70,
-   "url": "https://www.baidu.com/s?wd=L-15E%E9%AB%98%E7%BA%A7%E6%95%99%E7%BB%83%E6%9C%BA%E2%80%9C%E5%9B%9E%E5%A8%98%E5%AE%B6%E2%80%9D",
-   "official_line": "No official comment found",
-   "official_line_zh": "未找到官方回应",
-   "evidence": [
-    "Dropped off while hot 热度高时突然消失: peak #7, last ranks #7 → #7 → #7 → #7 → #7 → #7"
    ]
   }
  ]

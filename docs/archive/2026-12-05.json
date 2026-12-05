@@ -68,10 +68,10 @@
     "Re-check after 10 min 复查: still gone from the list; search link still loads (HTTP 200) at Dec 5, 8:28 AM ET",
     "Re-check after 1 h 复查: still gone from the list; search link still loads (HTTP 200) at Dec 5, 8:40 AM ET",
     {
-     "published": "2026-12-05",
-     "source": "Weibo 微博 trending history 热搜历史 (GitHub, bhwa233)",
+     "published": "",
+     "source": "FreeWeChat 自由微信",
      "type": "Matching entry on a censorship tracker / archive 审查追踪记录",
-     "url": "https://m.weibo.cn/search?containerid=100103type%3D1%26t%3D10%26q%3D%23%E6%B2%88%E6%B5%B7%E9%AB%98%E9%80%9F%E8%A2%AB%E5%9B%B0%E8%80%85%E5%A4%9A%E4%B8%BA%E5%A4%A7%E5%B7%B4%E8%BD%A6%E4%B8%8A%E4%BA%BA%E5%91%98%23&stream_entry_id=31&isnewpage=1&extparam=seat%3D1%26cate%3D5001%26realpos%3D4%26dgr%3D0%26stream_entry_id%3D31%26filter_type%3Drealtimehot%26pos%3D4%26band_rank%3D4%26flag%3D1%26q%3D%2523%25E6%25B2%2588%25E6%25B5%25B7%25E9%25AB%2598%25E9%2580%259F%25E8%25A2%25AB%25E5%259B%25B0%25E8%2580%2585%25E5%25A4%259A%25E4%25B8%25BA%25E5%25A4%25A7%25E5%25B7%25B4%25E8%25BD%25A6%25E4%25B8%258A%25E4%25BA%25BA%25E5%2591%2598%2523%26lcate%3D5001%26c_type%3D31%26display_time%3D1796455588%26pre_seqid%3D1796455588337014964588&launchid=10000360-page_H5"
+     "url": "https://freewechat.com/a/MzA4NTczOTMzMQ==/2651746638/1"
     }
    ],
    "evidence_strength": "standard",
@@ -122,7 +122,9 @@
   {
    "day": "2026-12-05",
    "evidence": [
-    "Dropped off while hot 热度高时突然消失: peak #6, last ranks #6 → #6 → #6 → #6 → #6 → #6"
+    "Dropped off while hot 热度高时突然消失: peak #6, last ranks #6 → #6 → #6 → #6 → #6 → #6",
+    "Re-check after 10 min 复查: still gone from the list; search link still loads (HTTP 200) at Dec 5, 11:15 AM ET",
+    "Re-check after 1 h 复查: still gone from the list; search link still loads (HTTP 200) at Dec 5, 11:24 AM ET"
    ],
    "evidence_strength": "standard",
    "first_missing_et": "Dec 5, 8:25 AM ET",
