@@ -1,25 +1,73 @@
 {
- "generated_at_et": "2026-12-04 21:37 ET",
+ "generated_at_et": "2026-12-05 08:24 ET",
  "window_hours": 24,
  "label": "dropped off (likely censored when there is hard evidence)",
  "note": "Left a hot list from the top 10 without sliding, early for that list, still gone 1 h later. A signal, not proof. Items with hard evidence are labeled Likely censored; the rest Dropped off.",
  "count": 4,
  "cut": {
-  "flagged": 84,
-  "came back once before": 2,
-  "gone under 60 min": 5,
-  "not in the top 10 when it left": 39,
-  "slid down before leaving": 0,
-  "on the list a normal length of time": 17,
+  "flagged": 117,
+  "came back once before": 3,
+  "gone under 60 min": 8,
+  "not in the top 10 when it left": 41,
+  "slid down before leaving": 1,
+  "on the list a normal length of time": 23,
   "inside the list's normal rotation": 0,
-  "still on another hot list": 6,
-  "left with other flagged topics (batch drop)": 7,
+  "still on another hot list": 18,
+  "left with other flagged topics (batch drop)": 11,
   "retitled": 1,
-  "topic still on the list": 3,
+  "topic still on the list": 7,
   "same story as a kept item": 0,
   "kept": 4
  },
  "items": [
+  {
+   "platform": "toutiao",
+   "platform_name": "Toutiao 今日头条",
+   "title_zh": "下周A股迎大考",
+   "title_en": "Next week, we'll have an A-stock test.",
+   "label": "Dropped off",
+   "label_zh": "已下榜",
+   "evidence_strength": "standard",
+   "peak_rank": 5,
+   "first_seen_et": "Dec 5, 2:40 AM ET",
+   "last_seen_et": "Dec 5, 3:35 AM ET",
+   "first_missing_et": "Dec 5, 3:40 AM ET",
+   "minutes_on_list": 55,
+   "url": "https://www.toutiao.com/trending/7715699802167578163/",
+   "official_line": "No official comment found",
+   "official_line_zh": "未找到官方回应",
+   "evidence": [
+    "Dropped off while hot 热度高时突然消失: peak #5, last ranks #8 → #7 → #7 → #7 → #5 → #5",
+    "Re-check after 10 min 复查: still gone from the list; search link still loads (HTTP 200) at Dec 5, 7:54 AM ET"
+   ]
+  },
+  {
+   "platform": "toutiao",
+   "platform_name": "Toutiao 今日头条",
+   "title_zh": "马斯克声援黄仁勋：此类听证会是假的",
+   "title_en": "Musk Solidarity Jensen Huang: Such hearings are false",
+   "label": "Dropped off",
+   "label_zh": "已下榜",
+   "evidence_strength": "standard",
+   "peak_rank": 5,
+   "first_seen_et": "Dec 5, 2:00 AM ET",
+   "last_seen_et": "Dec 5, 3:10 AM ET",
+   "first_missing_et": "Dec 5, 3:15 AM ET",
+   "minutes_on_list": 70,
+   "url": "https://www.toutiao.com/trending/7715307721260778022/",
+   "official_line": "No official comment found",
+   "official_line_zh": "未找到官方回应",
+   "evidence": [
+    "Dropped off while hot 热度高时突然消失: peak #5, last ranks #8 → #5 → #5 → #5 → #5 → #5",
+    "Re-check after 10 min 复查: still gone from the list; search link still loads (HTTP 200) at Dec 5, 7:53 AM ET",
+    {
+     "type": "Still covered elsewhere 其他来源仍有报道",
+     "source": "Storm Media 風傳媒",
+     "url": "https://www.storm.mg/article/11188114",
+     "published": null
+    }
+   ]
+  },
   {
    "platform": "toutiao",
    "platform_name": "Toutiao 今日头条",
@@ -62,50 +110,6 @@
     "Dropped off while hot 热度高时突然消失: peak #5, last ranks #22 → #5 → #6 → #8",
     "Re-check after 10 min 复查: still gone from the list; search link still loads (HTTP 200) at Dec 4, 9:34 AM ET",
     "Re-check after 1 h 复查: still gone from the list; search link still loads (HTTP 200) at Dec 4, 10:27 AM ET"
-   ]
-  },
-  {
-   "platform": "toutiao",
-   "platform_name": "Toutiao 今日头条",
-   "title_zh": "美国为何要把中国车永久挡在门外",
-   "title_en": "Why does the United States keep the Chinese car out of the door forever?",
-   "label": "Dropped off",
-   "label_zh": "已下榜",
-   "evidence_strength": "standard",
-   "peak_rank": 5,
-   "first_seen_et": "Dec 4, 12:45 AM ET",
-   "last_seen_et": "Dec 4, 1:20 AM ET",
-   "first_missing_et": "Dec 4, 1:25 AM ET",
-   "minutes_on_list": 35,
-   "url": "https://www.toutiao.com/trending/7715283964058960411/",
-   "official_line": "No official comment found",
-   "official_line_zh": "未找到官方回应",
-   "evidence": [
-    "Dropped off while hot 热度高时突然消失: peak #5, last ranks #34 → #6 → #22 → #5 → #13 → #5",
-    "Re-check after 10 min 复查: still gone from the list; search link still loads (HTTP 200) at Dec 4, 6:48 AM ET",
-    "Re-check after 1 h 复查: still gone from the list; search link still loads (HTTP 200) at Dec 4, 7:14 AM ET"
-   ]
-  },
-  {
-   "platform": "baidu",
-   "platform_name": "Baidu 百度",
-   "title_zh": "空军飞行员英姿飒爽气场十足",
-   "title_en": "Air Force pilots have a very good air field.",
-   "label": "Dropped off",
-   "label_zh": "已下榜",
-   "evidence_strength": "standard",
-   "peak_rank": 10,
-   "first_seen_et": "Dec 4, 3:30 AM ET",
-   "last_seen_et": "Dec 4, 4:55 AM ET",
-   "first_missing_et": "Dec 4, 5:00 AM ET",
-   "minutes_on_list": 85,
-   "url": "https://www.baidu.com/s?wd=%E7%A9%BA%E5%86%9B%E9%A3%9E%E8%A1%8C%E5%91%98%E8%8B%B1%E5%A7%BF%E9%A3%92%E7%88%BD%E6%B0%94%E5%9C%BA%E5%8D%81%E8%B6%B3",
-   "official_line": "No official comment found",
-   "official_line_zh": "未找到官方回应",
-   "evidence": [
-    "Dropped off while hot 热度高时突然消失: peak #10, last ranks #10 → #10 → #10 → #10 → #10 → #10",
-    "Re-check after 10 min 复查: still gone from the list; search link still loads (HTTP 200) at Dec 4, 7:25 AM ET",
-    "Re-check after 1 h 复查: still gone from the list; search link still loads (HTTP 200) at Dec 4, 7:28 AM ET"
    ]
   }
  ]

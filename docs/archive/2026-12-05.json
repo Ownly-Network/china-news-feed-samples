@@ -1,0 +1,64 @@
+{
+ "count": 2,
+ "date": "2026-12-05",
+ "items": [
+  {
+   "day": "2026-12-05",
+   "evidence": [
+    "Dropped off while hot 热度高时突然消失: peak #5, last ranks #8 → #5 → #5 → #5 → #5 → #5",
+    "Re-check after 10 min 复查: still gone from the list; search link still loads (HTTP 200) at Dec 5, 7:53 AM ET",
+    {
+     "published": null,
+     "source": "Storm Media 風傳媒",
+     "type": "Still covered elsewhere 其他来源仍有报道",
+     "url": "https://www.storm.mg/article/11188114"
+    }
+   ],
+   "evidence_strength": "standard",
+   "first_missing_et": "Dec 5, 3:15 AM ET",
+   "first_missing_iso": "2026-12-05T03:15:00-05:00",
+   "first_seen_et": "Dec 5, 2:00 AM ET",
+   "key": "toutiao|马斯克声援黄仁勋：此类听证会是假的|2026-12-05T03:15:00-05:00",
+   "label": "Dropped off",
+   "label_zh": "已下榜",
+   "last_seen_et": "Dec 5, 3:10 AM ET",
+   "minutes_on_list": 70,
+   "notable": false,
+   "official_line": "No official comment found",
+   "official_line_zh": "未找到官方回应",
+   "peak_rank": 5,
+   "platform": "toutiao",
+   "platform_name": "Toutiao 今日头条",
+   "slug": "toutiao-ee5f0c3ce60a",
+   "title_en": "Musk Solidarity Jensen Huang: Such hearings are false",
+   "title_zh": "马斯克声援黄仁勋：此类听证会是假的",
+   "url": "https://www.toutiao.com/trending/7715307721260778022/"
+  },
+  {
+   "day": "2026-12-05",
+   "evidence": [
+    "Dropped off while hot 热度高时突然消失: peak #5, last ranks #8 → #7 → #7 → #7 → #5 → #5",
+    "Re-check after 10 min 复查: still gone from the list; search link still loads (HTTP 200) at Dec 5, 7:54 AM ET"
+   ],
+   "evidence_strength": "standard",
+   "first_missing_et": "Dec 5, 3:40 AM ET",
+   "first_missing_iso": "2026-12-05T03:40:00-05:00",
+   "first_seen_et": "Dec 5, 2:40 AM ET",
+   "key": "toutiao|下周A股迎大考|2026-12-05T03:40:00-05:00",
+   "label": "Dropped off",
+   "label_zh": "已下榜",
+   "last_seen_et": "Dec 5, 3:35 AM ET",
+   "minutes_on_list": 55,
+   "notable": false,
+   "official_line": "No official comment found",
+   "official_line_zh": "未找到官方回应",
+   "peak_rank": 5,
+   "platform": "toutiao",
+   "platform_name": "Toutiao 今日头条",
+   "slug": "toutiao-967074419163",
+   "title_en": "Next week, we'll have an A-stock test.",
+   "title_zh": "下周A股迎大考",
+   "url": "https://www.toutiao.com/trending/7715699802167578163/"
+  }
+ ]
+}
