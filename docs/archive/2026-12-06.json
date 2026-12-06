@@ -1,5 +1,5 @@
 {
- "count": 3,
+ "count": 4,
  "date": "2026-12-06",
  "items": [
   {
@@ -82,6 +82,33 @@
    "title_en": "A picture of an ugly cat got $17,000.",
    "title_zh": "一张丑猫照被拍到1.7万元",
    "url": "https://www.toutiao.com/trending/7715670560142950443/"
+  },
+  {
+   "day": "2026-12-06",
+   "evidence": [
+    "Dropped off while hot 热度高时突然消失: peak #10, last ranks #11 → #11 → #11 → #10 → #10 → #10",
+    "Re-check after 10 min 复查: still gone from the list; link check inconclusive at Dec 6, 10:16 AM ET",
+    "Re-check after 1 h 复查: still gone from the list; link check inconclusive at Dec 6, 10:28 AM ET"
+   ],
+   "evidence_strength": "standard",
+   "first_missing_et": "Dec 6, 9:10 AM ET",
+   "first_missing_iso": "2026-12-06T09:10:00-05:00",
+   "first_seen_et": "Dec 6, 8:10 AM ET",
+   "key": "zhihu|晚上吃啥好吃的呢?|2026-12-06T09:10:00-05:00",
+   "label": "Dropped off",
+   "label_zh": "已下榜",
+   "last_seen_et": "Dec 6, 9:05 AM ET",
+   "minutes_on_list": 55,
+   "notable": false,
+   "official_line": "No official comment found",
+   "official_line_zh": "未找到官方回应",
+   "peak_rank": 10,
+   "platform": "zhihu",
+   "platform_name": "Zhihu 知乎",
+   "slug": "zhihu-afadcafac73f",
+   "title_en": "What's good for dinner?",
+   "title_zh": "晚上吃啥好吃的呢?",
+   "url": "https://www.zhihu.com/question/1954845665524979000"
   }
  ]
 }
