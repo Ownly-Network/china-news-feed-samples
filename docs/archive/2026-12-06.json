@@ -1,0 +1,85 @@
+{
+ "count": 3,
+ "date": "2026-12-06",
+ "items": [
+  {
+   "day": "2026-12-06",
+   "evidence": [
+    "Dropped off while hot 热度高时突然消失: peak #4, last ranks #9 → #9 → #7 → #7 → #7 → #4",
+    "Re-check after 10 min 复查: still gone from the list; search link still loads (HTTP 200) at Dec 6, 8:22 AM ET",
+    "Re-check after 1 h 复查: still gone from the list; search link still loads (HTTP 200) at Dec 6, 8:27 AM ET"
+   ],
+   "evidence_strength": "standard",
+   "first_missing_et": "Dec 6, 1:40 AM ET",
+   "first_missing_iso": "2026-12-06T01:40:00-05:00",
+   "first_seen_et": "Dec 6, 12:30 AM ET",
+   "key": "toutiao|张雪今年赚了2个亿|2026-12-06T01:40:00-05:00",
+   "label": "Dropped off",
+   "label_zh": "已下榜",
+   "last_seen_et": "Dec 6, 1:35 AM ET",
+   "minutes_on_list": 65,
+   "notable": false,
+   "official_line": "No official comment found",
+   "official_line_zh": "未找到官方回应",
+   "peak_rank": 4,
+   "platform": "toutiao",
+   "platform_name": "Toutiao 今日头条",
+   "slug": "toutiao-adbfc2d1a523",
+   "title_en": "Zhang Xue made $200 million this year.",
+   "title_zh": "张雪今年赚了2个亿",
+   "url": "https://www.toutiao.com/trending/7716044167754812971/"
+  },
+  {
+   "day": "2026-12-06",
+   "evidence": [
+    "Dropped off while hot 热度高时突然消失: peak #8, last ranks #25 → #25 → #22 → #24 → #8 → #8",
+    "Re-check after 10 min 复查: still gone from the list; search link still loads (HTTP 200) at Dec 6, 8:22 AM ET",
+    "Re-check after 1 h 复查: still gone from the list; search link still loads (HTTP 200) at Dec 6, 8:27 AM ET"
+   ],
+   "evidence_strength": "standard",
+   "first_missing_et": "Dec 6, 2:30 AM ET",
+   "first_missing_iso": "2026-12-06T02:30:00-05:00",
+   "first_seen_et": "Dec 6, 1:05 AM ET",
+   "key": "baidu|10岁女孩确诊罕见病劝父母要二胎|2026-12-06T02:30:00-05:00",
+   "label": "Dropped off",
+   "label_zh": "已下榜",
+   "last_seen_et": "Dec 6, 2:25 AM ET",
+   "minutes_on_list": 80,
+   "notable": false,
+   "official_line": "No official comment found",
+   "official_line_zh": "未找到官方回应",
+   "peak_rank": 8,
+   "platform": "baidu",
+   "platform_name": "Baidu 百度",
+   "slug": "baidu-3a741c79c354",
+   "title_en": "A 10-year-old girl diagnosed a rare disease and advised her parents to have two children.",
+   "title_zh": "10岁女孩确诊罕见病劝父母要二胎",
+   "url": "https://www.baidu.com/s?wd=10%E5%B2%81%E5%A5%B3%E5%AD%A9%E7%A1%AE%E8%AF%8A%E7%BD%95%E8%A7%81%E7%97%85%E5%8A%9D%E7%88%B6%E6%AF%8D%E8%A6%81%E4%BA%8C%E8%83%8E"
+  },
+  {
+   "day": "2026-12-06",
+   "evidence": [
+    "Dropped off while hot 热度高时突然消失: peak #7, last ranks #45 → #7 → #25 → #22 → #7 → #7"
+   ],
+   "evidence_strength": "standard",
+   "first_missing_et": "Dec 6, 3:45 AM ET",
+   "first_missing_iso": "2026-12-06T03:45:00-05:00",
+   "first_seen_et": "Dec 6, 2:45 AM ET",
+   "key": "toutiao|一张丑猫照被拍到1.7万元|2026-12-06T03:45:00-05:00",
+   "label": "Dropped off",
+   "label_zh": "已下榜",
+   "last_seen_et": "Dec 6, 3:40 AM ET",
+   "minutes_on_list": 55,
+   "notable": false,
+   "official_line": "No official comment found",
+   "official_line_zh": "未找到官方回应",
+   "peak_rank": 7,
+   "platform": "toutiao",
+   "platform_name": "Toutiao 今日头条",
+   "slug": "toutiao-bc7be02c8037",
+   "title_en": "A picture of an ugly cat got $17,000.",
+   "title_zh": "一张丑猫照被拍到1.7万元",
+   "url": "https://www.toutiao.com/trending/7715670560142950443/"
+  }
+ ]
+}

@@ -1,231 +1,131 @@
 {
- "generated_at_et": "2026-12-05 21:35 ET",
+ "generated_at_et": "2026-12-06 08:35 ET",
  "window_hours": 24,
  "label": "dropped off (likely censored when there is hard evidence)",
  "note": "Left a hot list from the top 10 without sliding, early for that list, still gone 1 h later. A signal, not proof. Items with hard evidence are labeled Likely censored; the rest Dropped off.",
- "count": 3,
+ "count": 5,
  "cut": {
-  "flagged": 131,
-  "came back once before": 9,
-  "gone under 60 min": 7,
-  "not in the top 10 when it left": 35,
+  "flagged": 105,
+  "came back once before": 10,
+  "gone under 60 min": 4,
+  "not in the top 10 when it left": 33,
   "slid down before leaving": 1,
-  "on the list a normal length of time": 34,
+  "on the list a normal length of time": 31,
   "inside the list's normal rotation": 1,
-  "still on another hot list": 18,
-  "left with other flagged topics (batch drop)": 14,
+  "still on another hot list": 11,
+  "left with other flagged topics (batch drop)": 6,
   "retitled": 0,
-  "topic still on the list": 9,
-  "same story as a kept item": 0,
-  "kept": 3
+  "topic still on the list": 2,
+  "same story as a kept item": 1,
+  "kept": 5
  },
  "items": [
   {
    "platform": "toutiao",
    "platform_name": "Toutiao 今日头条",
-   "title_zh": "下周A股迎大考",
-   "title_en": "Next week, we'll have an A-stock test.",
+   "title_zh": "张雪今年赚了2个亿",
+   "title_en": "Zhang Xue made $200 million this year.",
    "label": "Dropped off",
    "label_zh": "已下榜",
    "evidence_strength": "standard",
-   "peak_rank": 5,
-   "first_seen_et": "Dec 5, 2:40 AM ET",
-   "last_seen_et": "Dec 5, 3:35 AM ET",
-   "first_missing_et": "Dec 5, 3:40 AM ET",
-   "minutes_on_list": 55,
-   "url": "https://www.toutiao.com/trending/7715699802167578163/",
+   "peak_rank": 4,
+   "first_seen_et": "Dec 6, 12:30 AM ET",
+   "last_seen_et": "Dec 6, 1:35 AM ET",
+   "first_missing_et": "Dec 6, 1:40 AM ET",
+   "minutes_on_list": 65,
+   "url": "https://www.toutiao.com/trending/7716044167754812971/",
    "official_line": "No official comment found",
    "official_line_zh": "未找到官方回应",
    "evidence": [
-    "Dropped off while hot 热度高时突然消失: peak #5, last ranks #8 → #7 → #7 → #7 → #5 → #5",
-    "Re-check after 10 min 复查: still gone from the list; search link still loads (HTTP 200) at Dec 5, 7:54 AM ET",
-    "Re-check after 1 h 复查: still gone from the list; search link still loads (HTTP 200) at Dec 5, 8:27 AM ET"
+    "Dropped off while hot 热度高时突然消失: peak #4, last ranks #9 → #9 → #7 → #7 → #7 → #4",
+    "Re-check after 10 min 复查: still gone from the list; search link still loads (HTTP 200) at Dec 6, 8:22 AM ET",
+    "Re-check after 1 h 复查: still gone from the list; search link still loads (HTTP 200) at Dec 6, 8:27 AM ET"
    ]
   },
   {
    "platform": "toutiao",
    "platform_name": "Toutiao 今日头条",
-   "title_zh": "马斯克声援黄仁勋：此类听证会是假的",
-   "title_en": "Musk Solidarity Jensen Huang: Such hearings are false",
+   "title_zh": "任泽平：比特币危险了",
+   "title_en": "Ren Zepin: Bitcoin's in danger.",
+   "label": "Dropped off",
+   "label_zh": "已下榜",
+   "evidence_strength": "standard",
+   "peak_rank": 4,
+   "first_seen_et": "Dec 5, 9:05 PM ET",
+   "last_seen_et": "Dec 5, 9:40 PM ET",
+   "first_missing_et": "Dec 5, 9:45 PM ET",
+   "minutes_on_list": 35,
+   "url": "https://www.toutiao.com/trending/7715994753241714217/",
+   "official_line": "No official comment found",
+   "official_line_zh": "未找到官方回应",
+   "evidence": [
+    "Dropped off while hot 热度高时突然消失: peak #4, last ranks #5 → #4 → #5 → #4 → #4 → #4",
+    "Re-check after 10 min 复查: still gone from the list; search link still loads (HTTP 200) at Dec 6, 7:19 AM ET",
+    "Re-check after 1 h 复查: still gone from the list; search link still loads (HTTP 200) at Dec 6, 7:31 AM ET"
+   ]
+  },
+  {
+   "platform": "zhihu",
+   "platform_name": "Zhihu 知乎",
+   "title_zh": "为什么简化汉字永远消失了“𦰩”这个部件？",
+   "title_en": "Why is the Simplicity Hwang missing the part of the \"tip\" forever?",
    "label": "Dropped off",
    "label_zh": "已下榜",
    "evidence_strength": "standard",
    "peak_rank": 5,
-   "first_seen_et": "Dec 5, 2:00 AM ET",
-   "last_seen_et": "Dec 5, 3:10 AM ET",
-   "first_missing_et": "Dec 5, 3:15 AM ET",
-   "minutes_on_list": 70,
-   "url": "https://www.toutiao.com/trending/7715307721260778022/",
-   "official_line": {
-    "source": "YouTube: 中国新闻社 China News Service",
-    "title": "黄仁勋听证会遭“炮轰” 特朗普声援：若无实证就应结束调查",
-    "url": "https://www.youtube.com/shorts/wM4HlOTIWeI",
-    "published": "2026-12-04T12:27:00+00:00"
-   },
-   "official_line_zh": null,
+   "first_seen_et": "Dec 5, 7:05 PM ET",
+   "last_seen_et": "Dec 5, 11:40 PM ET",
+   "first_missing_et": "Dec 5, 11:45 PM ET",
+   "minutes_on_list": 275,
+   "url": "https://www.zhihu.com/question/2110153637687318500",
+   "official_line": "No official comment found",
+   "official_line_zh": "未找到官方回应",
    "evidence": [
-    "Dropped off while hot 热度高时突然消失: peak #5, last ranks #8 → #5 → #5 → #5 → #5 → #5",
-    "Re-check after 10 min 复查: still gone from the list; search link still loads (HTTP 200) at Dec 5, 7:53 AM ET",
-    "Re-check after 1 h 复查: still gone from the list; search link still loads (HTTP 200) at Dec 5, 8:27 AM ET",
-    {
-     "type": "Still covered elsewhere 其他来源仍有报道",
-     "source": "Initium Media 端传媒",
-     "url": "https://theinitium.com/20261204-whatsnew-jensen-huang-nvidia-congress-hearing/",
-     "published": null
-    },
-    {
-     "type": "Still covered elsewhere 其他来源仍有报道",
-     "source": "Telegram: RFI 华语",
-     "url": "https://t.me/RFI_Cn/39342",
-     "published": null
-    },
-    {
-     "type": "Still covered elsewhere 其他来源仍有报道",
-     "source": "NTD 新唐人電視台",
-     "url": "https://www.ntdtv.com/b5/2026/12/04/a104156230.html",
-     "published": null
-    },
-    {
-     "type": "Still covered elsewhere 其他来源仍有报道",
-     "source": "YouTube: 王志安 Wang Zhi'an",
-     "url": "https://www.youtube.com/watch?v=Nn3pegOW9Zk",
-     "published": null
-    },
-    {
-     "type": "Still covered elsewhere 其他来源仍有报道",
-     "source": "BBC News Chinese BBC中文",
-     "url": "https://www.bbc.com/zhongwen/articles/ckr5g7z3dmljo/trad?at_medium=RSS&at_campaign=rss",
-     "published": null
-    },
-    {
-     "type": "Still covered elsewhere 其他来源仍有报道",
-     "source": "YouTube: 联合早报 zaobao.sg",
-     "url": "https://www.youtube.com/shorts/aUMInpuRm-Y",
-     "published": null
-    },
-    {
-     "type": "Still covered elsewhere 其他来源仍有报道",
-     "source": "Telegram: 联合早报 zaobao.sg",
-     "url": "https://t.me/zaobaosg/57455",
-     "published": null
-    },
-    {
-     "type": "Still covered elsewhere 其他来源仍有报道",
-     "source": "YouTube: DW Chinese 德国之声中文",
-     "url": "https://www.youtube.com/shorts/MBcagvip1kU",
-     "published": null
-    },
-    {
-     "type": "Still covered elsewhere 其他来源仍有报道",
-     "source": "YouTube: BBC News 中文",
-     "url": "https://www.youtube.com/watch?v=S7oTxWHAdFc",
-     "published": null
-    },
-    {
-     "type": "Still covered elsewhere 其他来源仍有报道",
-     "source": "YouTube: 联合早报 zaobao.sg",
-     "url": "https://www.youtube.com/watch?v=BqhsBW_UtQY",
-     "published": null
-    },
-    {
-     "type": "Still covered elsewhere 其他来源仍有报道",
-     "source": "BBC News Chinese BBC中文",
-     "url": "https://www.bbc.com/zhongwen/articles/c64gnw4pm4d0o/trad?at_medium=RSS&at_campaign=rss",
-     "published": null
-    },
-    {
-     "type": "Still covered elsewhere 其他来源仍有报道",
-     "source": "RFI Chinese 法广",
-     "url": "https://www.rfi.fr/cn/%E6%94%BF%E6%B2%BB/20261204-%E7%BE%8E%E4%BC%97%E9%99%A2%E6%83%85%E6%8A%A5%E5%A7%94%E5%91%98%E4%BC%9A%E8%A6%81%E6%B1%82%E9%BB%84%E4%BB%81%E5%8B%8B9%E6%97%A5%E6%8E%A5%E5%8F%97%E5%85%B6%E5%85%A8%E4%BD%93%E6%88%90%E5%91%98%E4%BF%9D%E5%AF%86%E5%90%AC%E8%AF%81",
-     "published": null
-    },
-    {
-     "type": "Still covered elsewhere 其他来源仍有报道",
-     "source": "Telegram: 新唐人電視台 NTD Chinese",
-     "url": "https://t.me/NTDChinese/87847",
-     "published": null
-    },
-    {
-     "type": "Still covered elsewhere 其他来源仍有报道",
-     "source": "Telegram: RFI 华语",
-     "url": "https://t.me/RFI_Cn/39359",
-     "published": null
-    },
-    {
-     "type": "Still covered elsewhere 其他来源仍有报道",
-     "source": "Telegram: 美国之音 VOA",
-     "url": "https://t.me/voachinese/15072",
-     "published": null
-    },
-    {
-     "type": "Still covered elsewhere 其他来源仍有报道",
-     "source": "Telegram: RFI 华语",
-     "url": "https://t.me/RFI_Cn/39363",
-     "published": null
-    },
-    {
-     "type": "Still covered elsewhere 其他来源仍有报道",
-     "source": "Initium Media 端传媒",
-     "url": "https://theinitium.com/20261205-international-jensen-huang-bambi-at-the-hearing/",
-     "published": null
-    },
-    {
-     "type": "Still covered elsewhere 其他来源仍有报道",
-     "source": "The News Lens 關鍵評論網",
-     "url": "https://www.thenewslens.com/article/271523",
-     "published": null
-    },
-    {
-     "type": "Still covered elsewhere 其他来源仍有报道",
-     "source": "Telegram: 联合早报 zaobao.sg",
-     "url": "https://t.me/zaobaosg/57465",
-     "published": null
-    },
-    {
-     "type": "Still covered elsewhere 其他来源仍有报道",
-     "source": "Telegram: 新唐人電視台 NTD Chinese",
-     "url": "https://t.me/NTDChinese/87877",
-     "published": null
-    },
-    {
-     "type": "Still covered elsewhere 其他来源仍有报道",
-     "source": "Telegram: 新唐人電視台 NTD Chinese",
-     "url": "https://t.me/NTDChinese/87884",
-     "published": null
-    },
-    {
-     "type": "Still covered elsewhere 其他来源仍有报道",
-     "source": "Telegram: RFI 华语",
-     "url": "https://t.me/RFI_Cn/39374",
-     "published": null
-    }
+    "Dropped off while hot 热度高时突然消失: peak #5, last ranks #10 → #10 → #10 → #10 → #10 → #10",
+    "Re-check after 10 min 复查: still gone from the list; link check inconclusive at Dec 6, 7:51 AM ET",
+    "Re-check after 1 h 复查: still gone from the list; link check inconclusive at Dec 6, 7:51 AM ET"
+   ]
+  },
+  {
+   "platform": "toutiao",
+   "platform_name": "Toutiao 今日头条",
+   "title_zh": "一张丑猫照被拍到1.7万元",
+   "title_en": "A picture of an ugly cat got $17,000.",
+   "label": "Dropped off",
+   "label_zh": "已下榜",
+   "evidence_strength": "standard",
+   "peak_rank": 7,
+   "first_seen_et": "Dec 6, 2:45 AM ET",
+   "last_seen_et": "Dec 6, 3:40 AM ET",
+   "first_missing_et": "Dec 6, 3:45 AM ET",
+   "minutes_on_list": 55,
+   "url": "https://www.toutiao.com/trending/7715670560142950443/",
+   "official_line": "No official comment found",
+   "official_line_zh": "未找到官方回应",
+   "evidence": [
+    "Dropped off while hot 热度高时突然消失: peak #7, last ranks #45 → #7 → #25 → #22 → #7 → #7"
    ]
   },
   {
    "platform": "baidu",
    "platform_name": "Baidu 百度",
-   "title_zh": "独居女孩遇害：房东2天后发现异常报警",
-   "title_en": "Killed girl living alone: Landlord found an abnormal alarm two days later",
+   "title_zh": "10岁女孩确诊罕见病劝父母要二胎",
+   "title_en": "A 10-year-old girl diagnosed a rare disease and advised her parents to have two children.",
    "label": "Dropped off",
    "label_zh": "已下榜",
    "evidence_strength": "standard",
-   "peak_rank": 6,
-   "first_seen_et": "Dec 5, 6:55 AM ET",
-   "last_seen_et": "Dec 5, 8:20 AM ET",
-   "first_missing_et": "Dec 5, 8:25 AM ET",
-   "minutes_on_list": 85,
-   "url": "https://www.baidu.com/s?wd=%E7%8B%AC%E5%B1%85%E5%A5%B3%E5%AD%A9%E9%81%87%E5%AE%B3%EF%BC%9A%E6%88%BF%E4%B8%9C2%E5%A4%A9%E5%90%8E%E5%8F%91%E7%8E%B0%E5%BC%82%E5%B8%B8%E6%8A%A5%E8%AD%A6",
-   "official_line": {
-    "source": "NetEase News 网易新闻",
-    "title": "24岁独居女孩遇害：生前是主播 嫌疑人入室盗窃被发现",
-    "url": "https://www.163.com/dy/article/LDD27JQT051492T3.html",
-    "published": "2026-12-05 15:03:30"
-   },
-   "official_line_zh": null,
+   "peak_rank": 8,
+   "first_seen_et": "Dec 6, 1:05 AM ET",
+   "last_seen_et": "Dec 6, 2:25 AM ET",
+   "first_missing_et": "Dec 6, 2:30 AM ET",
+   "minutes_on_list": 80,
+   "url": "https://www.baidu.com/s?wd=10%E5%B2%81%E5%A5%B3%E5%AD%A9%E7%A1%AE%E8%AF%8A%E7%BD%95%E8%A7%81%E7%97%85%E5%8A%9D%E7%88%B6%E6%AF%8D%E8%A6%81%E4%BA%8C%E8%83%8E",
+   "official_line": "No official comment found",
+   "official_line_zh": "未找到官方回应",
    "evidence": [
-    "Dropped off while hot 热度高时突然消失: peak #6, last ranks #6 → #6 → #6 → #6 → #6 → #6",
-    "Re-check after 10 min 复查: still gone from the list; search link still loads (HTTP 200) at Dec 5, 11:15 AM ET",
-    "Re-check after 1 h 复查: still gone from the list; search link still loads (HTTP 200) at Dec 5, 11:24 AM ET"
+    "Dropped off while hot 热度高时突然消失: peak #8, last ranks #25 → #25 → #22 → #24 → #8 → #8",
+    "Re-check after 10 min 复查: still gone from the list; search link still loads (HTTP 200) at Dec 6, 8:22 AM ET",
+    "Re-check after 1 h 复查: still gone from the list; search link still loads (HTTP 200) at Dec 6, 8:27 AM ET"
    ]
   }
  ]

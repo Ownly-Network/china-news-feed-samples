@@ -1,5 +1,5 @@
 {
- "count": 5,
+ "count": 7,
  "date": "2026-12-05",
  "items": [
   {
@@ -276,6 +276,60 @@
    "title_en": "Killed girl living alone: Landlord found an abnormal alarm two days later",
    "title_zh": "独居女孩遇害：房东2天后发现异常报警",
    "url": "https://www.baidu.com/s?wd=%E7%8B%AC%E5%B1%85%E5%A5%B3%E5%AD%A9%E9%81%87%E5%AE%B3%EF%BC%9A%E6%88%BF%E4%B8%9C2%E5%A4%A9%E5%90%8E%E5%8F%91%E7%8E%B0%E5%BC%82%E5%B8%B8%E6%8A%A5%E8%AD%A6"
+  },
+  {
+   "day": "2026-12-05",
+   "evidence": [
+    "Dropped off while hot 热度高时突然消失: peak #4, last ranks #5 → #4 → #5 → #4 → #4 → #4",
+    "Re-check after 10 min 复查: still gone from the list; search link still loads (HTTP 200) at Dec 6, 7:19 AM ET",
+    "Re-check after 1 h 复查: still gone from the list; search link still loads (HTTP 200) at Dec 6, 7:31 AM ET"
+   ],
+   "evidence_strength": "standard",
+   "first_missing_et": "Dec 5, 9:45 PM ET",
+   "first_missing_iso": "2026-12-05T21:45:00-05:00",
+   "first_seen_et": "Dec 5, 9:05 PM ET",
+   "key": "toutiao|任泽平：比特币危险了|2026-12-05T21:45:00-05:00",
+   "label": "Dropped off",
+   "label_zh": "已下榜",
+   "last_seen_et": "Dec 5, 9:40 PM ET",
+   "minutes_on_list": 35,
+   "notable": false,
+   "official_line": "No official comment found",
+   "official_line_zh": "未找到官方回应",
+   "peak_rank": 4,
+   "platform": "toutiao",
+   "platform_name": "Toutiao 今日头条",
+   "slug": "toutiao-1510fbc46298",
+   "title_en": "Ren Zepin: Bitcoin's in danger.",
+   "title_zh": "任泽平：比特币危险了",
+   "url": "https://www.toutiao.com/trending/7715994753241714217/"
+  },
+  {
+   "day": "2026-12-05",
+   "evidence": [
+    "Dropped off while hot 热度高时突然消失: peak #5, last ranks #10 → #10 → #10 → #10 → #10 → #10",
+    "Re-check after 10 min 复查: still gone from the list; link check inconclusive at Dec 6, 7:51 AM ET",
+    "Re-check after 1 h 复查: still gone from the list; link check inconclusive at Dec 6, 7:51 AM ET"
+   ],
+   "evidence_strength": "standard",
+   "first_missing_et": "Dec 5, 11:45 PM ET",
+   "first_missing_iso": "2026-12-05T23:45:00-05:00",
+   "first_seen_et": "Dec 5, 7:05 PM ET",
+   "key": "zhihu|为什么简化汉字永远消失了“𦰩”这个部件？|2026-12-05T23:45:00-05:00",
+   "label": "Dropped off",
+   "label_zh": "已下榜",
+   "last_seen_et": "Dec 5, 11:40 PM ET",
+   "minutes_on_list": 275,
+   "notable": false,
+   "official_line": "No official comment found",
+   "official_line_zh": "未找到官方回应",
+   "peak_rank": 5,
+   "platform": "zhihu",
+   "platform_name": "Zhihu 知乎",
+   "slug": "zhihu-6bf332d5939b",
+   "title_en": "Why is the Simplicity Hwang missing the part of the \"tip\" forever?",
+   "title_zh": "为什么简化汉字永远消失了“𦰩”这个部件？",
+   "url": "https://www.zhihu.com/question/2110153637687318500"
   }
  ]
 }
