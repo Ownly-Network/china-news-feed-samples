@@ -1,23 +1,23 @@
 {
- "generated_at_et": "2026-12-05 18:50 ET",
+ "generated_at_et": "2026-12-05 21:35 ET",
  "window_hours": 24,
  "label": "dropped off (likely censored when there is hard evidence)",
  "note": "Left a hot list from the top 10 without sliding, early for that list, still gone 1 h later. A signal, not proof. Items with hard evidence are labeled Likely censored; the rest Dropped off.",
- "count": 4,
+ "count": 3,
  "cut": {
-  "flagged": 116,
-  "came back once before": 3,
-  "gone under 60 min": 0,
-  "not in the top 10 when it left": 38,
+  "flagged": 131,
+  "came back once before": 9,
+  "gone under 60 min": 7,
+  "not in the top 10 when it left": 35,
   "slid down before leaving": 1,
-  "on the list a normal length of time": 31,
+  "on the list a normal length of time": 34,
   "inside the list's normal rotation": 1,
-  "still on another hot list": 23,
-  "left with other flagged topics (batch drop)": 9,
-  "retitled": 1,
-  "topic still on the list": 5,
+  "still on another hot list": 18,
+  "left with other flagged topics (batch drop)": 14,
+  "retitled": 0,
+  "topic still on the list": 9,
   "same story as a kept item": 0,
-  "kept": 4
+  "kept": 3
  },
  "items": [
   {
@@ -81,12 +81,6 @@
     },
     {
      "type": "Still covered elsewhere 其他来源仍有报道",
-     "source": "YouTube: 美国之音中文网 VOA Chinese",
-     "url": "https://www.youtube.com/watch?v=dM-KMbBIrKI",
-     "published": null
-    },
-    {
-     "type": "Still covered elsewhere 其他来源仍有报道",
      "source": "NTD 新唐人電視台",
      "url": "https://www.ntdtv.com/b5/2026/12/04/a104156230.html",
      "published": null
@@ -107,6 +101,12 @@
      "type": "Still covered elsewhere 其他来源仍有报道",
      "source": "YouTube: 联合早报 zaobao.sg",
      "url": "https://www.youtube.com/shorts/aUMInpuRm-Y",
+     "published": null
+    },
+    {
+     "type": "Still covered elsewhere 其他来源仍有报道",
+     "source": "Telegram: 联合早报 zaobao.sg",
+     "url": "https://t.me/zaobaosg/57455",
      "published": null
     },
     {
@@ -226,28 +226,6 @@
     "Dropped off while hot 热度高时突然消失: peak #6, last ranks #6 → #6 → #6 → #6 → #6 → #6",
     "Re-check after 10 min 复查: still gone from the list; search link still loads (HTTP 200) at Dec 5, 11:15 AM ET",
     "Re-check after 1 h 复查: still gone from the list; search link still loads (HTTP 200) at Dec 5, 11:24 AM ET"
-   ]
-  },
-  {
-   "platform": "toutiao",
-   "platform_name": "Toutiao 今日头条",
-   "title_zh": "被困大巴乘客：当时听到两声巨响",
-   "title_en": "Passengers trapped in bus: two loud sounds were heard.",
-   "label": "Dropped off",
-   "label_zh": "已下榜",
-   "evidence_strength": "standard",
-   "peak_rank": 6,
-   "first_seen_et": "Dec 5, 3:50 AM ET",
-   "last_seen_et": "Dec 5, 5:25 AM ET",
-   "first_missing_et": "Dec 5, 5:30 AM ET",
-   "minutes_on_list": 95,
-   "url": "https://www.toutiao.com/trending/7715626283207655450/",
-   "official_line": "No official comment found",
-   "official_line_zh": "未找到官方回应",
-   "evidence": [
-    "Dropped off while hot 热度高时突然消失: peak #6, last ranks #6 → #6 → #6 → #6 → #6 → #6",
-    "Re-check after 10 min 复查: still gone from the list; search link still loads (HTTP 200) at Dec 5, 8:28 AM ET",
-    "Re-check after 1 h 复查: still gone from the list; search link still loads (HTTP 200) at Dec 5, 8:40 AM ET"
    ]
   }
  ]

@@ -22,12 +22,6 @@
     },
     {
      "published": null,
-     "source": "YouTube: 美国之音中文网 VOA Chinese",
-     "type": "Still covered elsewhere 其他来源仍有报道",
-     "url": "https://www.youtube.com/watch?v=dM-KMbBIrKI"
-    },
-    {
-     "published": null,
      "source": "NTD 新唐人電視台",
      "type": "Still covered elsewhere 其他来源仍有报道",
      "url": "https://www.ntdtv.com/b5/2026/12/04/a104156230.html"
@@ -49,6 +43,12 @@
      "source": "YouTube: 联合早报 zaobao.sg",
      "type": "Still covered elsewhere 其他来源仍有报道",
      "url": "https://www.youtube.com/shorts/aUMInpuRm-Y"
+    },
+    {
+     "published": null,
+     "source": "Telegram: 联合早报 zaobao.sg",
+     "type": "Still covered elsewhere 其他来源仍有报道",
+     "url": "https://t.me/zaobaosg/57455"
     },
     {
      "published": null,
