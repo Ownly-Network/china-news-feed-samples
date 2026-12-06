@@ -59,7 +59,9 @@
   {
    "day": "2026-12-06",
    "evidence": [
-    "Dropped off while hot 热度高时突然消失: peak #7, last ranks #45 → #7 → #25 → #22 → #7 → #7"
+    "Dropped off while hot 热度高时突然消失: peak #7, last ranks #45 → #7 → #25 → #22 → #7 → #7",
+    "Re-check after 10 min 复查: still gone from the list; search link still loads (HTTP 200) at Dec 6, 8:38 AM ET",
+    "Re-check after 1 h 复查: still gone from the list; search link still loads (HTTP 200) at Dec 6, 8:45 AM ET"
    ],
    "evidence_strength": "standard",
    "first_missing_et": "Dec 6, 3:45 AM ET",
