@@ -1,0 +1,58 @@
+{
+ "count": 2,
+ "date": "2026-12-07",
+ "items": [
+  {
+   "day": "2026-12-07",
+   "evidence": [
+    "Dropped off while hot 热度高时突然消失: peak #4, last ranks #7 → #4 → #6 → #6 → #6 → #6",
+    "Re-check after 10 min 复查: still gone from the list; search link still loads (HTTP 200) at Dec 7, 7:27 AM ET",
+    "Re-check after 1 h 复查: still gone from the list; search link still loads (HTTP 200) at Dec 7, 7:50 AM ET"
+   ],
+   "evidence_strength": "standard",
+   "first_missing_et": "Dec 7, 6:05 AM ET",
+   "first_missing_iso": "2026-12-07T06:05:00-05:00",
+   "first_seen_et": "Dec 7, 4:45 AM ET",
+   "key": "toutiao|江西烟花厂爆炸现场挖掘机被炸得漆黑|2026-12-07T06:05:00-05:00",
+   "label": "Dropped off",
+   "label_zh": "已下榜",
+   "last_seen_et": "Dec 7, 6:00 AM ET",
+   "minutes_on_list": 75,
+   "notable": false,
+   "official_line": "No official comment found",
+   "official_line_zh": "未找到官方回应",
+   "peak_rank": 4,
+   "platform": "toutiao",
+   "platform_name": "Toutiao 今日头条",
+   "slug": "toutiao-715c44c79339",
+   "title_en": "The excavator at the fireworks factory in Jiangxi was blown up in black.",
+   "title_zh": "江西烟花厂爆炸现场挖掘机被炸得漆黑",
+   "url": "https://www.toutiao.com/trending/7716412725588820490/"
+  },
+  {
+   "day": "2026-12-07",
+   "evidence": [
+    "Dropped off while hot 热度高时突然消失: peak #6, last ranks #21 → #6 → #6 → #6 → #6 → #6"
+   ],
+   "evidence_strength": "standard",
+   "first_missing_et": "Dec 7, 7:10 AM ET",
+   "first_missing_iso": "2026-12-07T07:10:00-05:00",
+   "first_seen_et": "Dec 7, 6:05 AM ET",
+   "key": "baidu|外国军官坐进歼-10CE座舱频频点头|2026-12-07T07:10:00-05:00",
+   "label": "Dropped off",
+   "label_zh": "已下榜",
+   "last_seen_et": "Dec 7, 7:05 AM ET",
+   "minutes_on_list": 60,
+   "notable": false,
+   "official_line": "No official comment found",
+   "official_line_zh": "未找到官方回应",
+   "peak_rank": 6,
+   "platform": "baidu",
+   "platform_name": "Baidu 百度",
+   "slug": "baidu-2da406ab30ab",
+   "title_en": "Foreign officers sitting in the 10CE cabin frequency nod",
+   "title_zh": "外国军官坐进歼-10CE座舱频频点头",
+   "url": "https://www.baidu.com/s?wd=%E5%A4%96%E5%9B%BD%E5%86%9B%E5%AE%98%E5%9D%90%E8%BF%9B%E6%AD%BC-10CE%E5%BA%A7%E8%88%B1%E9%A2%91%E9%A2%91%E7%82%B9%E5%A4%B4"
+  }
+ ]
+}
