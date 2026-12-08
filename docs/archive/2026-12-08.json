@@ -1,0 +1,33 @@
+{
+ "count": 1,
+ "date": "2026-12-08",
+ "items": [
+  {
+   "day": "2026-12-08",
+   "evidence": [
+    "Dropped off while hot 热度高时突然消失: peak #7, last ranks #9 → #9 → #7 → #7 → #7 → #7",
+    "Re-check after 10 min 复查: still gone from the list; search link still loads (HTTP 200) at Dec 8, 7:27 AM ET",
+    "Re-check after 1 h 复查: still gone from the list; search link still loads (HTTP 200) at Dec 8, 8:19 AM ET"
+   ],
+   "evidence_strength": "standard",
+   "first_missing_et": "Dec 8, 7:15 AM ET",
+   "first_missing_iso": "2026-12-08T07:15:00-05:00",
+   "first_seen_et": "Dec 8, 5:50 AM ET",
+   "key": "baidu|王楚钦和周星驰吃饭|2026-12-08T07:15:00-05:00",
+   "label": "Dropped off",
+   "label_zh": "已下榜",
+   "last_seen_et": "Dec 8, 7:10 AM ET",
+   "minutes_on_list": 80,
+   "notable": false,
+   "official_line": "No official comment found",
+   "official_line_zh": "未找到官方回应",
+   "peak_rank": 7,
+   "platform": "baidu",
+   "platform_name": "Baidu 百度",
+   "slug": "baidu-feafd522809b",
+   "title_en": "Wang Chuqin and Zhou Xing at dinner",
+   "title_zh": "王楚钦和周星驰吃饭",
+   "url": "https://www.baidu.com/s?wd=%E7%8E%8B%E6%A5%9A%E9%92%A6%E5%92%8C%E5%91%A8%E6%98%9F%E9%A9%B0%E5%90%83%E9%A5%AD"
+  }
+ ]
+}
