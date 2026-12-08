@@ -1,47 +1,25 @@
 {
- "generated_at_et": "2026-12-07 20:24 ET",
+ "generated_at_et": "2026-12-07 21:34 ET",
  "window_hours": 24,
  "label": "dropped off (likely censored when there is hard evidence)",
  "note": "Left a hot list from the top 10 without sliding, early for that list, still gone 1 h later. A signal, not proof. Items with hard evidence are labeled Likely censored; the rest Dropped off.",
- "count": 4,
+ "count": 2,
  "cut": {
   "flagged": 70,
   "came back once before": 0,
-  "gone under 60 min": 7,
-  "not in the top 10 when it left": 24,
+  "gone under 60 min": 4,
+  "not in the top 10 when it left": 28,
   "slid down before leaving": 3,
-  "on the list a normal length of time": 17,
+  "on the list a normal length of time": 16,
   "inside the list's normal rotation": 1,
-  "still on another hot list": 2,
-  "left with other flagged topics (batch drop)": 7,
-  "retitled": 3,
-  "topic still on the list": 2,
+  "still on another hot list": 3,
+  "left with other flagged topics (batch drop)": 10,
+  "retitled": 2,
+  "topic still on the list": 1,
   "same story as a kept item": 0,
-  "kept": 4
+  "kept": 2
  },
  "items": [
-  {
-   "platform": "toutiao",
-   "platform_name": "Toutiao 今日头条",
-   "title_zh": "央视曝光后三地连夜成立联合调查组",
-   "title_en": "After Omega was exposed, a joint investigation team was set up three nights ago.",
-   "label": "Dropped off",
-   "label_zh": "已下榜",
-   "evidence_strength": "standard",
-   "peak_rank": 1,
-   "first_seen_et": "Dec 6, 7:37 PM ET",
-   "last_seen_et": "Dec 6, 9:20 PM ET",
-   "first_missing_et": "Dec 6, 9:25 PM ET",
-   "minutes_on_list": 103,
-   "url": "https://www.toutiao.com/trending/7716323379179012646/",
-   "official_line": "No official comment found",
-   "official_line_zh": "未找到官方回应",
-   "evidence": [
-    "Dropped off while hot 热度高时突然消失: peak #1, last ranks #1 → #1 → #1 → #1 → #1 → #1",
-    "Re-check after 10 min 复查: still gone from the list; search link still loads (HTTP 200) at Dec 6, 9:58 PM ET",
-    "Re-check after 1 h 复查: still gone from the list; search link still loads (HTTP 200) at Dec 6, 10:30 PM ET"
-   ]
-  },
   {
    "platform": "toutiao",
    "platform_name": "Toutiao 今日头条",
@@ -56,12 +34,29 @@
    "first_missing_et": "Dec 7, 6:05 AM ET",
    "minutes_on_list": 75,
    "url": "https://www.toutiao.com/trending/7716412725588820490/",
-   "official_line": "No official comment found",
-   "official_line_zh": "未找到官方回应",
+   "official_line": {
+    "source": "YouTube: 中国新闻社 China News Service",
+    "title": "现场直击！江西萍乡爆燃事故现场 挖掘机损毁严重 地面冒黑烟",
+    "url": "https://www.youtube.com/shorts/y-6fhEX-ZR4",
+    "published": "2026-12-07T09:16:46+00:00"
+   },
+   "official_line_zh": null,
    "evidence": [
     "Dropped off while hot 热度高时突然消失: peak #4, last ranks #7 → #4 → #6 → #6 → #6 → #6",
     "Re-check after 10 min 复查: still gone from the list; search link still loads (HTTP 200) at Dec 7, 7:27 AM ET",
-    "Re-check after 1 h 复查: still gone from the list; search link still loads (HTTP 200) at Dec 7, 7:50 AM ET"
+    "Re-check after 1 h 复查: still gone from the list; search link still loads (HTTP 200) at Dec 7, 7:50 AM ET",
+    {
+     "type": "Still covered elsewhere 其他来源仍有报道",
+     "source": "FreeWeChat 自由微信",
+     "url": "https://freewechat.com/a/MzIyODEzNjY2MA==/2652564898/1",
+     "published": null
+    },
+    {
+     "type": "Still covered elsewhere 其他来源仍有报道",
+     "source": "ChinaAid 对华援助协会",
+     "url": "https://www.chinaaid.net/2026/12/blog-post_01.html",
+     "published": null
+    }
    ]
   },
   {
@@ -84,28 +79,6 @@
     "Dropped off while hot 热度高时突然消失: peak #6, last ranks #21 → #6 → #6 → #6 → #6 → #6",
     "Re-check after 10 min 复查: still gone from the list; search link still loads (HTTP 200) at Dec 7, 8:21 AM ET",
     "Re-check after 1 h 复查: still gone from the list; search link still loads (HTTP 200) at Dec 7, 8:27 AM ET"
-   ]
-  },
-  {
-   "platform": "baidu",
-   "platform_name": "Baidu 百度",
-   "title_zh": "比特币要崩了吗",
-   "title_en": "Bitcoin's going down?",
-   "label": "Dropped off",
-   "label_zh": "已下榜",
-   "evidence_strength": "standard",
-   "peak_rank": 8,
-   "first_seen_et": "Dec 6, 7:37 PM ET",
-   "last_seen_et": "Dec 6, 8:40 PM ET",
-   "first_missing_et": "Dec 6, 8:45 PM ET",
-   "minutes_on_list": 63,
-   "url": "https://www.baidu.com/s?wd=%E6%AF%94%E7%89%B9%E5%B8%81%E8%A6%81%E5%B4%A9%E4%BA%86%E5%90%97",
-   "official_line": "No official comment found",
-   "official_line_zh": "未找到官方回应",
-   "evidence": [
-    "Dropped off while hot 热度高时突然消失: peak #8, last ranks #8 → #8 → #8 → #8 → #8 → #8",
-    "Re-check after 10 min 复查: still gone from the list; search link still loads (HTTP 200) at Dec 6, 9:27 PM ET",
-    "Re-check after 1 h 复查: still gone from the list; search link still loads (HTTP 200) at Dec 6, 10:29 PM ET"
    ]
   }
  ]

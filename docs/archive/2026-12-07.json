@@ -7,7 +7,19 @@
    "evidence": [
     "Dropped off while hot 热度高时突然消失: peak #4, last ranks #7 → #4 → #6 → #6 → #6 → #6",
     "Re-check after 10 min 复查: still gone from the list; search link still loads (HTTP 200) at Dec 7, 7:27 AM ET",
-    "Re-check after 1 h 复查: still gone from the list; search link still loads (HTTP 200) at Dec 7, 7:50 AM ET"
+    "Re-check after 1 h 复查: still gone from the list; search link still loads (HTTP 200) at Dec 7, 7:50 AM ET",
+    {
+     "published": null,
+     "source": "FreeWeChat 自由微信",
+     "type": "Still covered elsewhere 其他来源仍有报道",
+     "url": "https://freewechat.com/a/MzIyODEzNjY2MA==/2652564898/1"
+    },
+    {
+     "published": null,
+     "source": "ChinaAid 对华援助协会",
+     "type": "Still covered elsewhere 其他来源仍有报道",
+     "url": "https://www.chinaaid.net/2026/12/blog-post_01.html"
+    }
    ],
    "evidence_strength": "standard",
    "first_missing_et": "Dec 7, 6:05 AM ET",
@@ -19,8 +31,13 @@
    "last_seen_et": "Dec 7, 6:00 AM ET",
    "minutes_on_list": 75,
    "notable": false,
-   "official_line": "No official comment found",
-   "official_line_zh": "未找到官方回应",
+   "official_line": {
+    "published": "2026-12-07T09:16:46+00:00",
+    "source": "YouTube: 中国新闻社 China News Service",
+    "title": "现场直击！江西萍乡爆燃事故现场 挖掘机损毁严重 地面冒黑烟",
+    "url": "https://www.youtube.com/shorts/y-6fhEX-ZR4"
+   },
+   "official_line_zh": null,
    "peak_rank": 4,
    "platform": "toutiao",
    "platform_name": "Toutiao 今日头条",
