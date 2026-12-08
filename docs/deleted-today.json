@@ -1,23 +1,23 @@
 {
- "generated_at_et": "2026-12-07 22:40 ET",
+ "generated_at_et": "2026-12-07 23:45 ET",
  "window_hours": 24,
  "label": "dropped off (likely censored when there is hard evidence)",
  "note": "Left a hot list from the top 10 without sliding, early for that list, still gone 1 h later. A signal, not proof. Items with hard evidence are labeled Likely censored; the rest Dropped off.",
- "count": 2,
+ "count": 3,
  "cut": {
-  "flagged": 73,
+  "flagged": 74,
   "came back once before": 0,
-  "gone under 60 min": 7,
-  "not in the top 10 when it left": 26,
-  "slid down before leaving": 3,
-  "on the list a normal length of time": 18,
+  "gone under 60 min": 2,
+  "not in the top 10 when it left": 28,
+  "slid down before leaving": 4,
+  "on the list a normal length of time": 22,
   "inside the list's normal rotation": 2,
-  "still on another hot list": 5,
-  "left with other flagged topics (batch drop)": 8,
+  "still on another hot list": 4,
+  "left with other flagged topics (batch drop)": 6,
   "retitled": 1,
-  "topic still on the list": 1,
+  "topic still on the list": 2,
   "same story as a kept item": 0,
-  "kept": 2
+  "kept": 3
  },
  "items": [
   {
@@ -35,16 +35,28 @@
    "minutes_on_list": 75,
    "url": "https://www.toutiao.com/trending/7716412725588820490/",
    "official_line": {
-    "source": "Tencent News 腾讯网",
-    "title": "江西一烟花厂爆炸，伤亡情况公布",
-    "url": "https://new.qq.com/rain/a/20261207V07GFZ00",
-    "published": "2026-12-07 13:02:36"
+    "source": "YouTube: 中国新闻社 China News Service",
+    "title": "现场直击！江西萍乡爆燃事故现场 挖掘机损毁严重 地面冒黑烟",
+    "url": "https://www.youtube.com/shorts/y-6fhEX-ZR4",
+    "published": "2026-12-07T09:16:46+00:00"
    },
    "official_line_zh": null,
    "evidence": [
     "Dropped off while hot 热度高时突然消失: peak #4, last ranks #7 → #4 → #6 → #6 → #6 → #6",
     "Re-check after 10 min 复查: still gone from the list; search link still loads (HTTP 200) at Dec 7, 7:27 AM ET",
-    "Re-check after 1 h 复查: still gone from the list; search link still loads (HTTP 200) at Dec 7, 7:50 AM ET"
+    "Re-check after 1 h 复查: still gone from the list; search link still loads (HTTP 200) at Dec 7, 7:50 AM ET",
+    {
+     "type": "Still covered elsewhere 其他来源仍有报道",
+     "source": "FreeWeChat 自由微信",
+     "url": "https://freewechat.com/a/MzIyODEzNjY2MA==/2652564898/1",
+     "published": null
+    },
+    {
+     "type": "Still covered elsewhere 其他来源仍有报道",
+     "source": "ChinaAid 对华援助协会",
+     "url": "https://www.chinaaid.net/2026/12/blog-post_01.html",
+     "published": null
+    }
    ]
   },
   {
@@ -67,6 +79,40 @@
     "Dropped off while hot 热度高时突然消失: peak #6, last ranks #21 → #6 → #6 → #6 → #6 → #6",
     "Re-check after 10 min 复查: still gone from the list; search link still loads (HTTP 200) at Dec 7, 8:21 AM ET",
     "Re-check after 1 h 复查: still gone from the list; search link still loads (HTTP 200) at Dec 7, 8:27 AM ET"
+   ]
+  },
+  {
+   "platform": "zhihu",
+   "platform_name": "Zhihu 知乎",
+   "title_zh": "你觉得漫威现在最大的问题，是剧本拉胯，还是选角、特效节奏跟不上大家期待？",
+   "title_en": "Do you think the biggest problem with Manga is whether it's a script or a pick-up, a special effect beat that doesn't keep up with expectations?",
+   "label": "Dropped off",
+   "label_zh": "已下榜",
+   "evidence_strength": "standard",
+   "peak_rank": 10,
+   "first_seen_et": "Dec 7, 7:00 PM ET",
+   "last_seen_et": "Dec 7, 10:35 PM ET",
+   "first_missing_et": "Dec 7, 10:40 PM ET",
+   "minutes_on_list": 215,
+   "url": "https://www.zhihu.com/question/2107159006787670549",
+   "official_line": "No official comment found",
+   "official_line_zh": "未找到官方回应",
+   "evidence": [
+    "Dropped off while hot 热度高时突然消失: peak #10, last ranks #10 → #10 → #10 → #10 → #10 → #10",
+    "Re-check after 10 min 复查: still gone from the list; link check inconclusive at Dec 7, 10:52 PM ET",
+    "Re-check after 1 h 复查: still gone from the list; link check inconclusive at Dec 7, 11:42 PM ET",
+    {
+     "type": "Matching entry on a censorship tracker / archive 审查追踪记录",
+     "source": "CDT 404 Archive 404文库",
+     "url": "https://chinadigitaltimes.net/chinese/734610.html",
+     "published": "2026-12-04T02:54:13Z"
+    },
+    {
+     "type": "Matching entry on a censorship tracker / archive 审查追踪记录",
+     "source": "CDT 404 Archive 404文库",
+     "url": "https://chinadigitaltimes.net/chinese/734327.html",
+     "published": "2026-11-26T02:00:26Z"
+    }
    ]
   }
  ]
