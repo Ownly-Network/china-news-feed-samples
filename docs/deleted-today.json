@@ -1,21 +1,21 @@
 {
- "generated_at_et": "2026-12-07 23:45 ET",
+ "generated_at_et": "2026-12-08 00:50 ET",
  "window_hours": 24,
  "label": "dropped off (likely censored when there is hard evidence)",
  "note": "Left a hot list from the top 10 without sliding, early for that list, still gone 1 h later. A signal, not proof. Items with hard evidence are labeled Likely censored; the rest Dropped off.",
  "count": 3,
  "cut": {
-  "flagged": 74,
-  "came back once before": 0,
-  "gone under 60 min": 2,
+  "flagged": 76,
+  "came back once before": 1,
+  "gone under 60 min": 3,
   "not in the top 10 when it left": 28,
   "slid down before leaving": 4,
   "on the list a normal length of time": 22,
   "inside the list's normal rotation": 2,
   "still on another hot list": 4,
-  "left with other flagged topics (batch drop)": 6,
+  "left with other flagged topics (batch drop)": 5,
   "retitled": 1,
-  "topic still on the list": 2,
+  "topic still on the list": 3,
   "same story as a kept item": 0,
   "kept": 3
  },
@@ -34,29 +34,12 @@
    "first_missing_et": "Dec 7, 6:05 AM ET",
    "minutes_on_list": 75,
    "url": "https://www.toutiao.com/trending/7716412725588820490/",
-   "official_line": {
-    "source": "YouTube: 中国新闻社 China News Service",
-    "title": "现场直击！江西萍乡爆燃事故现场 挖掘机损毁严重 地面冒黑烟",
-    "url": "https://www.youtube.com/shorts/y-6fhEX-ZR4",
-    "published": "2026-12-07T09:16:46+00:00"
-   },
-   "official_line_zh": null,
+   "official_line": "No official comment found",
+   "official_line_zh": "未找到官方回应",
    "evidence": [
     "Dropped off while hot 热度高时突然消失: peak #4, last ranks #7 → #4 → #6 → #6 → #6 → #6",
     "Re-check after 10 min 复查: still gone from the list; search link still loads (HTTP 200) at Dec 7, 7:27 AM ET",
-    "Re-check after 1 h 复查: still gone from the list; search link still loads (HTTP 200) at Dec 7, 7:50 AM ET",
-    {
-     "type": "Still covered elsewhere 其他来源仍有报道",
-     "source": "FreeWeChat 自由微信",
-     "url": "https://freewechat.com/a/MzIyODEzNjY2MA==/2652564898/1",
-     "published": null
-    },
-    {
-     "type": "Still covered elsewhere 其他来源仍有报道",
-     "source": "ChinaAid 对华援助协会",
-     "url": "https://www.chinaaid.net/2026/12/blog-post_01.html",
-     "published": null
-    }
+    "Re-check after 1 h 复查: still gone from the list; search link still loads (HTTP 200) at Dec 7, 7:50 AM ET"
    ]
   },
   {
