@@ -81,12 +81,6 @@
     },
     {
      "published": null,
-     "source": "Telegram: 新唐人電視台 NTD Chinese",
-     "type": "Still covered elsewhere 其他来源仍有报道",
-     "url": "https://t.me/NTDChinese/87937"
-    },
-    {
-     "published": null,
      "source": "YouTube: BBC News 中文",
      "type": "Still covered elsewhere 其他来源仍有报道",
      "url": "https://www.youtube.com/shorts/tAyzu-Efmow"
@@ -109,10 +103,10 @@
    "minutes_on_list": 125,
    "notable": true,
    "official_line": {
-    "published": "2026-12-09T06:19:51+00:00",
-    "source": "YouTube: 中国新闻社 China News Service",
-    "title": "梁杰财案嫌犯母亲法庭外大骂摄影师“混蛋” 美评论员：有其母必有其女#usa #chinese",
-    "url": "https://www.youtube.com/shorts/Itev_dZy8fE"
+    "published": "2026-12-10 02:19:13",
+    "source": "Tencent News 腾讯网",
+    "title": "梁杰财案集会发言：12岁嫌犯若只受轻罚没人能接受，我们所有移民都觉得一起被攻击了",
+    "url": "https://new.qq.com/rain/a/20261210V025YI00"
    },
    "official_line_zh": null,
    "peak_rank": 2,

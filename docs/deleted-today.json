@@ -1,9 +1,9 @@
 {
- "generated_at_et": "2026-12-09 14:09 ET",
+ "generated_at_et": "2026-12-09 15:41 ET",
  "window_hours": 24,
  "label": "dropped off (likely censored when there is hard evidence)",
  "note": "Left a hot list from the top 10 without sliding, early for that list, still gone 1 h later. A signal, not proof. Items with hard evidence are labeled Likely censored; the rest Dropped off.",
- "count": 4,
+ "count": 5,
  "cut": {
   "flagged": 91,
   "came back once before": 4,
@@ -12,12 +12,12 @@
   "slid down before leaving": 1,
   "on the list a normal length of time": 17,
   "inside the list's normal rotation": 1,
-  "still on another hot list": 14,
-  "left with other flagged topics (batch drop)": 3,
-  "retitled": 1,
-  "topic still on the list": 5,
+  "still on another hot list": 12,
+  "left with other flagged topics (batch drop)": 4,
+  "retitled": 0,
+  "topic still on the list": 6,
   "same story as a kept item": 0,
-  "kept": 4
+  "kept": 5
  },
  "items": [
   {
@@ -45,6 +45,57 @@
     "Dropped off while hot 热度高时突然消失: peak #1, last ranks #1 → #1 → #1 → #1 → #1 → #1",
     "Re-check after 10 min 复查: still gone from the list; search link still loads (HTTP 200) at Dec 9, 11:19 AM ET",
     "Re-check after 1 h 复查: still gone from the list; search link still loads (HTTP 200) at Dec 9, 12:10 PM ET"
+   ]
+  },
+  {
+   "platform": "baidu",
+   "platform_name": "Baidu 百度",
+   "title_zh": "梁杰财案嫌犯母亲法庭外大骂摄影师",
+   "title_en": "The mother of Liang Jie's suspect in the crime has been scolding the photographer outside the court.",
+   "label": "Dropped off",
+   "label_zh": "已下榜",
+   "evidence_strength": "standard",
+   "peak_rank": 2,
+   "first_seen_et": "Dec 9, 4:13 AM ET",
+   "last_seen_et": "Dec 9, 6:18 AM ET",
+   "first_missing_et": "Dec 9, 6:23 AM ET",
+   "minutes_on_list": 125,
+   "url": "https://www.baidu.com/s?wd=%E6%A2%81%E6%9D%B0%E8%B4%A2%E6%A1%88%E5%AB%8C%E7%8A%AF%E6%AF%8D%E4%BA%B2%E6%B3%95%E5%BA%AD%E5%A4%96%E5%A4%A7%E9%AA%82%E6%91%84%E5%BD%B1%E5%B8%88",
+   "official_line": {
+    "source": "Tencent News 腾讯网",
+    "title": "梁杰财案集会发言：12岁嫌犯若只受轻罚没人能接受，我们所有移民都觉得一起被攻击了",
+    "url": "https://new.qq.com/rain/a/20261210V025YI00",
+    "published": "2026-12-10 02:19:13"
+   },
+   "official_line_zh": null,
+   "evidence": [
+    "Dropped off while hot 热度高时突然消失: peak #2, last ranks #6 → #6 → #6 → #6 → #6 → #6",
+    "Re-check after 10 min 复查: still gone from the list; search link still loads (HTTP 200) at Dec 9, 6:35 AM ET",
+    "Re-check after 1 h 复查: still gone from the list; search link still loads (HTTP 200) at Dec 9, 7:27 AM ET",
+    {
+     "type": "Matching entry on a censorship tracker / archive 审查追踪记录",
+     "source": "Weibo 微博 trending history 热搜历史 (GitHub, bhwa233)",
+     "url": "https://m.weibo.cn/search?containerid=100103type%3D1%26t%3D10%26q%3D%23%E6%A2%81%E6%9D%B0%E8%B4%A2%E6%A1%8815%E5%B2%81%E5%AB%8C%E7%8A%AF%E6%AF%8D%E4%BA%B2%E5%90%91%E8%AE%B0%E8%80%85%E6%8C%A5%E6%8B%B3%23&stream_entry_id=31&isnewpage=1&extparam=seat%3D1%26c_type%3D31%26filter_type%3Drealtimehot%26cate%3D5001%26band_rank%3D13%26flag%3D2%26stream_entry_id%3D31%26realpos%3D13%26pos%3D13%26q%3D%2523%25E6%25A2%2581%25E6%259D%25B0%25E8%25B4%25A2%25E6%25A1%258815%25E5%25B2%2581%25E5%25AB%258C%25E7%258A%25AF%25E6%25AF%258D%25E4%25BA%25B2%25E5%2590%2591%25E8%25AE%25B0%25E8%2580%2585%25E6%258C%25A5%25E6%258B%25B3%2523%26lcate%3D5001%26dgr%3D0%26display_time%3D1796794435%26pre_seqid%3D179679443561501511345128&launchid=10000360-page_H5",
+     "published": "2026-12-09"
+    },
+    {
+     "type": "Matching entry on a censorship tracker / archive 审查追踪记录",
+     "source": "Weibo 微博 trending history 热搜历史 (GitHub, bhwa233)",
+     "url": "https://m.weibo.cn/search?containerid=100103type%3D1%26t%3D10%26q%3D%23%E6%A2%81%E6%9D%B0%E8%B4%A2%E6%A1%8815%E5%B2%81%E5%A5%B3%E5%AB%8C%E7%8A%AF%E9%9D%A2%E5%B8%A6%E5%BE%AE%E7%AC%91%E5%87%BA%E5%BA%AD%23&stream_entry_id=31&isnewpage=1&extparam=seat%3D1%26flag%3D2%26cate%3D5001%26filter_type%3Drealtimehot%26stream_entry_id%3D31%26c_type%3D31%26lcate%3D5001%26pos%3D0%26realpos%3D1%26band_rank%3D1%26dgr%3D0%26q%3D%2523%25E6%25A2%2581%25E6%259D%25B0%25E8%25B4%25A2%25E6%25A1%258815%25E5%25B2%2581%25E5%25A5%25B3%25E5%25AB%258C%25E7%258A%25AF%25E9%259D%25A2%25E5%25B8%25A6%25E5%25BE%25AE%25E7%25AC%2591%25E5%2587%25BA%25E5%25BA%25AD%2523%26display_time%3D1796761138%26pre_seqid%3D179676113893903794012117&launchid=10000360-page_H5",
+     "published": "2026-12-09"
+    },
+    {
+     "type": "Still covered elsewhere 其他来源仍有报道",
+     "source": "YouTube: BBC News 中文",
+     "url": "https://www.youtube.com/shorts/tAyzu-Efmow",
+     "published": null
+    },
+    {
+     "type": "Still covered elsewhere 其他来源仍有报道",
+     "source": "Telegram: 新唐人電視台 NTD Chinese",
+     "url": "https://t.me/NTDChinese/87987",
+     "published": null
+    }
    ]
   },
   {
