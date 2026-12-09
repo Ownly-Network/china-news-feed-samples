@@ -1,23 +1,23 @@
 {
- "generated_at_et": "2026-12-09 08:38 ET",
+ "generated_at_et": "2026-12-09 09:45 ET",
  "window_hours": 24,
  "label": "dropped off (likely censored when there is hard evidence)",
  "note": "Left a hot list from the top 10 without sliding, early for that list, still gone 1 h later. A signal, not proof. Items with hard evidence are labeled Likely censored; the rest Dropped off.",
- "count": 5,
+ "count": 4,
  "cut": {
-  "flagged": 97,
-  "came back once before": 3,
-  "gone under 60 min": 5,
+  "flagged": 95,
+  "came back once before": 4,
+  "gone under 60 min": 2,
   "not in the top 10 when it left": 40,
-  "slid down before leaving": 1,
-  "on the list a normal length of time": 19,
+  "slid down before leaving": 2,
+  "on the list a normal length of time": 20,
   "inside the list's normal rotation": 1,
-  "still on another hot list": 11,
-  "left with other flagged topics (batch drop)": 6,
-  "retitled": 2,
-  "topic still on the list": 4,
+  "still on another hot list": 12,
+  "left with other flagged topics (batch drop)": 4,
+  "retitled": 1,
+  "topic still on the list": 5,
   "same story as a kept item": 0,
-  "kept": 5
+  "kept": 4
  },
  "items": [
   {
@@ -59,12 +59,6 @@
     },
     {
      "type": "Still covered elsewhere 其他来源仍有报道",
-     "source": "NTD 新唐人電視台",
-     "url": "https://www.ntdtv.com/b5/2026/12/08/a104157471.html",
-     "published": null
-    },
-    {
-     "type": "Still covered elsewhere 其他来源仍有报道",
      "source": "Telegram: 新唐人電視台 NTD Chinese",
      "url": "https://t.me/NTDChinese/87937",
      "published": null
@@ -98,10 +92,10 @@
    "minutes_on_list": 41,
    "url": "https://www.toutiao.com/trending/7716841822844403739/",
    "official_line": {
-    "source": "Tencent News 腾讯网",
-    "title": "河南学生因多吃一碗米饭被批重大违纪！这碗烫手的米饭，到底动了谁的蛋糕？",
-    "url": "https://new.qq.com/rain/a/20261209A0FDWQ00",
-    "published": "2026-12-09 19:50:59"
+    "source": "Jiemian 界面新闻",
+    "title": "界面快评｜学生多吃一碗米饭怎么就成了 “重大违纪”？",
+    "url": "https://www.jiemian.com/article/15427313.html",
+    "published": "2026-12-09 18:16:00"
    },
    "official_line_zh": null,
    "evidence": [
@@ -135,51 +129,6 @@
     "Dropped off while hot 热度高时突然消失: peak #2, last ranks #2 → #2 → #2 → #2 → #2 → #2",
     "Re-check after 10 min 复查: still gone from the list; search link still loads (HTTP 200) at Dec 8, 11:54 PM ET",
     "Re-check after 1 h 复查: still gone from the list; search link still loads (HTTP 200) at Dec 9, 12:43 AM ET"
-   ]
-  },
-  {
-   "platform": "baidu",
-   "platform_name": "Baidu 百度",
-   "title_zh": "对话纽约华人：我们已沉默太久",
-   "title_en": "Dialogue with the Chinese of New York: We have been silent for too long.",
-   "label": "Dropped off",
-   "label_zh": "已下榜",
-   "evidence_strength": "standard",
-   "peak_rank": 8,
-   "first_seen_et": "Dec 8, 9:58 PM ET",
-   "last_seen_et": "Dec 8, 11:40 PM ET",
-   "first_missing_et": "Dec 8, 11:42 PM ET",
-   "minutes_on_list": 102,
-   "url": "https://www.baidu.com/s?wd=%E5%AF%B9%E8%AF%9D%E7%BA%BD%E7%BA%A6%E5%8D%8E%E4%BA%BA%EF%BC%9A%E6%88%91%E4%BB%AC%E5%B7%B2%E6%B2%89%E9%BB%98%E5%A4%AA%E4%B9%85",
-   "official_line": {
-    "source": "Tencent News 腾讯网",
-    "title": "华人纽约被殴致死：特朗普亲批签证，法官疑偏袒凶手，庭上还安慰",
-    "url": "https://new.qq.com/rain/a/20261209A0G1EL00",
-    "published": "2026-12-09 20:50:01"
-   },
-   "official_line_zh": null,
-   "evidence": [
-    "Dropped off while hot 热度高时突然消失: peak #8, last ranks #8 → #8 → #8 → #8 → #8 → #8",
-    "Re-check after 10 min 复查: still gone from the list; search link still loads (HTTP 200) at Dec 8, 11:54 PM ET",
-    "Re-check after 1 h 复查: still gone from the list; search link still loads (HTTP 200) at Dec 9, 12:43 AM ET",
-    {
-     "type": "Matching entry on a censorship tracker / archive 审查追踪记录",
-     "source": "China Digital Times 中国数字时代",
-     "url": "https://chinadigitaltimes.net/chinese/734823.html",
-     "published": "2026-12-09T11:35:52Z"
-    },
-    {
-     "type": "Still covered elsewhere 其他来源仍有报道",
-     "source": "NTD 新唐人電視台",
-     "url": "https://www.ntdtv.com/b5/2026/12/09/a104157547.html",
-     "published": null
-    },
-    {
-     "type": "Still covered elsewhere 其他来源仍有报道",
-     "source": "YouTube: 希望之聲TV Sound of Hope",
-     "url": "https://www.youtube.com/watch?v=lCY7x-KcTH8",
-     "published": null
-    }
    ]
   },
   {
