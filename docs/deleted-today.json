@@ -1,23 +1,23 @@
 {
- "generated_at_et": "2026-12-08 21:37 ET",
+ "generated_at_et": "2026-12-08 22:47 ET",
  "window_hours": 24,
  "label": "dropped off (likely censored when there is hard evidence)",
  "note": "Left a hot list from the top 10 without sliding, early for that list, still gone 1 h later. A signal, not proof. Items with hard evidence are labeled Likely censored; the rest Dropped off.",
- "count": 2,
+ "count": 1,
  "cut": {
-  "flagged": 98,
-  "came back once before": 3,
-  "gone under 60 min": 7,
-  "not in the top 10 when it left": 31,
-  "slid down before leaving": 3,
-  "on the list a normal length of time": 31,
-  "inside the list's normal rotation": 3,
-  "still on another hot list": 15,
-  "left with other flagged topics (batch drop)": 1,
-  "retitled": 1,
+  "flagged": 96,
+  "came back once before": 4,
+  "gone under 60 min": 9,
+  "not in the top 10 when it left": 32,
+  "slid down before leaving": 2,
+  "on the list a normal length of time": 28,
+  "inside the list's normal rotation": 2,
+  "still on another hot list": 12,
+  "left with other flagged topics (batch drop)": 3,
+  "retitled": 2,
   "topic still on the list": 1,
   "same story as a kept item": 0,
-  "kept": 2
+  "kept": 1
  },
  "items": [
   {
@@ -40,40 +40,6 @@
     "Dropped off while hot 热度高时突然消失: peak #7, last ranks #9 → #9 → #7 → #7 → #7 → #7",
     "Re-check after 10 min 复查: still gone from the list; search link still loads (HTTP 200) at Dec 8, 7:27 AM ET",
     "Re-check after 1 h 复查: still gone from the list; search link still loads (HTTP 200) at Dec 8, 8:19 AM ET"
-   ]
-  },
-  {
-   "platform": "zhihu",
-   "platform_name": "Zhihu 知乎",
-   "title_zh": "你觉得漫威现在最大的问题，是剧本拉胯，还是选角、特效节奏跟不上大家期待？",
-   "title_en": "Do you think the biggest problem with Manga is whether it's a script or a pick-up, a special effect beat that doesn't keep up with expectations?",
-   "label": "Dropped off",
-   "label_zh": "已下榜",
-   "evidence_strength": "standard",
-   "peak_rank": 10,
-   "first_seen_et": "Dec 7, 7:00 PM ET",
-   "last_seen_et": "Dec 7, 10:35 PM ET",
-   "first_missing_et": "Dec 7, 10:40 PM ET",
-   "minutes_on_list": 215,
-   "url": "https://www.zhihu.com/question/2107159006787670549",
-   "official_line": "No official comment found",
-   "official_line_zh": "未找到官方回应",
-   "evidence": [
-    "Dropped off while hot 热度高时突然消失: peak #10, last ranks #10 → #10 → #10 → #10 → #10 → #10",
-    "Re-check after 10 min 复查: still gone from the list; link check inconclusive at Dec 7, 10:52 PM ET",
-    "Re-check after 1 h 复查: still gone from the list; link check inconclusive at Dec 7, 11:42 PM ET",
-    {
-     "type": "Matching entry on a censorship tracker / archive 审查追踪记录",
-     "source": "CDT 404 Archive 404文库",
-     "url": "https://chinadigitaltimes.net/chinese/734610.html",
-     "published": "2026-12-04T02:54:13Z"
-    },
-    {
-     "type": "Matching entry on a censorship tracker / archive 审查追踪记录",
-     "source": "CDT 404 Archive 404文库",
-     "url": "https://chinadigitaltimes.net/chinese/734327.html",
-     "published": "2026-11-26T02:00:26Z"
-    }
    ]
   }
  ]
