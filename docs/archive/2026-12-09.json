@@ -1,5 +1,5 @@
 {
- "count": 1,
+ "count": 2,
  "date": "2026-12-09",
  "items": [
   {
@@ -28,6 +28,33 @@
    "title_en": "Twenty-seven-year-old female doctors lost contact for many days.",
    "title_zh": "27岁女医师失联多日",
    "url": "https://www.baidu.com/s?wd=27%E5%B2%81%E5%A5%B3%E5%8C%BB%E5%B8%88%E5%A4%B1%E8%81%94%E5%A4%9A%E6%97%A5"
+  },
+  {
+   "day": "2026-12-09",
+   "evidence": [
+    "Dropped off while hot 热度高时突然消失: peak #2, last ranks #5 → #5 → #4 → #4 → #4 → #2",
+    "Re-check after 10 min 复查: still gone from the list; search link still loads (HTTP 200) at Dec 9, 4:01 AM ET",
+    "Re-check after 1 h 复查: still gone from the list; search link still loads (HTTP 200) at Dec 9, 4:51 AM ET"
+   ],
+   "evidence_strength": "standard",
+   "first_missing_et": "Dec 9, 3:50 AM ET",
+   "first_missing_iso": "2026-12-09T03:50:00-05:00",
+   "first_seen_et": "Dec 9, 3:07 AM ET",
+   "key": "toutiao|媒体：2碗米饭违纪事件只罚老师够吗|2026-12-09T03:50:00-05:00",
+   "label": "Dropped off",
+   "label_zh": "已下榜",
+   "last_seen_et": "Dec 9, 3:47 AM ET",
+   "minutes_on_list": 41,
+   "notable": true,
+   "official_line": "No official comment found",
+   "official_line_zh": "未找到官方回应",
+   "peak_rank": 2,
+   "platform": "toutiao",
+   "platform_name": "Toutiao 今日头条",
+   "slug": "toutiao-42196f656d43",
+   "title_en": "Media: Is it enough to punish a teacher for two bowls of rice infraction?",
+   "title_zh": "媒体：2碗米饭违纪事件只罚老师够吗",
+   "url": "https://www.toutiao.com/trending/7716841822844403739/"
   }
  ]
 }

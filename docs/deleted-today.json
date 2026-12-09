@@ -1,25 +1,74 @@
 {
- "generated_at_et": "2026-12-09 04:13 ET",
+ "generated_at_et": "2026-12-09 05:19 ET",
  "window_hours": 24,
  "label": "dropped off (likely censored when there is hard evidence)",
  "note": "Left a hot list from the top 10 without sliding, early for that list, still gone 1 h later. A signal, not proof. Items with hard evidence are labeled Likely censored; the rest Dropped off.",
- "count": 2,
+ "count": 5,
  "cut": {
   "flagged": 109,
   "came back once before": 3,
-  "gone under 60 min": 6,
-  "not in the top 10 when it left": 39,
+  "gone under 60 min": 5,
+  "not in the top 10 when it left": 41,
   "slid down before leaving": 1,
   "on the list a normal length of time": 26,
-  "inside the list's normal rotation": 3,
-  "still on another hot list": 22,
-  "left with other flagged topics (batch drop)": 4,
+  "inside the list's normal rotation": 1,
+  "still on another hot list": 18,
+  "left with other flagged topics (batch drop)": 6,
   "retitled": 1,
   "topic still on the list": 2,
   "same story as a kept item": 0,
-  "kept": 2
+  "kept": 5
  },
  "items": [
+  {
+   "platform": "toutiao",
+   "platform_name": "Toutiao 今日头条",
+   "title_zh": "媒体：2碗米饭违纪事件只罚老师够吗",
+   "title_en": "Media: Is it enough to punish a teacher for two bowls of rice infraction?",
+   "label": "Dropped off",
+   "label_zh": "已下榜",
+   "evidence_strength": "standard",
+   "peak_rank": 2,
+   "first_seen_et": "Dec 9, 3:07 AM ET",
+   "last_seen_et": "Dec 9, 3:47 AM ET",
+   "first_missing_et": "Dec 9, 3:50 AM ET",
+   "minutes_on_list": 41,
+   "url": "https://www.toutiao.com/trending/7716841822844403739/",
+   "official_line": "No official comment found",
+   "official_line_zh": "未找到官方回应",
+   "evidence": [
+    "Dropped off while hot 热度高时突然消失: peak #2, last ranks #5 → #5 → #4 → #4 → #4 → #2",
+    "Re-check after 10 min 复查: still gone from the list; search link still loads (HTTP 200) at Dec 9, 4:01 AM ET",
+    "Re-check after 1 h 复查: still gone from the list; search link still loads (HTTP 200) at Dec 9, 4:51 AM ET"
+   ]
+  },
+  {
+   "platform": "toutiao",
+   "platform_name": "Toutiao 今日头条",
+   "title_zh": "美财长怼记者：我们为什么要制裁中国",
+   "title_en": "American finance minister Zheng Zheng: Why are we sanctioning China?",
+   "label": "Dropped off",
+   "label_zh": "已下榜",
+   "evidence_strength": "standard",
+   "peak_rank": 2,
+   "first_seen_et": "Dec 8, 10:45 PM ET",
+   "last_seen_et": "Dec 8, 11:36 PM ET",
+   "first_missing_et": "Dec 8, 11:40 PM ET",
+   "minutes_on_list": 51,
+   "url": "https://www.toutiao.com/trending/7717078870558065190/",
+   "official_line": {
+    "source": "YouTube: 中国新闻社 China News Service",
+    "title": "“我们为什么要制裁中国？” 美财长“回怼”记者：中国一直是很好的合作伙伴 是你们在散布错误言论#usa #china",
+    "url": "https://www.youtube.com/shorts/gmUAek1zaGY",
+    "published": "2026-12-09T00:50:39+00:00"
+   },
+   "official_line_zh": null,
+   "evidence": [
+    "Dropped off while hot 热度高时突然消失: peak #2, last ranks #2 → #2 → #2 → #2 → #2 → #2",
+    "Re-check after 10 min 复查: still gone from the list; search link still loads (HTTP 200) at Dec 8, 11:54 PM ET",
+    "Re-check after 1 h 复查: still gone from the list; search link still loads (HTTP 200) at Dec 9, 12:43 AM ET"
+   ]
+  },
   {
    "platform": "baidu",
    "platform_name": "Baidu 百度",
@@ -40,6 +89,39 @@
     "Dropped off while hot 热度高时突然消失: peak #7, last ranks #9 → #9 → #7 → #7 → #7 → #7",
     "Re-check after 10 min 复查: still gone from the list; search link still loads (HTTP 200) at Dec 8, 7:27 AM ET",
     "Re-check after 1 h 复查: still gone from the list; search link still loads (HTTP 200) at Dec 8, 8:19 AM ET"
+   ]
+  },
+  {
+   "platform": "baidu",
+   "platform_name": "Baidu 百度",
+   "title_zh": "对话纽约华人：我们已沉默太久",
+   "title_en": "Dialogue with the Chinese of New York: We have been silent for too long.",
+   "label": "Dropped off",
+   "label_zh": "已下榜",
+   "evidence_strength": "standard",
+   "peak_rank": 8,
+   "first_seen_et": "Dec 8, 9:58 PM ET",
+   "last_seen_et": "Dec 8, 11:40 PM ET",
+   "first_missing_et": "Dec 8, 11:42 PM ET",
+   "minutes_on_list": 102,
+   "url": "https://www.baidu.com/s?wd=%E5%AF%B9%E8%AF%9D%E7%BA%BD%E7%BA%A6%E5%8D%8E%E4%BA%BA%EF%BC%9A%E6%88%91%E4%BB%AC%E5%B7%B2%E6%B2%89%E9%BB%98%E5%A4%AA%E4%B9%85",
+   "official_line": {
+    "source": "Phoenix 凤凰网",
+    "title": "风声丨华人厨师之死：这一次，亚裔为何必须走上街头",
+    "url": "https://original.ifeng.com/c/8yiN1eHJLAK",
+    "published": "2026-12-09 13:57:34"
+   },
+   "official_line_zh": null,
+   "evidence": [
+    "Dropped off while hot 热度高时突然消失: peak #8, last ranks #8 → #8 → #8 → #8 → #8 → #8",
+    "Re-check after 10 min 复查: still gone from the list; search link still loads (HTTP 200) at Dec 8, 11:54 PM ET",
+    "Re-check after 1 h 复查: still gone from the list; search link still loads (HTTP 200) at Dec 9, 12:43 AM ET",
+    {
+     "type": "Still covered elsewhere 其他来源仍有报道",
+     "source": "YouTube: 希望之聲TV Sound of Hope",
+     "url": "https://www.youtube.com/watch?v=lCY7x-KcTH8",
+     "published": null
+    }
    ]
   },
   {
