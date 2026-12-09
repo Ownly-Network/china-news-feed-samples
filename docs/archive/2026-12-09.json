@@ -1,0 +1,33 @@
+{
+ "count": 1,
+ "date": "2026-12-09",
+ "items": [
+  {
+   "day": "2026-12-09",
+   "evidence": [
+    "Dropped off while hot 热度高时突然消失: peak #9, last ranks #17 → #9 → #15 → #9 → #16 → #9",
+    "Re-check after 10 min 复查: still gone from the list; search link still loads (HTTP 200) at Dec 9, 2:53 AM ET",
+    "Re-check after 1 h 复查: still gone from the list; search link still loads (HTTP 200) at Dec 9, 3:45 AM ET"
+   ],
+   "evidence_strength": "standard",
+   "first_missing_et": "Dec 9, 2:41 AM ET",
+   "first_missing_iso": "2026-12-09T02:41:00-05:00",
+   "first_seen_et": "Dec 9, 1:26 AM ET",
+   "key": "baidu|27岁女医师失联多日|2026-12-09T02:41:00-05:00",
+   "label": "Dropped off",
+   "label_zh": "已下榜",
+   "last_seen_et": "Dec 9, 2:36 AM ET",
+   "minutes_on_list": 70,
+   "notable": false,
+   "official_line": "No official comment found",
+   "official_line_zh": "未找到官方回应",
+   "peak_rank": 9,
+   "platform": "baidu",
+   "platform_name": "Baidu 百度",
+   "slug": "baidu-78a53d6725a5",
+   "title_en": "Twenty-seven-year-old female doctors lost contact for many days.",
+   "title_zh": "27岁女医师失联多日",
+   "url": "https://www.baidu.com/s?wd=27%E5%B2%81%E5%A5%B3%E5%8C%BB%E5%B8%88%E5%A4%B1%E8%81%94%E5%A4%9A%E6%97%A5"
+  }
+ ]
+}

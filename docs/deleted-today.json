@@ -1,23 +1,23 @@
 {
- "generated_at_et": "2026-12-09 03:06 ET",
+ "generated_at_et": "2026-12-09 04:13 ET",
  "window_hours": 24,
  "label": "dropped off (likely censored when there is hard evidence)",
  "note": "Left a hot list from the top 10 without sliding, early for that list, still gone 1 h later. A signal, not proof. Items with hard evidence are labeled Likely censored; the rest Dropped off.",
- "count": 1,
+ "count": 2,
  "cut": {
-  "flagged": 106,
+  "flagged": 109,
   "came back once before": 3,
   "gone under 60 min": 6,
-  "not in the top 10 when it left": 40,
+  "not in the top 10 when it left": 39,
   "slid down before leaving": 1,
-  "on the list a normal length of time": 25,
-  "inside the list's normal rotation": 2,
-  "still on another hot list": 19,
-  "left with other flagged topics (batch drop)": 6,
-  "retitled": 2,
-  "topic still on the list": 1,
+  "on the list a normal length of time": 26,
+  "inside the list's normal rotation": 3,
+  "still on another hot list": 22,
+  "left with other flagged topics (batch drop)": 4,
+  "retitled": 1,
+  "topic still on the list": 2,
   "same story as a kept item": 0,
-  "kept": 1
+  "kept": 2
  },
  "items": [
   {
@@ -40,6 +40,28 @@
     "Dropped off while hot 热度高时突然消失: peak #7, last ranks #9 → #9 → #7 → #7 → #7 → #7",
     "Re-check after 10 min 复查: still gone from the list; search link still loads (HTTP 200) at Dec 8, 7:27 AM ET",
     "Re-check after 1 h 复查: still gone from the list; search link still loads (HTTP 200) at Dec 8, 8:19 AM ET"
+   ]
+  },
+  {
+   "platform": "baidu",
+   "platform_name": "Baidu 百度",
+   "title_zh": "27岁女医师失联多日",
+   "title_en": "Twenty-seven-year-old female doctors lost contact for many days.",
+   "label": "Dropped off",
+   "label_zh": "已下榜",
+   "evidence_strength": "standard",
+   "peak_rank": 9,
+   "first_seen_et": "Dec 9, 1:26 AM ET",
+   "last_seen_et": "Dec 9, 2:36 AM ET",
+   "first_missing_et": "Dec 9, 2:41 AM ET",
+   "minutes_on_list": 70,
+   "url": "https://www.baidu.com/s?wd=27%E5%B2%81%E5%A5%B3%E5%8C%BB%E5%B8%88%E5%A4%B1%E8%81%94%E5%A4%9A%E6%97%A5",
+   "official_line": "No official comment found",
+   "official_line_zh": "未找到官方回应",
+   "evidence": [
+    "Dropped off while hot 热度高时突然消失: peak #9, last ranks #17 → #9 → #15 → #9 → #16 → #9",
+    "Re-check after 10 min 复查: still gone from the list; search link still loads (HTTP 200) at Dec 9, 2:53 AM ET",
+    "Re-check after 1 h 复查: still gone from the list; search link still loads (HTTP 200) at Dec 9, 3:45 AM ET"
    ]
   }
  ]
