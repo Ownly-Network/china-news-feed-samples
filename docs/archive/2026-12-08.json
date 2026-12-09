@@ -68,6 +68,18 @@
     "Re-check after 10 min 复查: still gone from the list; search link still loads (HTTP 200) at Dec 8, 11:54 PM ET",
     "Re-check after 1 h 复查: still gone from the list; search link still loads (HTTP 200) at Dec 9, 12:43 AM ET",
     {
+     "published": "2026-12-09T11:35:52Z",
+     "source": "China Digital Times 中国数字时代",
+     "type": "Matching entry on a censorship tracker / archive 审查追踪记录",
+     "url": "https://chinadigitaltimes.net/chinese/734823.html"
+    },
+    {
+     "published": null,
+     "source": "NTD 新唐人電視台",
+     "type": "Still covered elsewhere 其他来源仍有报道",
+     "url": "https://www.ntdtv.com/b5/2026/12/09/a104157547.html"
+    },
+    {
      "published": null,
      "source": "YouTube: 希望之聲TV Sound of Hope",
      "type": "Still covered elsewhere 其他来源仍有报道",
@@ -85,10 +97,10 @@
    "minutes_on_list": 102,
    "notable": false,
    "official_line": {
-    "published": "2026-12-09 13:57:34",
-    "source": "Phoenix 凤凰网",
-    "title": "风声丨华人厨师之死：这一次，亚裔为何必须走上街头",
-    "url": "https://original.ifeng.com/c/8yiN1eHJLAK"
+    "published": "2026-12-09 20:50:01",
+    "source": "Tencent News 腾讯网",
+    "title": "华人纽约被殴致死：特朗普亲批签证，法官疑偏袒凶手，庭上还安慰",
+    "url": "https://new.qq.com/rain/a/20261209A0G1EL00"
    },
    "official_line_zh": null,
    "peak_rank": 8,

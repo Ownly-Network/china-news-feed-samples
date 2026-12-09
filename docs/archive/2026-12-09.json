@@ -47,10 +47,10 @@
    "minutes_on_list": 41,
    "notable": true,
    "official_line": {
-    "published": "2026-12-09 18:16:00",
-    "source": "Jiemian 界面新闻",
-    "title": "界面快评｜学生多吃一碗米饭怎么就成了 “重大违纪”？",
-    "url": "https://www.jiemian.com/article/15427313.html"
+    "published": "2026-12-09 19:50:59",
+    "source": "Tencent News 腾讯网",
+    "title": "河南学生因多吃一碗米饭被批重大违纪！这碗烫手的米饭，到底动了谁的蛋糕？",
+    "url": "https://new.qq.com/rain/a/20261209A0FDWQ00"
    },
    "official_line_zh": null,
    "peak_rank": 2,
@@ -96,6 +96,12 @@
      "source": "YouTube: BBC News 中文",
      "type": "Still covered elsewhere 其他来源仍有报道",
      "url": "https://www.youtube.com/shorts/tAyzu-Efmow"
+    },
+    {
+     "published": null,
+     "source": "Telegram: 新唐人電視台 NTD Chinese",
+     "type": "Still covered elsewhere 其他来源仍有报道",
+     "url": "https://t.me/NTDChinese/87987"
     }
    ],
    "evidence_strength": "standard",
