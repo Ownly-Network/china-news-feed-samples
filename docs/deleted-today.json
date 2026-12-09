@@ -1,13 +1,13 @@
 {
- "generated_at_et": "2026-12-09 11:58 ET",
+ "generated_at_et": "2026-12-09 14:09 ET",
  "window_hours": 24,
  "label": "dropped off (likely censored when there is hard evidence)",
  "note": "Left a hot list from the top 10 without sliding, early for that list, still gone 1 h later. A signal, not proof. Items with hard evidence are labeled Likely censored; the rest Dropped off.",
- "count": 3,
+ "count": 4,
  "cut": {
-  "flagged": 92,
+  "flagged": 91,
   "came back once before": 4,
-  "gone under 60 min": 2,
+  "gone under 60 min": 0,
   "not in the top 10 when it left": 41,
   "slid down before leaving": 1,
   "on the list a normal length of time": 17,
@@ -17,9 +17,36 @@
   "retitled": 1,
   "topic still on the list": 5,
   "same story as a kept item": 0,
-  "kept": 3
+  "kept": 4
  },
  "items": [
+  {
+   "platform": "toutiao",
+   "platform_name": "Toutiao 今日头条",
+   "title_zh": "教育局通报学生盛2碗饭被批重大违纪",
+   "title_en": "The EDB has informed students that two bowls of rice have been approved for major disciplinary offences.",
+   "label": "Dropped off",
+   "label_zh": "已下榜",
+   "evidence_strength": "standard",
+   "peak_rank": 1,
+   "first_seen_et": "Dec 9, 10:20 AM ET",
+   "last_seen_et": "Dec 9, 11:02 AM ET",
+   "first_missing_et": "Dec 9, 11:07 AM ET",
+   "minutes_on_list": 42,
+   "url": "https://www.toutiao.com/trending/7717130733260754473/",
+   "official_line": {
+    "source": "Sina News 新浪新闻",
+    "title": "学生在食堂盛两碗米饭被批“重大违纪”，官方通报",
+    "url": "https://news.sina.com.cn/c/2026-12-10/doc-inkcqeie6803980.shtml",
+    "published": "2026-12-10"
+   },
+   "official_line_zh": null,
+   "evidence": [
+    "Dropped off while hot 热度高时突然消失: peak #1, last ranks #1 → #1 → #1 → #1 → #1 → #1",
+    "Re-check after 10 min 复查: still gone from the list; search link still loads (HTTP 200) at Dec 9, 11:19 AM ET",
+    "Re-check after 1 h 复查: still gone from the list; search link still loads (HTTP 200) at Dec 9, 12:10 PM ET"
+   ]
+  },
   {
    "platform": "toutiao",
    "platform_name": "Toutiao 今日头条",
