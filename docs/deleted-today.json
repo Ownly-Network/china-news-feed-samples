@@ -1,21 +1,21 @@
 {
- "generated_at_et": "2026-12-09 10:51 ET",
+ "generated_at_et": "2026-12-09 11:58 ET",
  "window_hours": 24,
  "label": "dropped off (likely censored when there is hard evidence)",
  "note": "Left a hot list from the top 10 without sliding, early for that list, still gone 1 h later. A signal, not proof. Items with hard evidence are labeled Likely censored; the rest Dropped off.",
  "count": 3,
  "cut": {
-  "flagged": 90,
-  "came back once before": 3,
-  "gone under 60 min": 1,
+  "flagged": 92,
+  "came back once before": 4,
+  "gone under 60 min": 2,
   "not in the top 10 when it left": 41,
   "slid down before leaving": 1,
   "on the list a normal length of time": 17,
   "inside the list's normal rotation": 1,
-  "still on another hot list": 16,
+  "still on another hot list": 14,
   "left with other flagged topics (batch drop)": 3,
-  "retitled": 0,
-  "topic still on the list": 4,
+  "retitled": 1,
+  "topic still on the list": 5,
   "same story as a kept item": 0,
   "kept": 3
  },
@@ -35,10 +35,10 @@
    "minutes_on_list": 41,
    "url": "https://www.toutiao.com/trending/7716841822844403739/",
    "official_line": {
-    "source": "Tencent News 腾讯网",
-    "title": "多吃一碗米饭 何以成了“重大违纪”？",
-    "url": "https://new.qq.com/rain/a/20261209V0HA2Z00",
-    "published": "2026-12-09 23:04:15"
+    "source": "Sina News 新浪新闻",
+    "title": "学生在食堂盛两碗米饭被批“重大违纪”，官方通报",
+    "url": "https://news.sina.com.cn/c/2026-12-10/doc-inkcqeie6803980.shtml",
+    "published": "2026-12-10"
    },
    "official_line_zh": null,
    "evidence": [
@@ -62,10 +62,10 @@
    "minutes_on_list": 51,
    "url": "https://www.toutiao.com/trending/7717078870558065190/",
    "official_line": {
-    "source": "YouTube: 中国新闻社 China News Service",
-    "title": "“我们为什么要制裁中国？” 美财长“回怼”记者：中国一直是很好的合作伙伴 是你们在散布错误言论#usa #china",
-    "url": "https://www.youtube.com/shorts/gmUAek1zaGY",
-    "published": "2026-12-09T00:50:39+00:00"
+    "source": "YouTube: 鳳凰衛視 Phoenix TV",
+    "title": "对中国实施制裁❓美财长当场“回怼”记者：你们在散布错误言论❗️中国一直是很好的合作伙伴 #凤凰卫视 #美国 #贝森特 #中美",
+    "url": "https://www.youtube.com/shorts/RzfT0tQ1nCM",
+    "published": "2026-12-09T12:45:06+00:00"
    },
    "official_line_zh": null,
    "evidence": [
