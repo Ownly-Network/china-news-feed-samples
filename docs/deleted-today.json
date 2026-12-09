@@ -1,23 +1,23 @@
 {
- "generated_at_et": "2026-12-09 05:19 ET",
+ "generated_at_et": "2026-12-09 06:23 ET",
  "window_hours": 24,
  "label": "dropped off (likely censored when there is hard evidence)",
  "note": "Left a hot list from the top 10 without sliding, early for that list, still gone 1 h later. A signal, not proof. Items with hard evidence are labeled Likely censored; the rest Dropped off.",
- "count": 5,
+ "count": 4,
  "cut": {
-  "flagged": 109,
+  "flagged": 103,
   "came back once before": 3,
-  "gone under 60 min": 5,
-  "not in the top 10 when it left": 41,
+  "gone under 60 min": 6,
+  "not in the top 10 when it left": 40,
   "slid down before leaving": 1,
-  "on the list a normal length of time": 26,
+  "on the list a normal length of time": 25,
   "inside the list's normal rotation": 1,
-  "still on another hot list": 18,
+  "still on another hot list": 15,
   "left with other flagged topics (batch drop)": 6,
-  "retitled": 1,
+  "retitled": 0,
   "topic still on the list": 2,
   "same story as a kept item": 0,
-  "kept": 5
+  "kept": 4
  },
  "items": [
   {
@@ -34,8 +34,13 @@
    "first_missing_et": "Dec 9, 3:50 AM ET",
    "minutes_on_list": 41,
    "url": "https://www.toutiao.com/trending/7716841822844403739/",
-   "official_line": "No official comment found",
-   "official_line_zh": "未找到官方回应",
+   "official_line": {
+    "source": "Jiemian 界面新闻",
+    "title": "界面快评｜学生多吃一碗米饭怎么就成了 “重大违纪”？",
+    "url": "https://www.jiemian.com/article/15427313.html",
+    "published": "2026-12-09 18:16:00"
+   },
+   "official_line_zh": null,
    "evidence": [
     "Dropped off while hot 热度高时突然消失: peak #2, last ranks #5 → #5 → #4 → #4 → #4 → #2",
     "Re-check after 10 min 复查: still gone from the list; search link still loads (HTTP 200) at Dec 9, 4:01 AM ET",
@@ -89,39 +94,6 @@
     "Dropped off while hot 热度高时突然消失: peak #7, last ranks #9 → #9 → #7 → #7 → #7 → #7",
     "Re-check after 10 min 复查: still gone from the list; search link still loads (HTTP 200) at Dec 8, 7:27 AM ET",
     "Re-check after 1 h 复查: still gone from the list; search link still loads (HTTP 200) at Dec 8, 8:19 AM ET"
-   ]
-  },
-  {
-   "platform": "baidu",
-   "platform_name": "Baidu 百度",
-   "title_zh": "对话纽约华人：我们已沉默太久",
-   "title_en": "Dialogue with the Chinese of New York: We have been silent for too long.",
-   "label": "Dropped off",
-   "label_zh": "已下榜",
-   "evidence_strength": "standard",
-   "peak_rank": 8,
-   "first_seen_et": "Dec 8, 9:58 PM ET",
-   "last_seen_et": "Dec 8, 11:40 PM ET",
-   "first_missing_et": "Dec 8, 11:42 PM ET",
-   "minutes_on_list": 102,
-   "url": "https://www.baidu.com/s?wd=%E5%AF%B9%E8%AF%9D%E7%BA%BD%E7%BA%A6%E5%8D%8E%E4%BA%BA%EF%BC%9A%E6%88%91%E4%BB%AC%E5%B7%B2%E6%B2%89%E9%BB%98%E5%A4%AA%E4%B9%85",
-   "official_line": {
-    "source": "Phoenix 凤凰网",
-    "title": "风声丨华人厨师之死：这一次，亚裔为何必须走上街头",
-    "url": "https://original.ifeng.com/c/8yiN1eHJLAK",
-    "published": "2026-12-09 13:57:34"
-   },
-   "official_line_zh": null,
-   "evidence": [
-    "Dropped off while hot 热度高时突然消失: peak #8, last ranks #8 → #8 → #8 → #8 → #8 → #8",
-    "Re-check after 10 min 复查: still gone from the list; search link still loads (HTTP 200) at Dec 8, 11:54 PM ET",
-    "Re-check after 1 h 复查: still gone from the list; search link still loads (HTTP 200) at Dec 9, 12:43 AM ET",
-    {
-     "type": "Still covered elsewhere 其他来源仍有报道",
-     "source": "YouTube: 希望之聲TV Sound of Hope",
-     "url": "https://www.youtube.com/watch?v=lCY7x-KcTH8",
-     "published": null
-    }
    ]
   },
   {
