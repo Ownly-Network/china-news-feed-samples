@@ -75,21 +75,15 @@
     },
     {
      "published": null,
-     "source": "NTD 新唐人電視台",
-     "type": "Still covered elsewhere 其他来源仍有报道",
-     "url": "https://www.ntdtv.com/b5/2026/12/09/a104157547.html"
-    },
-    {
-     "published": null,
      "source": "NZ Chinese Herald 新西兰中文先驱报",
      "type": "Still covered elsewhere 其他来源仍有报道",
      "url": "https://www.chineseherald.co.nz/news/international/chinese-woman-fatally-stabbed-in-new-york/"
     },
     {
      "published": null,
-     "source": "Storm Media 風傳媒",
+     "source": "on.cc 東網",
      "type": "Still covered elsewhere 其他来源仍有报道",
-     "url": "https://www.storm.mg/article/11189483"
+     "url": "https://hk.on.cc/hk/bkn/cnt/news/20261210/bkn-20261210070731274-1210_00822_001.html"
     }
    ],
    "evidence_strength": "standard",
@@ -103,10 +97,10 @@
    "minutes_on_list": 102,
    "notable": false,
    "official_line": {
-    "published": "2026-12-09 20:20:28",
-    "source": "NetEase News 网易新闻",
-    "title": "华人女工在纽约被77刀刺死 凶手此前因强奸抢劫遭起诉",
-    "url": "https://www.163.com/dy/article/LDNMHVCU051492T3.html"
+    "published": "2026-12-10 11:15:00",
+    "source": "Tencent News 腾讯网",
+    "title": "又是纽约|一强奸抢劫犯假释期间再犯案：77刀刺死39岁华人女工",
+    "url": "https://new.qq.com/rain/a/20261210A06BEM00"
    },
    "official_line_zh": null,
    "peak_rank": 8,

@@ -1,5 +1,5 @@
 {
- "count": 5,
+ "count": 6,
  "date": "2026-12-09",
  "items": [
   {
@@ -46,13 +46,8 @@
    "last_seen_et": "Dec 9, 3:47 AM ET",
    "minutes_on_list": 41,
    "notable": true,
-   "official_line": {
-    "published": "2026-12-10 08:00:16",
-    "source": "CCTV News 央视新闻 (news.cctv.com)",
-    "title": "【8点见】学生盛两碗米饭被批“重大违纪”？当地回应",
-    "url": "https://news.cctv.com/2026/12/10/ARTIlV1JXsHdx1NUbbCBMhF9261210.shtml"
-   },
-   "official_line_zh": null,
+   "official_line": "No official comment found",
+   "official_line_zh": "未找到官方回应",
    "peak_rank": 2,
    "platform": "toutiao",
    "platform_name": "Toutiao 今日头条",
@@ -175,6 +170,74 @@
    "title_en": "When we were at the palace, the fairy couldn't beat Sun Wukong, and the ghost couldn't beat Sun Wukong on the way.",
    "title_zh": "闹天宫时神仙打不过孙悟空，取经路上孙悟空打不过妖怪，到底是神仙放水了，还是孙悟空放水了?",
    "url": "https://www.zhihu.com/question/1922202699388138758"
+  },
+  {
+   "day": "2026-12-09",
+   "evidence": [
+    "Dropped off while hot 热度高时突然消失: peak #2, last ranks #4 → #2 → #2 → #2 → #2 → #2",
+    "Re-check after 10 min 复查: still gone from the list; search link still loads (HTTP 200) at Dec 9, 9:04 PM ET",
+    "Re-check after 1 h 复查: still gone from the list; search link still loads (HTTP 200) at Dec 9, 9:32 PM ET",
+    {
+     "published": null,
+     "source": "Epoch Times Chinese 大纪元",
+     "type": "Still covered elsewhere 其他来源仍有报道",
+     "url": "https://www.epochtimes.com/b5/26/12/9/n14904166.htm"
+    },
+    {
+     "published": null,
+     "source": "NTD 新唐人電視台",
+     "type": "Still covered elsewhere 其他来源仍有报道",
+     "url": "https://www.ntdtv.com/b5/2026/12/10/a104157873.html"
+    },
+    {
+     "published": null,
+     "source": "Lianhe Zaobao 联合早报",
+     "type": "Still covered elsewhere 其他来源仍有报道",
+     "url": "https://www.zaobao.com.sg/news/world/story20261210-10131653?ref=today-news-section-card-4"
+    },
+    {
+     "published": null,
+     "source": "NZ Chinese Herald 新西兰中文先驱报",
+     "type": "Still covered elsewhere 其他来源仍有报道",
+     "url": "https://www.chineseherald.co.nz/news/property/nvidia-ceo-jensen-huang-pay-cut/"
+    },
+    {
+     "published": null,
+     "source": "BBC News Chinese BBC中文",
+     "type": "Still covered elsewhere 其他来源仍有报道",
+     "url": "https://www.bbc.com/zhongwen/articles/c63rgyl7w73eo/trad?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "published": null,
+     "source": "Sing Tao Headline 星島頭條",
+     "type": "Still covered elsewhere 其他来源仍有报道",
+     "url": "https://www.stheadline.com/stock-market/3646363/Nvidia趕及死線前提交季報-警告晶片出口或面臨重大罰款-黃仁勳年薪削至1美元"
+    }
+   ],
+   "evidence_strength": "standard",
+   "first_missing_et": "Dec 9, 8:32 PM ET",
+   "first_missing_iso": "2026-12-09T20:32:00-05:00",
+   "first_seen_et": "Dec 9, 7:55 PM ET",
+   "key": "toutiao|黄仁勋基本年薪降至1美元|2026-12-09T20:32:00-05:00",
+   "label": "Dropped off",
+   "label_zh": "已下榜",
+   "last_seen_et": "Dec 9, 8:30 PM ET",
+   "minutes_on_list": 35,
+   "notable": true,
+   "official_line": {
+    "published": "2026-12-10 10:12:59",
+    "source": "Tencent News 腾讯网",
+    "title": "黄仁勋婚内出轨处罚结果出炉，损失逾17亿，年薪被降至1美元",
+    "url": "https://new.qq.com/rain/a/20261210A06OI900"
+   },
+   "official_line_zh": null,
+   "peak_rank": 2,
+   "platform": "toutiao",
+   "platform_name": "Toutiao 今日头条",
+   "slug": "toutiao-ad8aa338f0e0",
+   "title_en": "Jensen Huang, base annual salary down to $1.",
+   "title_zh": "黄仁勋基本年薪降至1美元",
+   "url": "https://www.toutiao.com/trending/7716790815410208787/"
   }
  ]
 }

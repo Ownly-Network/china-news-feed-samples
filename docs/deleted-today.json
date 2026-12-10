@@ -1,18 +1,18 @@
 {
- "generated_at_et": "2026-12-09 21:30 ET",
+ "generated_at_et": "2026-12-09 22:36 ET",
  "window_hours": 24,
  "label": "dropped off (likely censored when there is hard evidence)",
  "note": "Left a hot list from the top 10 without sliding, early for that list, still gone 1 h later. A signal, not proof. Items with hard evidence are labeled Likely censored; the rest Dropped off.",
  "count": 6,
  "cut": {
-  "flagged": 87,
-  "came back once before": 3,
-  "gone under 60 min": 3,
-  "not in the top 10 when it left": 38,
-  "slid down before leaving": 1,
-  "on the list a normal length of time": 19,
+  "flagged": 85,
+  "came back once before": 2,
+  "gone under 60 min": 5,
+  "not in the top 10 when it left": 37,
+  "slid down before leaving": 2,
+  "on the list a normal length of time": 18,
   "inside the list's normal rotation": 1,
-  "still on another hot list": 10,
+  "still on another hot list": 8,
   "left with other flagged topics (batch drop)": 1,
   "retitled": 1,
   "topic still on the list": 4,
@@ -23,28 +23,64 @@
   {
    "platform": "toutiao",
    "platform_name": "Toutiao 今日头条",
-   "title_zh": "教育局通报学生盛2碗饭被批重大违纪",
-   "title_en": "The EDB has informed students that two bowls of rice have been approved for major disciplinary offences.",
+   "title_zh": "黄仁勋基本年薪降至1美元",
+   "title_en": "Jensen Huang, base annual salary down to $1.",
    "label": "Dropped off",
    "label_zh": "已下榜",
    "evidence_strength": "standard",
-   "peak_rank": 1,
-   "first_seen_et": "Dec 9, 10:20 AM ET",
-   "last_seen_et": "Dec 9, 11:02 AM ET",
-   "first_missing_et": "Dec 9, 11:07 AM ET",
-   "minutes_on_list": 42,
-   "url": "https://www.toutiao.com/trending/7717130733260754473/",
+   "peak_rank": 2,
+   "first_seen_et": "Dec 9, 7:55 PM ET",
+   "last_seen_et": "Dec 9, 8:30 PM ET",
+   "first_missing_et": "Dec 9, 8:32 PM ET",
+   "minutes_on_list": 35,
+   "url": "https://www.toutiao.com/trending/7716790815410208787/",
    "official_line": {
-    "source": "CCTV News 央视新闻 (news.cctv.com)",
-    "title": "【8点见】学生盛两碗米饭被批“重大违纪”？当地回应",
-    "url": "https://news.cctv.com/2026/12/10/ARTIlV1JXsHdx1NUbbCBMhF9261210.shtml",
-    "published": "2026-12-10 08:00:16"
+    "source": "Tencent News 腾讯网",
+    "title": "黄仁勋婚内出轨处罚结果出炉，损失逾17亿，年薪被降至1美元",
+    "url": "https://new.qq.com/rain/a/20261210A06OI900",
+    "published": "2026-12-10 10:12:59"
    },
    "official_line_zh": null,
    "evidence": [
-    "Dropped off while hot 热度高时突然消失: peak #1, last ranks #1 → #1 → #1 → #1 → #1 → #1",
-    "Re-check after 10 min 复查: still gone from the list; search link still loads (HTTP 200) at Dec 9, 11:19 AM ET",
-    "Re-check after 1 h 复查: still gone from the list; search link still loads (HTTP 200) at Dec 9, 12:10 PM ET"
+    "Dropped off while hot 热度高时突然消失: peak #2, last ranks #4 → #2 → #2 → #2 → #2 → #2",
+    "Re-check after 10 min 复查: still gone from the list; search link still loads (HTTP 200) at Dec 9, 9:04 PM ET",
+    "Re-check after 1 h 复查: still gone from the list; search link still loads (HTTP 200) at Dec 9, 9:32 PM ET",
+    {
+     "type": "Still covered elsewhere 其他来源仍有报道",
+     "source": "Epoch Times Chinese 大纪元",
+     "url": "https://www.epochtimes.com/b5/26/12/9/n14904166.htm",
+     "published": null
+    },
+    {
+     "type": "Still covered elsewhere 其他来源仍有报道",
+     "source": "NTD 新唐人電視台",
+     "url": "https://www.ntdtv.com/b5/2026/12/10/a104157873.html",
+     "published": null
+    },
+    {
+     "type": "Still covered elsewhere 其他来源仍有报道",
+     "source": "Lianhe Zaobao 联合早报",
+     "url": "https://www.zaobao.com.sg/news/world/story20261210-10131653?ref=today-news-section-card-4",
+     "published": null
+    },
+    {
+     "type": "Still covered elsewhere 其他来源仍有报道",
+     "source": "NZ Chinese Herald 新西兰中文先驱报",
+     "url": "https://www.chineseherald.co.nz/news/property/nvidia-ceo-jensen-huang-pay-cut/",
+     "published": null
+    },
+    {
+     "type": "Still covered elsewhere 其他来源仍有报道",
+     "source": "BBC News Chinese BBC中文",
+     "url": "https://www.bbc.com/zhongwen/articles/c63rgyl7w73eo/trad?at_medium=RSS&at_campaign=rss",
+     "published": null
+    },
+    {
+     "type": "Still covered elsewhere 其他来源仍有报道",
+     "source": "Sing Tao Headline 星島頭條",
+     "url": "https://www.stheadline.com/stock-market/3646363/Nvidia趕及死線前提交季報-警告晶片出口或面臨重大罰款-黃仁勳年薪削至1美元",
+     "published": null
+    }
    ]
   },
   {
@@ -61,13 +97,8 @@
    "first_missing_et": "Dec 9, 3:50 AM ET",
    "minutes_on_list": 41,
    "url": "https://www.toutiao.com/trending/7716841822844403739/",
-   "official_line": {
-    "source": "CCTV News 央视新闻 (news.cctv.com)",
-    "title": "【8点见】学生盛两碗米饭被批“重大违纪”？当地回应",
-    "url": "https://news.cctv.com/2026/12/10/ARTIlV1JXsHdx1NUbbCBMhF9261210.shtml",
-    "published": "2026-12-10 08:00:16"
-   },
-   "official_line_zh": null,
+   "official_line": "No official comment found",
+   "official_line_zh": "未找到官方回应",
    "evidence": [
     "Dropped off while hot 热度高时突然消失: peak #2, last ranks #5 → #5 → #4 → #4 → #4 → #2",
     "Re-check after 10 min 复查: still gone from the list; search link still loads (HTTP 200) at Dec 9, 4:01 AM ET",
@@ -116,10 +147,10 @@
    "minutes_on_list": 102,
    "url": "https://www.baidu.com/s?wd=%E5%AF%B9%E8%AF%9D%E7%BA%BD%E7%BA%A6%E5%8D%8E%E4%BA%BA%EF%BC%9A%E6%88%91%E4%BB%AC%E5%B7%B2%E6%B2%89%E9%BB%98%E5%A4%AA%E4%B9%85",
    "official_line": {
-    "source": "NetEase News 网易新闻",
-    "title": "华人女工在纽约被77刀刺死 凶手此前因强奸抢劫遭起诉",
-    "url": "https://www.163.com/dy/article/LDNMHVCU051492T3.html",
-    "published": "2026-12-09 20:20:28"
+    "source": "Tencent News 腾讯网",
+    "title": "又是纽约|一强奸抢劫犯假释期间再犯案：77刀刺死39岁华人女工",
+    "url": "https://new.qq.com/rain/a/20261210A06BEM00",
+    "published": "2026-12-10 11:15:00"
    },
    "official_line_zh": null,
    "evidence": [
@@ -134,20 +165,14 @@
     },
     {
      "type": "Still covered elsewhere 其他来源仍有报道",
-     "source": "NTD 新唐人電視台",
-     "url": "https://www.ntdtv.com/b5/2026/12/09/a104157547.html",
-     "published": null
-    },
-    {
-     "type": "Still covered elsewhere 其他来源仍有报道",
      "source": "NZ Chinese Herald 新西兰中文先驱报",
      "url": "https://www.chineseherald.co.nz/news/international/chinese-woman-fatally-stabbed-in-new-york/",
      "published": null
     },
     {
      "type": "Still covered elsewhere 其他来源仍有报道",
-     "source": "Storm Media 風傳媒",
-     "url": "https://www.storm.mg/article/11189483",
+     "source": "on.cc 東網",
+     "url": "https://hk.on.cc/hk/bkn/cnt/news/20261210/bkn-20261210070731274-1210_00822_001.html",
      "published": null
     }
    ]
