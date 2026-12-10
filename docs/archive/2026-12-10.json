@@ -1,5 +1,5 @@
 {
- "count": 1,
+ "count": 2,
  "date": "2026-12-10",
  "items": [
   {
@@ -34,6 +34,33 @@
    "title_en": "The first trial of a woman who filed a rape against her boyfriend.",
    "title_zh": "女子告男友强奸后复合遇害一审开庭",
    "url": "https://www.baidu.com/s?wd=%E5%A5%B3%E5%AD%90%E5%91%8A%E7%94%B7%E5%8F%8B%E5%BC%BA%E5%A5%B8%E5%90%8E%E5%A4%8D%E5%90%88%E9%81%87%E5%AE%B3%E4%B8%80%E5%AE%A1%E5%BC%80%E5%BA%AD"
+  },
+  {
+   "day": "2026-12-10",
+   "evidence": [
+    "Dropped off while hot 热度高时突然消失: peak #10, last ranks #10 → #10 → #10 → #10 → #10 → #10",
+    "Re-check after 10 min 复查: still gone from the list; search link still loads (HTTP 200) at Dec 10, 10:14 AM ET",
+    "Re-check after 1 h 复查: still gone from the list; search link still loads (HTTP 200) at Dec 10, 11:03 AM ET"
+   ],
+   "evidence_strength": "standard",
+   "first_missing_et": "Dec 10, 10:01 AM ET",
+   "first_missing_iso": "2026-12-10T10:01:00-05:00",
+   "first_seen_et": "Dec 10, 8:07 AM ET",
+   "key": "baidu|一份“苹果糖”热量相当于两三碗米饭|2026-12-10T10:01:00-05:00",
+   "label": "Dropped off",
+   "label_zh": "已下榜",
+   "last_seen_et": "Dec 10, 9:57 AM ET",
+   "minutes_on_list": 110,
+   "notable": false,
+   "official_line": "No official comment found",
+   "official_line_zh": "未找到官方回应",
+   "peak_rank": 10,
+   "platform": "baidu",
+   "platform_name": "Baidu 百度",
+   "slug": "baidu-06e43b7994eb",
+   "title_en": "One apple sugar is equivalent to two or three bowls of rice.",
+   "title_zh": "一份“苹果糖”热量相当于两三碗米饭",
+   "url": "https://www.baidu.com/s?wd=%E4%B8%80%E4%BB%BD%E2%80%9C%E8%8B%B9%E6%9E%9C%E7%B3%96%E2%80%9D%E7%83%AD%E9%87%8F%E7%9B%B8%E5%BD%93%E4%BA%8E%E4%B8%A4%E4%B8%89%E7%A2%97%E7%B1%B3%E9%A5%AD"
   }
  ]
 }
