@@ -1,19 +1,19 @@
 {
- "generated_at_et": "2026-12-10 09:12 ET",
+ "generated_at_et": "2026-12-10 10:18 ET",
  "window_hours": 24,
  "label": "dropped off (likely censored when there is hard evidence)",
  "note": "Left a hot list from the top 10 without sliding, early for that list, still gone 1 h later. A signal, not proof. Items with hard evidence are labeled Likely censored; the rest Dropped off.",
  "count": 5,
  "cut": {
-  "flagged": 81,
+  "flagged": 86,
   "came back once before": 2,
-  "gone under 60 min": 2,
-  "not in the top 10 when it left": 23,
+  "gone under 60 min": 4,
+  "not in the top 10 when it left": 25,
   "slid down before leaving": 2,
-  "on the list a normal length of time": 23,
+  "on the list a normal length of time": 24,
   "inside the list's normal rotation": 3,
-  "still on another hot list": 9,
-  "left with other flagged topics (batch drop)": 5,
+  "still on another hot list": 8,
+  "left with other flagged topics (batch drop)": 6,
   "retitled": 2,
   "topic still on the list": 5,
   "same story as a kept item": 0,
@@ -34,13 +34,8 @@
    "first_missing_et": "Dec 9, 11:07 AM ET",
    "minutes_on_list": 42,
    "url": "https://www.toutiao.com/trending/7717130733260754473/",
-   "official_line": {
-    "source": "Tencent News 腾讯网",
-    "title": "滑县“两碗米饭”事件和灌云县强制订报，好像同一个熟悉配方",
-    "url": "https://new.qq.com/rain/a/20261210A0EG0E00",
-    "published": "2026-12-10 20:52:49"
-   },
-   "official_line_zh": null,
+   "official_line": "No official comment found",
+   "official_line_zh": "未找到官方回应",
    "evidence": [
     "Dropped off while hot 热度高时突然消失: peak #1, last ranks #1 → #1 → #1 → #1 → #1 → #1",
     "Re-check after 10 min 复查: still gone from the list; search link still loads (HTTP 200) at Dec 9, 11:19 AM ET",
@@ -50,6 +45,12 @@
      "source": "China Digital Times 中国数字时代",
      "url": "https://chinadigitaltimes.net/chinese/734840.html",
      "published": "2026-12-10T11:46:07Z"
+    },
+    {
+     "type": "Matching entry on a censorship tracker / archive 审查追踪记录",
+     "source": "Telegram: CDT Telegram channel",
+     "url": "https://t.me/ChinaDigitalTimes/4670",
+     "published": "2026-12-10T13:43:13+00:00"
     }
    ]
   },
@@ -68,10 +69,10 @@
    "minutes_on_list": 77,
    "url": "https://www.baidu.com/s?wd=%E5%AD%97%E8%8A%82%E8%B7%B3%E5%8A%A88000%E5%85%83%E6%97%A7%E5%8A%9E%E5%85%AC%E6%A4%85%E5%86%85%E9%83%A8%E5%8D%96110",
    "official_line": {
-    "source": "Tencent News 腾讯网",
-    "title": "字节内部出售旧办公椅，8000元椅子卖员工110元，开售即空！",
-    "url": "https://new.qq.com/rain/a/20261210A0DR3500",
-    "published": "2026-12-10 19:25:27"
+    "source": "Jiemian 界面新闻",
+    "title": "字节8000元旧办公椅员工内购价110元，二手平台加价转卖",
+    "url": "https://www.jiemian.com/article/15431475.html",
+    "published": "2026-12-10 17:16:00"
    },
    "official_line_zh": null,
    "evidence": [
@@ -96,9 +97,9 @@
    "url": "https://www.toutiao.com/trending/7716790815410208787/",
    "official_line": {
     "source": "Tencent News 腾讯网",
-    "title": "黄仁勋复职年薪降至1美元，代班CFO11天拿了1.35亿",
-    "url": "https://new.qq.com/rain/a/20261210V0F20100",
-    "published": "2026-12-10 21:49:05"
+    "title": "黄仁勋被降薪：一年只拿1美元！",
+    "url": "https://new.qq.com/rain/a/20261210A0F6VN00",
+    "published": "2026-12-10 22:04:32"
    },
    "official_line_zh": null,
    "evidence": [
@@ -145,13 +146,8 @@
    "first_missing_et": "Dec 10, 7:50 AM ET",
    "minutes_on_list": 164,
    "url": "https://www.baidu.com/s?wd=%E5%A5%B3%E5%AD%90%E5%91%8A%E7%94%B7%E5%8F%8B%E5%BC%BA%E5%A5%B8%E5%90%8E%E5%A4%8D%E5%90%88%E9%81%87%E5%AE%B3%E4%B8%80%E5%AE%A1%E5%BC%80%E5%BA%AD",
-   "official_line": {
-    "source": "NetEase News 网易新闻",
-    "title": "女子告男友强奸后复合提及旧事遇害 男友母亲发声",
-    "url": "https://www.163.com/dy/article/LDPMPNL805561G0D.html",
-    "published": "2026-12-10 14:31:46"
-   },
-   "official_line_zh": null,
+   "official_line": "No official comment found",
+   "official_line_zh": "未找到官方回应",
    "evidence": [
     "Dropped off while hot 热度高时突然消失: peak #7, last ranks #8 → #8 → #7 → #7 → #7 → #8",
     "Re-check after 10 min 复查: still gone from the list; search link still loads (HTTP 200) at Dec 10, 8:08 AM ET",

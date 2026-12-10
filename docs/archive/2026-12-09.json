@@ -129,6 +129,12 @@
      "source": "China Digital Times 中国数字时代",
      "type": "Matching entry on a censorship tracker / archive 审查追踪记录",
      "url": "https://chinadigitaltimes.net/chinese/734840.html"
+    },
+    {
+     "published": "2026-12-10T13:43:13+00:00",
+     "source": "Telegram: CDT Telegram channel",
+     "type": "Matching entry on a censorship tracker / archive 审查追踪记录",
+     "url": "https://t.me/ChinaDigitalTimes/4670"
     }
    ],
    "evidence_strength": "standard",
@@ -141,13 +147,8 @@
    "last_seen_et": "Dec 9, 11:02 AM ET",
    "minutes_on_list": 42,
    "notable": true,
-   "official_line": {
-    "published": "2026-12-10 20:52:49",
-    "source": "Tencent News 腾讯网",
-    "title": "滑县“两碗米饭”事件和灌云县强制订报，好像同一个熟悉配方",
-    "url": "https://new.qq.com/rain/a/20261210A0EG0E00"
-   },
-   "official_line_zh": null,
+   "official_line": "No official comment found",
+   "official_line_zh": "未找到官方回应",
    "peak_rank": 1,
    "platform": "toutiao",
    "platform_name": "Toutiao 今日头条",
@@ -225,10 +226,10 @@
    "minutes_on_list": 35,
    "notable": true,
    "official_line": {
-    "published": "2026-12-10 21:49:05",
+    "published": "2026-12-10 22:04:32",
     "source": "Tencent News 腾讯网",
-    "title": "黄仁勋复职年薪降至1美元，代班CFO11天拿了1.35亿",
-    "url": "https://new.qq.com/rain/a/20261210V0F20100"
+    "title": "黄仁勋被降薪：一年只拿1美元！",
+    "url": "https://new.qq.com/rain/a/20261210A0F6VN00"
    },
    "official_line_zh": null,
    "peak_rank": 2,
@@ -257,10 +258,10 @@
    "minutes_on_list": 77,
    "notable": true,
    "official_line": {
-    "published": "2026-12-10 19:25:27",
-    "source": "Tencent News 腾讯网",
-    "title": "字节内部出售旧办公椅，8000元椅子卖员工110元，开售即空！",
-    "url": "https://new.qq.com/rain/a/20261210A0DR3500"
+    "published": "2026-12-10 17:16:00",
+    "source": "Jiemian 界面新闻",
+    "title": "字节8000元旧办公椅员工内购价110元，二手平台加价转卖",
+    "url": "https://www.jiemian.com/article/15431475.html"
    },
    "official_line_zh": null,
    "peak_rank": 2,
