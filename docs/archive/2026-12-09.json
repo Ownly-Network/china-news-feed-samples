@@ -123,7 +123,13 @@
    "evidence": [
     "Dropped off while hot 热度高时突然消失: peak #1, last ranks #1 → #1 → #1 → #1 → #1 → #1",
     "Re-check after 10 min 复查: still gone from the list; search link still loads (HTTP 200) at Dec 9, 11:19 AM ET",
-    "Re-check after 1 h 复查: still gone from the list; search link still loads (HTTP 200) at Dec 9, 12:10 PM ET"
+    "Re-check after 1 h 复查: still gone from the list; search link still loads (HTTP 200) at Dec 9, 12:10 PM ET",
+    {
+     "published": "2026-12-10T11:46:07Z",
+     "source": "China Digital Times 中国数字时代",
+     "type": "Matching entry on a censorship tracker / archive 审查追踪记录",
+     "url": "https://chinadigitaltimes.net/chinese/734840.html"
+    }
    ],
    "evidence_strength": "standard",
    "first_missing_et": "Dec 9, 11:07 AM ET",
@@ -135,8 +141,13 @@
    "last_seen_et": "Dec 9, 11:02 AM ET",
    "minutes_on_list": 42,
    "notable": true,
-   "official_line": "No official comment found",
-   "official_line_zh": "未找到官方回应",
+   "official_line": {
+    "published": "2026-12-10 20:52:49",
+    "source": "Tencent News 腾讯网",
+    "title": "滑县“两碗米饭”事件和灌云县强制订报，好像同一个熟悉配方",
+    "url": "https://new.qq.com/rain/a/20261210A0EG0E00"
+   },
+   "official_line_zh": null,
    "peak_rank": 1,
    "platform": "toutiao",
    "platform_name": "Toutiao 今日头条",
@@ -180,12 +191,6 @@
     "Re-check after 1 h 复查: still gone from the list; search link still loads (HTTP 200) at Dec 9, 9:32 PM ET",
     {
      "published": null,
-     "source": "Epoch Times Chinese 大纪元",
-     "type": "Still covered elsewhere 其他来源仍有报道",
-     "url": "https://www.epochtimes.com/b5/26/12/9/n14904166.htm"
-    },
-    {
-     "published": null,
      "source": "BBC News Chinese BBC中文",
      "type": "Still covered elsewhere 其他来源仍有报道",
      "url": "https://www.bbc.com/zhongwen/articles/c63rgyl7w73eo/trad?at_medium=RSS&at_campaign=rss"
@@ -220,10 +225,10 @@
    "minutes_on_list": 35,
    "notable": true,
    "official_line": {
-    "published": "2026-12-10 19:52:45",
+    "published": "2026-12-10 21:49:05",
     "source": "Tencent News 腾讯网",
-    "title": "黄仁勋承认婚内出轨：2.6亿美元罚单，压了下来",
-    "url": "https://new.qq.com/rain/a/20261210A0DX1F00"
+    "title": "黄仁勋复职年薪降至1美元，代班CFO11天拿了1.35亿",
+    "url": "https://new.qq.com/rain/a/20261210V0F20100"
    },
    "official_line_zh": null,
    "peak_rank": 2,
@@ -252,10 +257,10 @@
    "minutes_on_list": 77,
    "notable": true,
    "official_line": {
-    "published": "2026-12-10 19:01:28",
+    "published": "2026-12-10 19:25:27",
     "source": "Tencent News 腾讯网",
-    "title": "字节“坑”员工竟然上热搜？大量旧办公椅110元只卖内部人员，现已流入小黄鱼？",
-    "url": "https://new.qq.com/rain/a/20261210A0DIQI00"
+    "title": "字节内部出售旧办公椅，8000元椅子卖员工110元，开售即空！",
+    "url": "https://new.qq.com/rain/a/20261210A0DR3500"
    },
    "official_line_zh": null,
    "peak_rank": 2,
