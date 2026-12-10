@@ -198,12 +198,6 @@
     },
     {
      "published": null,
-     "source": "YouTube: 王剑每日观察 Wang Jian",
-     "type": "Still covered elsewhere 其他来源仍有报道",
-     "url": "https://www.youtube.com/shorts/ZSKEv9gpo-M"
-    },
-    {
-     "published": null,
      "source": "RFI Chinese 法广",
      "type": "Still covered elsewhere 其他来源仍有报道",
      "url": "https://www.rfi.fr/cn/%E7%A7%91%E6%8A%80%E4%B8%8E%E6%96%87%E5%8C%96/20261210-%E9%BB%84%E4%BB%81%E5%8B%8B%E5%B0%86%E5%B9%B4%E8%96%AA%E9%99%8D%E8%87%B31%E7%BE%8E%E5%85%83%EF%BC%8C%E5%B9%B6%E6%94%BE%E5%BC%83%E4%BB%B7%E5%80%BC1-89%E4%BA%BF%E7%BE%8E%E5%85%83%E7%9A%84%E8%82%A1%E7%A5%A8%E5%A5%96%E5%8A%B1"
@@ -219,6 +213,12 @@
      "source": "DW Chinese 德国之声",
      "type": "Still covered elsewhere 其他来源仍有报道",
      "url": "https://www.dw.com/zh/英伟达料遭巨额罚款　黄仁勋年薪降至1美元/a-80189090?maca=chi-rss-chi-all-1127-rdf"
+    },
+    {
+     "published": null,
+     "source": "NZ Chinese Herald 新西兰中文先驱报",
+     "type": "Still covered elsewhere 其他来源仍有报道",
+     "url": "https://www.chineseherald.co.nz/news/property/nvidia-ceo-jensen-huang-one-dollar-salary/"
     }
    ],
    "evidence_strength": "standard",
@@ -232,10 +232,10 @@
    "minutes_on_list": 35,
    "notable": true,
    "official_line": {
-    "published": "2026-12-11 02:12:06",
+    "published": "2026-12-11 03:53:30",
     "source": "Tencent News 腾讯网",
-    "title": "黄仁勋的年薪被砍至1美元，失去期权和奖金",
-    "url": "https://new.qq.com/rain/a/20261211V01X3Y00"
+    "title": "年薪仅1美元！黄仁勋放弃1.89亿美元奖励，仅昨天一天赚23亿美元",
+    "url": "https://new.qq.com/rain/a/20261211V0333C00"
    },
    "official_line_zh": null,
    "peak_rank": 2,

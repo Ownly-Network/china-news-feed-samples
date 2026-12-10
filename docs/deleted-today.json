@@ -1,21 +1,21 @@
 {
- "generated_at_et": "2026-12-10 14:44 ET",
+ "generated_at_et": "2026-12-10 17:13 ET",
  "window_hours": 24,
  "label": "dropped off (likely censored when there is hard evidence)",
  "note": "Left a hot list from the top 10 without sliding, early for that list, still gone 1 h later. A signal, not proof. Items with hard evidence are labeled Likely censored; the rest Dropped off.",
  "count": 5,
  "cut": {
-  "flagged": 86,
-  "came back once before": 2,
-  "gone under 60 min": 0,
+  "flagged": 85,
+  "came back once before": 1,
+  "gone under 60 min": 1,
   "not in the top 10 when it left": 26,
   "slid down before leaving": 2,
   "on the list a normal length of time": 24,
   "inside the list's normal rotation": 5,
-  "still on another hot list": 10,
+  "still on another hot list": 8,
   "left with other flagged topics (batch drop)": 6,
   "retitled": 2,
-  "topic still on the list": 4,
+  "topic still on the list": 5,
   "same story as a kept item": 0,
   "kept": 5
  },
@@ -58,9 +58,9 @@
    "url": "https://www.toutiao.com/trending/7716790815410208787/",
    "official_line": {
     "source": "Tencent News 腾讯网",
-    "title": "黄仁勋的年薪被砍至1美元，失去期权和奖金",
-    "url": "https://new.qq.com/rain/a/20261211V01X3Y00",
-    "published": "2026-12-11 02:12:06"
+    "title": "年薪仅1美元！黄仁勋放弃1.89亿美元奖励，仅昨天一天赚23亿美元",
+    "url": "https://new.qq.com/rain/a/20261211V0333C00",
+    "published": "2026-12-11 03:53:30"
    },
    "official_line_zh": null,
    "evidence": [
@@ -71,12 +71,6 @@
      "type": "Still covered elsewhere 其他来源仍有报道",
      "source": "BBC News Chinese BBC中文",
      "url": "https://www.bbc.com/zhongwen/articles/c63rgyl7w73eo/trad?at_medium=RSS&at_campaign=rss",
-     "published": null
-    },
-    {
-     "type": "Still covered elsewhere 其他来源仍有报道",
-     "source": "YouTube: 王剑每日观察 Wang Jian",
-     "url": "https://www.youtube.com/shorts/ZSKEv9gpo-M",
      "published": null
     },
     {
@@ -95,6 +89,12 @@
      "type": "Still covered elsewhere 其他来源仍有报道",
      "source": "DW Chinese 德国之声",
      "url": "https://www.dw.com/zh/英伟达料遭巨额罚款　黄仁勋年薪降至1美元/a-80189090?maca=chi-rss-chi-all-1127-rdf",
+     "published": null
+    },
+    {
+     "type": "Still covered elsewhere 其他来源仍有报道",
+     "source": "NZ Chinese Herald 新西兰中文先驱报",
+     "url": "https://www.chineseherald.co.nz/news/property/nvidia-ceo-jensen-huang-one-dollar-salary/",
      "published": null
     }
    ]
