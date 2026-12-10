@@ -1,23 +1,23 @@
 {
- "generated_at_et": "2026-12-09 18:11 ET",
+ "generated_at_et": "2026-12-09 20:27 ET",
  "window_hours": 24,
  "label": "dropped off (likely censored when there is hard evidence)",
  "note": "Left a hot list from the top 10 without sliding, early for that list, still gone 1 h later. A signal, not proof. Items with hard evidence are labeled Likely censored; the rest Dropped off.",
- "count": 4,
+ "count": 7,
  "cut": {
-  "flagged": 91,
-  "came back once before": 4,
-  "gone under 60 min": 0,
-  "not in the top 10 when it left": 41,
+  "flagged": 92,
+  "came back once before": 3,
+  "gone under 60 min": 4,
+  "not in the top 10 when it left": 39,
   "slid down before leaving": 1,
-  "on the list a normal length of time": 17,
+  "on the list a normal length of time": 20,
   "inside the list's normal rotation": 1,
-  "still on another hot list": 13,
-  "left with other flagged topics (batch drop)": 4,
+  "still on another hot list": 8,
+  "left with other flagged topics (batch drop)": 3,
   "retitled": 1,
   "topic still on the list": 5,
   "same story as a kept item": 0,
-  "kept": 4
+  "kept": 7
  },
  "items": [
   {
@@ -35,16 +35,67 @@
    "minutes_on_list": 42,
    "url": "https://www.toutiao.com/trending/7717130733260754473/",
    "official_line": {
-    "source": "Jiemian 界面新闻",
-    "title": "界面快评｜学生多吃一碗米饭怎么就成了 “重大违纪”？",
-    "url": "https://www.jiemian.com/article/15427313.html",
-    "published": "2026-12-09 18:16:00"
+    "source": "CCTV News 央视新闻 (news.cctv.com)",
+    "title": "【8点见】学生盛两碗米饭被批“重大违纪”？当地回应",
+    "url": "https://news.cctv.com/2026/12/10/ARTIlV1JXsHdx1NUbbCBMhF9261210.shtml",
+    "published": "2026-12-10 08:00:16"
    },
    "official_line_zh": null,
    "evidence": [
     "Dropped off while hot 热度高时突然消失: peak #1, last ranks #1 → #1 → #1 → #1 → #1 → #1",
     "Re-check after 10 min 复查: still gone from the list; search link still loads (HTTP 200) at Dec 9, 11:19 AM ET",
     "Re-check after 1 h 复查: still gone from the list; search link still loads (HTTP 200) at Dec 9, 12:10 PM ET"
+   ]
+  },
+  {
+   "platform": "baidu",
+   "platform_name": "Baidu 百度",
+   "title_zh": "梁杰财案嫌犯母亲法庭外大骂摄影师",
+   "title_en": "The mother of Liang Jie's suspect in the crime has been scolding the photographer outside the court.",
+   "label": "Dropped off",
+   "label_zh": "已下榜",
+   "evidence_strength": "standard",
+   "peak_rank": 2,
+   "first_seen_et": "Dec 9, 4:13 AM ET",
+   "last_seen_et": "Dec 9, 6:18 AM ET",
+   "first_missing_et": "Dec 9, 6:23 AM ET",
+   "minutes_on_list": 125,
+   "url": "https://www.baidu.com/s?wd=%E6%A2%81%E6%9D%B0%E8%B4%A2%E6%A1%88%E5%AB%8C%E7%8A%AF%E6%AF%8D%E4%BA%B2%E6%B3%95%E5%BA%AD%E5%A4%96%E5%A4%A7%E9%AA%82%E6%91%84%E5%BD%B1%E5%B8%88",
+   "official_line": {
+    "source": "Shanghai Observer 上观新闻 (Jiefang Daily)",
+    "title": "“这个年纪已懂什么是杀人”，美众议员梅斯主张对梁杰财案17岁嫌犯判死刑",
+    "url": "https://www.jfdaily.com/staticsg/res/html/web/newsDetail.html?id=1228321&sid=11",
+    "published": "2026-12-10"
+   },
+   "official_line_zh": null,
+   "evidence": [
+    "Dropped off while hot 热度高时突然消失: peak #2, last ranks #6 → #6 → #6 → #6 → #6 → #6",
+    "Re-check after 10 min 复查: still gone from the list; search link still loads (HTTP 200) at Dec 9, 6:35 AM ET",
+    "Re-check after 1 h 复查: still gone from the list; search link still loads (HTTP 200) at Dec 9, 7:27 AM ET",
+    {
+     "type": "Still covered elsewhere 其他来源仍有报道",
+     "source": "Telegram: 新唐人電視台 NTD Chinese",
+     "url": "https://t.me/NTDChinese/87937",
+     "published": null
+    },
+    {
+     "type": "Still covered elsewhere 其他来源仍有报道",
+     "source": "YouTube: BBC News 中文",
+     "url": "https://www.youtube.com/shorts/tAyzu-Efmow",
+     "published": null
+    },
+    {
+     "type": "Still covered elsewhere 其他来源仍有报道",
+     "source": "Telegram: 新唐人電視台 NTD Chinese",
+     "url": "https://t.me/NTDChinese/87987",
+     "published": null
+    },
+    {
+     "type": "Still covered elsewhere 其他来源仍有报道",
+     "source": "YouTube: 靖遠開講 唐靖遠 Tang Jingyuan",
+     "url": "https://www.youtube.com/watch?v=YOUT-j9BJyA",
+     "published": null
+    }
    ]
   },
   {
@@ -62,10 +113,10 @@
    "minutes_on_list": 41,
    "url": "https://www.toutiao.com/trending/7716841822844403739/",
    "official_line": {
-    "source": "Jiemian 界面新闻",
-    "title": "界面快评｜学生多吃一碗米饭怎么就成了 “重大违纪”？",
-    "url": "https://www.jiemian.com/article/15427313.html",
-    "published": "2026-12-09 18:16:00"
+    "source": "CCTV News 央视新闻 (news.cctv.com)",
+    "title": "【8点见】学生盛两碗米饭被批“重大违纪”？当地回应",
+    "url": "https://news.cctv.com/2026/12/10/ARTIlV1JXsHdx1NUbbCBMhF9261210.shtml",
+    "published": "2026-12-10 08:00:16"
    },
    "official_line_zh": null,
    "evidence": [
@@ -99,6 +150,85 @@
     "Dropped off while hot 热度高时突然消失: peak #2, last ranks #2 → #2 → #2 → #2 → #2 → #2",
     "Re-check after 10 min 复查: still gone from the list; search link still loads (HTTP 200) at Dec 8, 11:54 PM ET",
     "Re-check after 1 h 复查: still gone from the list; search link still loads (HTTP 200) at Dec 9, 12:43 AM ET"
+   ]
+  },
+  {
+   "platform": "baidu",
+   "platform_name": "Baidu 百度",
+   "title_zh": "对话纽约华人：我们已沉默太久",
+   "title_en": "Dialogue with the Chinese of New York: We have been silent for too long.",
+   "label": "Dropped off",
+   "label_zh": "已下榜",
+   "evidence_strength": "standard",
+   "peak_rank": 8,
+   "first_seen_et": "Dec 8, 9:58 PM ET",
+   "last_seen_et": "Dec 8, 11:40 PM ET",
+   "first_missing_et": "Dec 8, 11:42 PM ET",
+   "minutes_on_list": 102,
+   "url": "https://www.baidu.com/s?wd=%E5%AF%B9%E8%AF%9D%E7%BA%BD%E7%BA%A6%E5%8D%8E%E4%BA%BA%EF%BC%9A%E6%88%91%E4%BB%AC%E5%B7%B2%E6%B2%89%E9%BB%98%E5%A4%AA%E4%B9%85",
+   "official_line": {
+    "source": "NetEase News 网易新闻",
+    "title": "华人女工在纽约被77刀刺死 凶手此前因强奸抢劫遭起诉",
+    "url": "https://www.163.com/dy/article/LDNMHVCU051492T3.html",
+    "published": "2026-12-09 20:20:28"
+   },
+   "official_line_zh": null,
+   "evidence": [
+    "Dropped off while hot 热度高时突然消失: peak #8, last ranks #8 → #8 → #8 → #8 → #8 → #8",
+    "Re-check after 10 min 复查: still gone from the list; search link still loads (HTTP 200) at Dec 8, 11:54 PM ET",
+    "Re-check after 1 h 复查: still gone from the list; search link still loads (HTTP 200) at Dec 9, 12:43 AM ET",
+    {
+     "type": "Matching entry on a censorship tracker / archive 审查追踪记录",
+     "source": "FreeWeChat 自由微信",
+     "url": "https://freewechat.com/a/MzkyMjM4NjI2OQ==/2249478176/1",
+     "published": ""
+    },
+    {
+     "type": "Matching entry on a censorship tracker / archive 审查追踪记录",
+     "source": "China Digital Times 中国数字时代",
+     "url": "https://chinadigitaltimes.net/chinese/734823.html",
+     "published": "2026-12-09T11:35:52Z"
+    },
+    {
+     "type": "Still covered elsewhere 其他来源仍有报道",
+     "source": "NTD 新唐人電視台",
+     "url": "https://www.ntdtv.com/b5/2026/12/09/a104157547.html",
+     "published": null
+    },
+    {
+     "type": "Still covered elsewhere 其他来源仍有报道",
+     "source": "NZ Chinese Herald 新西兰中文先驱报",
+     "url": "https://www.chineseherald.co.nz/news/international/chinese-woman-fatally-stabbed-in-new-york/",
+     "published": null
+    },
+    {
+     "type": "Still covered elsewhere 其他来源仍有报道",
+     "source": "Storm Media 風傳媒",
+     "url": "https://www.storm.mg/article/11189483",
+     "published": null
+    }
+   ]
+  },
+  {
+   "platform": "zhihu",
+   "platform_name": "Zhihu 知乎",
+   "title_zh": "闹天宫时神仙打不过孙悟空，取经路上孙悟空打不过妖怪，到底是神仙放水了，还是孙悟空放水了?",
+   "title_en": "When we were at the palace, the fairy couldn't beat Sun Wukong, and the ghost couldn't beat Sun Wukong on the way.",
+   "label": "Dropped off",
+   "label_zh": "已下榜",
+   "evidence_strength": "standard",
+   "peak_rank": 9,
+   "first_seen_et": "Dec 9, 6:40 PM ET",
+   "last_seen_et": "Dec 9, 7:15 PM ET",
+   "first_missing_et": "Dec 9, 7:20 PM ET",
+   "minutes_on_list": 35,
+   "url": "https://www.zhihu.com/question/1922202699388138758",
+   "official_line": "No official comment found",
+   "official_line_zh": "未找到官方回应",
+   "evidence": [
+    "Dropped off while hot 热度高时突然消失: peak #9, last ranks #9 → #9 → #9 → #9 → #9 → #9",
+    "Re-check after 10 min 复查: still gone from the list; link check inconclusive at Dec 9, 7:38 PM ET",
+    "Re-check after 1 h 复查: still gone from the list; link check inconclusive at Dec 9, 8:23 PM ET"
    ]
   },
   {

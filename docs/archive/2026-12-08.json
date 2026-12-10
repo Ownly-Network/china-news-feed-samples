@@ -68,6 +68,12 @@
     "Re-check after 10 min 复查: still gone from the list; search link still loads (HTTP 200) at Dec 8, 11:54 PM ET",
     "Re-check after 1 h 复查: still gone from the list; search link still loads (HTTP 200) at Dec 9, 12:43 AM ET",
     {
+     "published": "",
+     "source": "FreeWeChat 自由微信",
+     "type": "Matching entry on a censorship tracker / archive 审查追踪记录",
+     "url": "https://freewechat.com/a/MzkyMjM4NjI2OQ==/2249478176/1"
+    },
+    {
      "published": "2026-12-09T11:35:52Z",
      "source": "China Digital Times 中国数字时代",
      "type": "Matching entry on a censorship tracker / archive 审查追踪记录",
@@ -81,9 +87,15 @@
     },
     {
      "published": null,
-     "source": "YouTube: 希望之聲TV Sound of Hope",
+     "source": "NZ Chinese Herald 新西兰中文先驱报",
      "type": "Still covered elsewhere 其他来源仍有报道",
-     "url": "https://www.youtube.com/watch?v=lCY7x-KcTH8"
+     "url": "https://www.chineseherald.co.nz/news/international/chinese-woman-fatally-stabbed-in-new-york/"
+    },
+    {
+     "published": null,
+     "source": "Storm Media 風傳媒",
+     "type": "Still covered elsewhere 其他来源仍有报道",
+     "url": "https://www.storm.mg/article/11189483"
     }
    ],
    "evidence_strength": "standard",
@@ -97,10 +109,10 @@
    "minutes_on_list": 102,
    "notable": false,
    "official_line": {
-    "published": "2026-12-09 20:50:01",
-    "source": "Tencent News 腾讯网",
-    "title": "华人纽约被殴致死：特朗普亲批签证，法官疑偏袒凶手，庭上还安慰",
-    "url": "https://new.qq.com/rain/a/20261209A0G1EL00"
+    "published": "2026-12-09 20:20:28",
+    "source": "NetEase News 网易新闻",
+    "title": "华人女工在纽约被77刀刺死 凶手此前因强奸抢劫遭起诉",
+    "url": "https://www.163.com/dy/article/LDNMHVCU051492T3.html"
    },
    "official_line_zh": null,
    "peak_rank": 8,
