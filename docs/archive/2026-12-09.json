@@ -225,8 +225,13 @@
    "last_seen_et": "Dec 9, 8:30 PM ET",
    "minutes_on_list": 35,
    "notable": true,
-   "official_line": "No official comment found",
-   "official_line_zh": "未找到官方回应",
+   "official_line": {
+    "published": "2026-12-11 01:49:00",
+    "source": "Tencent News 腾讯网",
+    "title": "黄仁勋婚内出轨处罚结果出炉，损失逾17亿，年薪被降至1美元",
+    "url": "https://new.qq.com/rain/a/20261211V01MWN00"
+   },
+   "official_line_zh": null,
    "peak_rank": 2,
    "platform": "toutiao",
    "platform_name": "Toutiao 今日头条",
@@ -252,13 +257,8 @@
    "last_seen_et": "Dec 9, 11:07 PM ET",
    "minutes_on_list": 77,
    "notable": true,
-   "official_line": {
-    "published": "2026-12-10 23:10:33",
-    "source": "Tencent News 腾讯网",
-    "title": "“神仙福利”！字节跳动淘汰旧工学椅，员工110元就能拿下， 二手平台上价格直接翻3倍",
-    "url": "https://new.qq.com/rain/a/20261210V0FSRK00"
-   },
-   "official_line_zh": null,
+   "official_line": "No official comment found",
+   "official_line_zh": "未找到官方回应",
    "peak_rank": 2,
    "platform": "baidu",
    "platform_name": "Baidu 百度",

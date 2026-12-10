@@ -1,19 +1,19 @@
 {
- "generated_at_et": "2026-12-10 12:30 ET",
+ "generated_at_et": "2026-12-10 13:35 ET",
  "window_hours": 24,
  "label": "dropped off (likely censored when there is hard evidence)",
  "note": "Left a hot list from the top 10 without sliding, early for that list, still gone 1 h later. A signal, not proof. Items with hard evidence are labeled Likely censored; the rest Dropped off.",
  "count": 5,
  "cut": {
-  "flagged": 86,
+  "flagged": 85,
   "came back once before": 1,
-  "gone under 60 min": 3,
+  "gone under 60 min": 0,
   "not in the top 10 when it left": 26,
   "slid down before leaving": 2,
   "on the list a normal length of time": 24,
-  "inside the list's normal rotation": 4,
+  "inside the list's normal rotation": 5,
   "still on another hot list": 10,
-  "left with other flagged topics (batch drop)": 5,
+  "left with other flagged topics (batch drop)": 6,
   "retitled": 2,
   "topic still on the list": 4,
   "same story as a kept item": 0,
@@ -34,13 +34,8 @@
    "first_missing_et": "Dec 9, 11:12 PM ET",
    "minutes_on_list": 77,
    "url": "https://www.baidu.com/s?wd=%E5%AD%97%E8%8A%82%E8%B7%B3%E5%8A%A88000%E5%85%83%E6%97%A7%E5%8A%9E%E5%85%AC%E6%A4%85%E5%86%85%E9%83%A8%E5%8D%96110",
-   "official_line": {
-    "source": "Tencent News 腾讯网",
-    "title": "“神仙福利”！字节跳动淘汰旧工学椅，员工110元就能拿下， 二手平台上价格直接翻3倍",
-    "url": "https://new.qq.com/rain/a/20261210V0FSRK00",
-    "published": "2026-12-10 23:10:33"
-   },
-   "official_line_zh": null,
+   "official_line": "No official comment found",
+   "official_line_zh": "未找到官方回应",
    "evidence": [
     "Dropped off while hot 热度高时突然消失: peak #2, last ranks #2 → #2 → #2 → #2 → #2 → #2",
     "Re-check after 10 min 复查: still gone from the list; search link still loads (HTTP 200) at Dec 9, 11:23 PM ET",
@@ -61,8 +56,13 @@
    "first_missing_et": "Dec 9, 8:32 PM ET",
    "minutes_on_list": 35,
    "url": "https://www.toutiao.com/trending/7716790815410208787/",
-   "official_line": "No official comment found",
-   "official_line_zh": "未找到官方回应",
+   "official_line": {
+    "source": "Tencent News 腾讯网",
+    "title": "黄仁勋婚内出轨处罚结果出炉，损失逾17亿，年薪被降至1美元",
+    "url": "https://new.qq.com/rain/a/20261211V01MWN00",
+    "published": "2026-12-11 01:49:00"
+   },
+   "official_line_zh": null,
    "evidence": [
     "Dropped off while hot 热度高时突然消失: peak #2, last ranks #4 → #2 → #2 → #2 → #2 → #2",
     "Re-check after 10 min 复查: still gone from the list; search link still loads (HTTP 200) at Dec 9, 9:04 PM ET",
