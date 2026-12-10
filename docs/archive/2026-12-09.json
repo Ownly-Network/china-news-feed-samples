@@ -123,13 +123,7 @@
    "evidence": [
     "Dropped off while hot 热度高时突然消失: peak #1, last ranks #1 → #1 → #1 → #1 → #1 → #1",
     "Re-check after 10 min 复查: still gone from the list; search link still loads (HTTP 200) at Dec 9, 11:19 AM ET",
-    "Re-check after 1 h 复查: still gone from the list; search link still loads (HTTP 200) at Dec 9, 12:10 PM ET",
-    {
-     "published": null,
-     "source": "Kanzhongguo / Secret China 看中国",
-     "type": "Still covered elsewhere 其他来源仍有报道",
-     "url": "https://www.secretchina.com/news/gb/2026/12/10/1108640.html"
-    }
+    "Re-check after 1 h 复查: still gone from the list; search link still loads (HTTP 200) at Dec 9, 12:10 PM ET"
    ],
    "evidence_strength": "standard",
    "first_missing_et": "Dec 9, 11:07 AM ET",
@@ -198,21 +192,9 @@
     },
     {
      "published": null,
-     "source": "Mingjing News 明鏡網",
-     "type": "Still covered elsewhere 其他来源仍有报道",
-     "url": "https://www.youtube.com/watch"
-    },
-    {
-     "published": null,
      "source": "RFI Chinese 法广",
      "type": "Still covered elsewhere 其他来源仍有报道",
      "url": "https://www.rfi.fr/cn/%E7%A7%91%E6%8A%80%E4%B8%8E%E6%96%87%E5%8C%96/20261210-%E9%BB%84%E4%BB%81%E5%8B%8B%E5%B0%86%E5%B9%B4%E8%96%AA%E9%99%8D%E8%87%B31%E7%BE%8E%E5%85%83%EF%BC%8C%E5%B9%B6%E6%94%BE%E5%BC%83%E4%BB%B7%E5%80%BC1-89%E4%BA%BF%E7%BE%8E%E5%85%83%E7%9A%84%E8%82%A1%E7%A5%A8%E5%A5%96%E5%8A%B1"
-    },
-    {
-     "published": null,
-     "source": "World Journal 世界日報 (US)",
-     "type": "Still covered elsewhere 其他来源仍有报道",
-     "url": "https://www.worldjournal.com/wj/story/121172/9931418"
     },
     {
      "published": null,
@@ -238,10 +220,10 @@
    "minutes_on_list": 35,
    "notable": true,
    "official_line": {
-    "published": "2026-12-10 17:58:49",
+    "published": "2026-12-10 19:52:45",
     "source": "Tencent News 腾讯网",
-    "title": "年薪砍到1美元、还丢了1.89亿美元黄仁勋复职这笔账，到底怎么算",
-    "url": "https://new.qq.com/rain/a/20261210A0CV4U00"
+    "title": "黄仁勋承认婚内出轨：2.6亿美元罚单，压了下来",
+    "url": "https://new.qq.com/rain/a/20261210A0DX1F00"
    },
    "official_line_zh": null,
    "peak_rank": 2,
@@ -270,10 +252,10 @@
    "minutes_on_list": 77,
    "notable": true,
    "official_line": {
-    "published": "2026-12-10 17:16:00",
-    "source": "Jiemian 界面新闻",
-    "title": "字节8000元旧办公椅员工内购价110元，二手平台加价转卖",
-    "url": "https://www.jiemian.com/article/15431475.html"
+    "published": "2026-12-10 19:01:28",
+    "source": "Tencent News 腾讯网",
+    "title": "字节“坑”员工竟然上热搜？大量旧办公椅110元只卖内部人员，现已流入小黄鱼？",
+    "url": "https://new.qq.com/rain/a/20261210A0DIQI00"
    },
    "official_line_zh": null,
    "peak_rank": 2,

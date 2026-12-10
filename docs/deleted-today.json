@@ -1,5 +1,5 @@
 {
- "generated_at_et": "2026-12-10 06:41 ET",
+ "generated_at_et": "2026-12-10 08:06 ET",
  "window_hours": 24,
  "label": "dropped off (likely censored when there is hard evidence)",
  "note": "Left a hot list from the top 10 without sliding, early for that list, still gone 1 h later. A signal, not proof. Items with hard evidence are labeled Likely censored; the rest Dropped off.",
@@ -8,14 +8,14 @@
   "flagged": 84,
   "came back once before": 4,
   "gone under 60 min": 4,
-  "not in the top 10 when it left": 24,
+  "not in the top 10 when it left": 23,
   "slid down before leaving": 3,
-  "on the list a normal length of time": 21,
+  "on the list a normal length of time": 22,
   "inside the list's normal rotation": 2,
   "still on another hot list": 8,
-  "left with other flagged topics (batch drop)": 4,
+  "left with other flagged topics (batch drop)": 5,
   "retitled": 2,
-  "topic still on the list": 8,
+  "topic still on the list": 7,
   "same story as a kept item": 0,
   "kept": 4
  },
@@ -39,13 +39,7 @@
    "evidence": [
     "Dropped off while hot 热度高时突然消失: peak #1, last ranks #1 → #1 → #1 → #1 → #1 → #1",
     "Re-check after 10 min 复查: still gone from the list; search link still loads (HTTP 200) at Dec 9, 11:19 AM ET",
-    "Re-check after 1 h 复查: still gone from the list; search link still loads (HTTP 200) at Dec 9, 12:10 PM ET",
-    {
-     "type": "Still covered elsewhere 其他来源仍有报道",
-     "source": "Kanzhongguo / Secret China 看中国",
-     "url": "https://www.secretchina.com/news/gb/2026/12/10/1108640.html",
-     "published": null
-    }
+    "Re-check after 1 h 复查: still gone from the list; search link still loads (HTTP 200) at Dec 9, 12:10 PM ET"
    ]
   },
   {
@@ -63,10 +57,10 @@
    "minutes_on_list": 77,
    "url": "https://www.baidu.com/s?wd=%E5%AD%97%E8%8A%82%E8%B7%B3%E5%8A%A88000%E5%85%83%E6%97%A7%E5%8A%9E%E5%85%AC%E6%A4%85%E5%86%85%E9%83%A8%E5%8D%96110",
    "official_line": {
-    "source": "Jiemian 界面新闻",
-    "title": "字节8000元旧办公椅员工内购价110元，二手平台加价转卖",
-    "url": "https://www.jiemian.com/article/15431475.html",
-    "published": "2026-12-10 17:16:00"
+    "source": "Tencent News 腾讯网",
+    "title": "字节“坑”员工竟然上热搜？大量旧办公椅110元只卖内部人员，现已流入小黄鱼？",
+    "url": "https://new.qq.com/rain/a/20261210A0DIQI00",
+    "published": "2026-12-10 19:01:28"
    },
    "official_line_zh": null,
    "evidence": [
@@ -91,9 +85,9 @@
    "url": "https://www.toutiao.com/trending/7716790815410208787/",
    "official_line": {
     "source": "Tencent News 腾讯网",
-    "title": "年薪砍到1美元、还丢了1.89亿美元黄仁勋复职这笔账，到底怎么算",
-    "url": "https://new.qq.com/rain/a/20261210A0CV4U00",
-    "published": "2026-12-10 17:58:49"
+    "title": "黄仁勋承认婚内出轨：2.6亿美元罚单，压了下来",
+    "url": "https://new.qq.com/rain/a/20261210A0DX1F00",
+    "published": "2026-12-10 19:52:45"
    },
    "official_line_zh": null,
    "evidence": [
@@ -114,20 +108,8 @@
     },
     {
      "type": "Still covered elsewhere 其他来源仍有报道",
-     "source": "Mingjing News 明鏡網",
-     "url": "https://www.youtube.com/watch",
-     "published": null
-    },
-    {
-     "type": "Still covered elsewhere 其他来源仍有报道",
      "source": "RFI Chinese 法广",
      "url": "https://www.rfi.fr/cn/%E7%A7%91%E6%8A%80%E4%B8%8E%E6%96%87%E5%8C%96/20261210-%E9%BB%84%E4%BB%81%E5%8B%8B%E5%B0%86%E5%B9%B4%E8%96%AA%E9%99%8D%E8%87%B31%E7%BE%8E%E5%85%83%EF%BC%8C%E5%B9%B6%E6%94%BE%E5%BC%83%E4%BB%B7%E5%80%BC1-89%E4%BA%BF%E7%BE%8E%E5%85%83%E7%9A%84%E8%82%A1%E7%A5%A8%E5%A5%96%E5%8A%B1",
-     "published": null
-    },
-    {
-     "type": "Still covered elsewhere 其他来源仍有报道",
-     "source": "World Journal 世界日報 (US)",
-     "url": "https://www.worldjournal.com/wj/story/121172/9931418",
      "published": null
     },
     {
