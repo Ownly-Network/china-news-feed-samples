@@ -1,23 +1,23 @@
 {
- "generated_at_et": "2026-12-09 22:36 ET",
+ "generated_at_et": "2026-12-09 23:42 ET",
  "window_hours": 24,
  "label": "dropped off (likely censored when there is hard evidence)",
  "note": "Left a hot list from the top 10 without sliding, early for that list, still gone 1 h later. A signal, not proof. Items with hard evidence are labeled Likely censored; the rest Dropped off.",
- "count": 6,
+ "count": 4,
  "cut": {
-  "flagged": 85,
-  "came back once before": 2,
+  "flagged": 90,
+  "came back once before": 3,
   "gone under 60 min": 5,
   "not in the top 10 when it left": 37,
-  "slid down before leaving": 2,
-  "on the list a normal length of time": 18,
+  "slid down before leaving": 3,
+  "on the list a normal length of time": 21,
   "inside the list's normal rotation": 1,
-  "still on another hot list": 8,
+  "still on another hot list": 11,
   "left with other flagged topics (batch drop)": 1,
   "retitled": 1,
-  "topic still on the list": 4,
+  "topic still on the list": 3,
   "same story as a kept item": 0,
-  "kept": 6
+  "kept": 4
  },
  "items": [
   {
@@ -35,10 +35,10 @@
    "minutes_on_list": 35,
    "url": "https://www.toutiao.com/trending/7716790815410208787/",
    "official_line": {
-    "source": "Tencent News 腾讯网",
-    "title": "黄仁勋婚内出轨处罚结果出炉，损失逾17亿，年薪被降至1美元",
-    "url": "https://new.qq.com/rain/a/20261210A06OI900",
-    "published": "2026-12-10 10:12:59"
+    "source": "Wen Wei Po 文匯報 (HK)",
+    "title": "黄仁勋年薪，降至1美元",
+    "url": "https://www.wenweipo.com/a/202612/10/AP6b1a03a3e4b028ec01977e9e.html",
+    "published": "2026-12-10"
    },
    "official_line_zh": null,
    "evidence": [
@@ -65,20 +65,14 @@
     },
     {
      "type": "Still covered elsewhere 其他来源仍有报道",
-     "source": "NZ Chinese Herald 新西兰中文先驱报",
-     "url": "https://www.chineseherald.co.nz/news/property/nvidia-ceo-jensen-huang-pay-cut/",
-     "published": null
-    },
-    {
-     "type": "Still covered elsewhere 其他来源仍有报道",
      "source": "BBC News Chinese BBC中文",
      "url": "https://www.bbc.com/zhongwen/articles/c63rgyl7w73eo/trad?at_medium=RSS&at_campaign=rss",
      "published": null
     },
     {
      "type": "Still covered elsewhere 其他来源仍有报道",
-     "source": "Sing Tao Headline 星島頭條",
-     "url": "https://www.stheadline.com/stock-market/3646363/Nvidia趕及死線前提交季報-警告晶片出口或面臨重大罰款-黃仁勳年薪削至1美元",
+     "source": "Business Next 數位時代",
+     "url": "https://www.bnext.com.tw/article/93438/nvidia-huang-1-dollar-salary-taiwan-export-control-fines",
      "published": null
     }
    ]
@@ -103,78 +97,6 @@
     "Dropped off while hot 热度高时突然消失: peak #2, last ranks #5 → #5 → #4 → #4 → #4 → #2",
     "Re-check after 10 min 复查: still gone from the list; search link still loads (HTTP 200) at Dec 9, 4:01 AM ET",
     "Re-check after 1 h 复查: still gone from the list; search link still loads (HTTP 200) at Dec 9, 4:51 AM ET"
-   ]
-  },
-  {
-   "platform": "toutiao",
-   "platform_name": "Toutiao 今日头条",
-   "title_zh": "美财长怼记者：我们为什么要制裁中国",
-   "title_en": "American finance minister Zheng Zheng: Why are we sanctioning China?",
-   "label": "Dropped off",
-   "label_zh": "已下榜",
-   "evidence_strength": "standard",
-   "peak_rank": 2,
-   "first_seen_et": "Dec 8, 10:45 PM ET",
-   "last_seen_et": "Dec 8, 11:36 PM ET",
-   "first_missing_et": "Dec 8, 11:40 PM ET",
-   "minutes_on_list": 51,
-   "url": "https://www.toutiao.com/trending/7717078870558065190/",
-   "official_line": {
-    "source": "YouTube: 鳳凰衛視 Phoenix TV",
-    "title": "对中国实施制裁❓美财长当场“回怼”记者：你们在散布错误言论❗️中国一直是很好的合作伙伴 #凤凰卫视 #美国 #贝森特 #中美",
-    "url": "https://www.youtube.com/shorts/RzfT0tQ1nCM",
-    "published": "2026-12-09T12:45:06+00:00"
-   },
-   "official_line_zh": null,
-   "evidence": [
-    "Dropped off while hot 热度高时突然消失: peak #2, last ranks #2 → #2 → #2 → #2 → #2 → #2",
-    "Re-check after 10 min 复查: still gone from the list; search link still loads (HTTP 200) at Dec 8, 11:54 PM ET",
-    "Re-check after 1 h 复查: still gone from the list; search link still loads (HTTP 200) at Dec 9, 12:43 AM ET"
-   ]
-  },
-  {
-   "platform": "baidu",
-   "platform_name": "Baidu 百度",
-   "title_zh": "对话纽约华人：我们已沉默太久",
-   "title_en": "Dialogue with the Chinese of New York: We have been silent for too long.",
-   "label": "Dropped off",
-   "label_zh": "已下榜",
-   "evidence_strength": "standard",
-   "peak_rank": 8,
-   "first_seen_et": "Dec 8, 9:58 PM ET",
-   "last_seen_et": "Dec 8, 11:40 PM ET",
-   "first_missing_et": "Dec 8, 11:42 PM ET",
-   "minutes_on_list": 102,
-   "url": "https://www.baidu.com/s?wd=%E5%AF%B9%E8%AF%9D%E7%BA%BD%E7%BA%A6%E5%8D%8E%E4%BA%BA%EF%BC%9A%E6%88%91%E4%BB%AC%E5%B7%B2%E6%B2%89%E9%BB%98%E5%A4%AA%E4%B9%85",
-   "official_line": {
-    "source": "Tencent News 腾讯网",
-    "title": "又是纽约|一强奸抢劫犯假释期间再犯案：77刀刺死39岁华人女工",
-    "url": "https://new.qq.com/rain/a/20261210A06BEM00",
-    "published": "2026-12-10 11:15:00"
-   },
-   "official_line_zh": null,
-   "evidence": [
-    "Dropped off while hot 热度高时突然消失: peak #8, last ranks #8 → #8 → #8 → #8 → #8 → #8",
-    "Re-check after 10 min 复查: still gone from the list; search link still loads (HTTP 200) at Dec 8, 11:54 PM ET",
-    "Re-check after 1 h 复查: still gone from the list; search link still loads (HTTP 200) at Dec 9, 12:43 AM ET",
-    {
-     "type": "Matching entry on a censorship tracker / archive 审查追踪记录",
-     "source": "China Digital Times 中国数字时代",
-     "url": "https://chinadigitaltimes.net/chinese/734823.html",
-     "published": "2026-12-09T11:35:52Z"
-    },
-    {
-     "type": "Still covered elsewhere 其他来源仍有报道",
-     "source": "NZ Chinese Herald 新西兰中文先驱报",
-     "url": "https://www.chineseherald.co.nz/news/international/chinese-woman-fatally-stabbed-in-new-york/",
-     "published": null
-    },
-    {
-     "type": "Still covered elsewhere 其他来源仍有报道",
-     "source": "on.cc 東網",
-     "url": "https://hk.on.cc/hk/bkn/cnt/news/20261210/bkn-20261210070731274-1210_00822_001.html",
-     "published": null
-    }
    ]
   },
   {
