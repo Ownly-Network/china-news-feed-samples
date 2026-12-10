@@ -76,6 +76,18 @@
     },
     {
      "published": null,
+     "source": "NYT Chinese 纽约时报中文网",
+     "type": "Still covered elsewhere 其他来源仍有报道",
+     "url": "https://cn.nytimes.com/usa/20261210/mamdani-jacky-liang-asian-leaders-subway-attack/?utm_source=RSS"
+    },
+    {
+     "published": null,
+     "source": "NYT Chinese 纽约时报中文网",
+     "type": "Still covered elsewhere 其他来源仍有报道",
+     "url": "https://cn.nytimes.com/usa/20261210/jacky-liang-subway-death-asian-american-reaction/?utm_source=RSS"
+    },
+    {
+     "published": null,
      "source": "YouTube: 靖遠開講 唐靖遠 Tang Jingyuan",
      "type": "Still covered elsewhere 其他来源仍有报道",
      "url": "https://www.youtube.com/watch?v=YOUT-j9BJyA"
@@ -84,7 +96,7 @@
      "published": null,
      "source": "World Journal 世界日報 (US)",
      "type": "Still covered elsewhere 其他来源仍有报道",
-     "url": "https://www.worldjournal.com/wj/story/121382/9931577"
+     "url": "https://www.worldjournal.com/wj/story/121618/9931364"
     }
    ],
    "evidence_strength": "standard",

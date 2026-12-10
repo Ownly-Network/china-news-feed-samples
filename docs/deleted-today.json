@@ -1,88 +1,25 @@
 {
- "generated_at_et": "2026-12-10 00:49 ET",
+ "generated_at_et": "2026-12-10 01:55 ET",
  "window_hours": 24,
  "label": "dropped off (likely censored when there is hard evidence)",
  "note": "Left a hot list from the top 10 without sliding, early for that list, still gone 1 h later. A signal, not proof. Items with hard evidence are labeled Likely censored; the rest Dropped off.",
- "count": 5,
+ "count": 4,
  "cut": {
-  "flagged": 91,
+  "flagged": 89,
   "came back once before": 3,
-  "gone under 60 min": 8,
-  "not in the top 10 when it left": 35,
+  "gone under 60 min": 3,
+  "not in the top 10 when it left": 33,
   "slid down before leaving": 3,
-  "on the list a normal length of time": 21,
-  "inside the list's normal rotation": 1,
-  "still on another hot list": 9,
+  "on the list a normal length of time": 20,
+  "inside the list's normal rotation": 2,
+  "still on another hot list": 14,
   "left with other flagged topics (batch drop)": 2,
   "retitled": 1,
-  "topic still on the list": 3,
+  "topic still on the list": 4,
   "same story as a kept item": 0,
-  "kept": 5
+  "kept": 4
  },
  "items": [
-  {
-   "platform": "toutiao",
-   "platform_name": "Toutiao 今日头条",
-   "title_zh": "黄仁勋基本年薪降至1美元",
-   "title_en": "Jensen Huang, base annual salary down to $1.",
-   "label": "Dropped off",
-   "label_zh": "已下榜",
-   "evidence_strength": "standard",
-   "peak_rank": 2,
-   "first_seen_et": "Dec 9, 7:55 PM ET",
-   "last_seen_et": "Dec 9, 8:30 PM ET",
-   "first_missing_et": "Dec 9, 8:32 PM ET",
-   "minutes_on_list": 35,
-   "url": "https://www.toutiao.com/trending/7716790815410208787/",
-   "official_line": {
-    "source": "Tencent News 腾讯网",
-    "title": "英伟达宣布黄仁勋基本年薪降至1美元，丧失价值上亿美元期权",
-    "url": "https://new.qq.com/rain/a/20261210A08UHI00",
-    "published": "2026-12-10 12:56:38"
-   },
-   "official_line_zh": null,
-   "evidence": [
-    "Dropped off while hot 热度高时突然消失: peak #2, last ranks #4 → #2 → #2 → #2 → #2 → #2",
-    "Re-check after 10 min 复查: still gone from the list; search link still loads (HTTP 200) at Dec 9, 9:04 PM ET",
-    "Re-check after 1 h 复查: still gone from the list; search link still loads (HTTP 200) at Dec 9, 9:32 PM ET",
-    {
-     "type": "Still covered elsewhere 其他来源仍有报道",
-     "source": "Epoch Times Chinese 大纪元",
-     "url": "https://www.epochtimes.com/b5/26/12/9/n14904166.htm",
-     "published": null
-    },
-    {
-     "type": "Still covered elsewhere 其他来源仍有报道",
-     "source": "NTD 新唐人電視台",
-     "url": "https://www.ntdtv.com/b5/2026/12/10/a104157873.html",
-     "published": null
-    },
-    {
-     "type": "Still covered elsewhere 其他来源仍有报道",
-     "source": "NTD 新唐人電視台",
-     "url": "https://www.ntdtv.com/b5/2026/12/10/a104157886.html",
-     "published": null
-    },
-    {
-     "type": "Still covered elsewhere 其他来源仍有报道",
-     "source": "Lianhe Zaobao 联合早报",
-     "url": "https://www.zaobao.com.sg/news/world/story20261210-10131653?ref=today-news-section-card-5",
-     "published": null
-    },
-    {
-     "type": "Still covered elsewhere 其他来源仍有报道",
-     "source": "BBC News Chinese BBC中文",
-     "url": "https://www.bbc.com/zhongwen/articles/c63rgyl7w73eo/trad?at_medium=RSS&at_campaign=rss",
-     "published": null
-    },
-    {
-     "type": "Still covered elsewhere 其他来源仍有报道",
-     "source": "Business Next 數位時代",
-     "url": "https://www.bnext.com.tw/article/93438/nvidia-huang-1-dollar-salary-taiwan-export-control-fines",
-     "published": null
-    }
-   ]
-  },
   {
    "platform": "baidu",
    "platform_name": "Baidu 百度",
@@ -122,6 +59,18 @@
     },
     {
      "type": "Still covered elsewhere 其他来源仍有报道",
+     "source": "NYT Chinese 纽约时报中文网",
+     "url": "https://cn.nytimes.com/usa/20261210/mamdani-jacky-liang-asian-leaders-subway-attack/?utm_source=RSS",
+     "published": null
+    },
+    {
+     "type": "Still covered elsewhere 其他来源仍有报道",
+     "source": "NYT Chinese 纽约时报中文网",
+     "url": "https://cn.nytimes.com/usa/20261210/jacky-liang-subway-death-asian-american-reaction/?utm_source=RSS",
+     "published": null
+    },
+    {
+     "type": "Still covered elsewhere 其他来源仍有报道",
      "source": "YouTube: 靖遠開講 唐靖遠 Tang Jingyuan",
      "url": "https://www.youtube.com/watch?v=YOUT-j9BJyA",
      "published": null
@@ -129,7 +78,7 @@
     {
      "type": "Still covered elsewhere 其他来源仍有报道",
      "source": "World Journal 世界日報 (US)",
-     "url": "https://www.worldjournal.com/wj/story/121382/9931577",
+     "url": "https://www.worldjournal.com/wj/story/121618/9931364",
      "published": null
     }
    ]
