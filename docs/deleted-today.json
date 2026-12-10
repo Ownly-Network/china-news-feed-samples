@@ -1,12 +1,12 @@
 {
- "generated_at_et": "2026-12-10 13:35 ET",
+ "generated_at_et": "2026-12-10 14:44 ET",
  "window_hours": 24,
  "label": "dropped off (likely censored when there is hard evidence)",
  "note": "Left a hot list from the top 10 without sliding, early for that list, still gone 1 h later. A signal, not proof. Items with hard evidence are labeled Likely censored; the rest Dropped off.",
  "count": 5,
  "cut": {
-  "flagged": 85,
-  "came back once before": 1,
+  "flagged": 86,
+  "came back once before": 2,
   "gone under 60 min": 0,
   "not in the top 10 when it left": 26,
   "slid down before leaving": 2,
@@ -58,9 +58,9 @@
    "url": "https://www.toutiao.com/trending/7716790815410208787/",
    "official_line": {
     "source": "Tencent News 腾讯网",
-    "title": "黄仁勋婚内出轨处罚结果出炉，损失逾17亿，年薪被降至1美元",
-    "url": "https://new.qq.com/rain/a/20261211V01MWN00",
-    "published": "2026-12-11 01:49:00"
+    "title": "黄仁勋的年薪被砍至1美元，失去期权和奖金",
+    "url": "https://new.qq.com/rain/a/20261211V01X3Y00",
+    "published": "2026-12-11 02:12:06"
    },
    "official_line_zh": null,
    "evidence": [
@@ -71,6 +71,12 @@
      "type": "Still covered elsewhere 其他来源仍有报道",
      "source": "BBC News Chinese BBC中文",
      "url": "https://www.bbc.com/zhongwen/articles/c63rgyl7w73eo/trad?at_medium=RSS&at_campaign=rss",
+     "published": null
+    },
+    {
+     "type": "Still covered elsewhere 其他来源仍有报道",
+     "source": "YouTube: 王剑每日观察 Wang Jian",
+     "url": "https://www.youtube.com/shorts/ZSKEv9gpo-M",
      "published": null
     },
     {
