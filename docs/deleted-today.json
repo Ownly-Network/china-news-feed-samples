@@ -1,23 +1,23 @@
 {
- "generated_at_et": "2026-12-10 03:16 ET",
+ "generated_at_et": "2026-12-10 04:20 ET",
  "window_hours": 24,
  "label": "dropped off (likely censored when there is hard evidence)",
  "note": "Left a hot list from the top 10 without sliding, early for that list, still gone 1 h later. A signal, not proof. Items with hard evidence are labeled Likely censored; the rest Dropped off.",
- "count": 6,
+ "count": 4,
  "cut": {
-  "flagged": 82,
-  "came back once before": 4,
-  "gone under 60 min": 5,
-  "not in the top 10 when it left": 26,
+  "flagged": 81,
+  "came back once before": 3,
+  "gone under 60 min": 6,
+  "not in the top 10 when it left": 24,
   "slid down before leaving": 3,
-  "on the list a normal length of time": 19,
+  "on the list a normal length of time": 20,
   "inside the list's normal rotation": 1,
-  "still on another hot list": 12,
-  "left with other flagged topics (batch drop)": 0,
-  "retitled": 1,
-  "topic still on the list": 5,
+  "still on another hot list": 11,
+  "left with other flagged topics (batch drop)": 1,
+  "retitled": 2,
+  "topic still on the list": 6,
   "same story as a kept item": 0,
-  "kept": 6
+  "kept": 4
  },
  "items": [
   {
@@ -34,8 +34,13 @@
    "first_missing_et": "Dec 9, 11:07 AM ET",
    "minutes_on_list": 42,
    "url": "https://www.toutiao.com/trending/7717130733260754473/",
-   "official_line": "No official comment found",
-   "official_line_zh": "未找到官方回应",
+   "official_line": {
+    "source": "Tencent News 腾讯网",
+    "title": "“学生盛两碗饭被定性重大违纪”，疑似老师批评学生原视频曝光",
+    "url": "https://new.qq.com/rain/a/20261210A0BWLI00",
+    "published": "2026-12-10 16:49:02"
+   },
+   "official_line_zh": null,
    "evidence": [
     "Dropped off while hot 热度高时突然消失: peak #1, last ranks #1 → #1 → #1 → #1 → #1 → #1",
     "Re-check after 10 min 复查: still gone from the list; search link still loads (HTTP 200) at Dec 9, 11:19 AM ET",
@@ -85,10 +90,10 @@
    "minutes_on_list": 35,
    "url": "https://www.toutiao.com/trending/7716790815410208787/",
    "official_line": {
-    "source": "Jiemian 界面新闻",
-    "title": "黄仁勋的1美元年薪背后，英伟达还有哪些麻烦？",
-    "url": "https://www.jiemian.com/article/15431113.html",
-    "published": "2026-12-10 14:53:00"
+    "source": "Tencent News 腾讯网",
+    "title": "黄仁勋放弃1.89亿美元股权，年薪降到1美元！是个人代价还是修复信任？",
+    "url": "https://new.qq.com/rain/a/20261210A0AOQW00",
+    "published": "2026-12-10 15:18:21"
    },
    "official_line_zh": null,
    "evidence": [
@@ -109,95 +114,16 @@
     },
     {
      "type": "Still covered elsewhere 其他来源仍有报道",
-     "source": "World Journal 世界日報 (US)",
-     "url": "https://www.worldjournal.com/wj/story/121172/9931418",
+     "source": "Bannedbook 禁闻网",
+     "url": "https://www.bannedbook.org/bnews/bannedvideo/20261210/2390049.html",
      "published": null
     },
     {
      "type": "Still covered elsewhere 其他来源仍有报道",
-     "source": "Business Next 數位時代",
-     "url": "https://www.bnext.com.tw/article/93438/nvidia-huang-1-dollar-salary-taiwan-export-control-fines",
+     "source": "Mingjing News 明鏡網",
+     "url": "https://www.youtube.com/watch",
      "published": null
     }
-   ]
-  },
-  {
-   "platform": "baidu",
-   "platform_name": "Baidu 百度",
-   "title_zh": "梁杰财案嫌犯母亲法庭外大骂摄影师",
-   "title_en": "The mother of Liang Jie's suspect in the crime has been scolding the photographer outside the court.",
-   "label": "Dropped off",
-   "label_zh": "已下榜",
-   "evidence_strength": "standard",
-   "peak_rank": 2,
-   "first_seen_et": "Dec 9, 4:13 AM ET",
-   "last_seen_et": "Dec 9, 6:18 AM ET",
-   "first_missing_et": "Dec 9, 6:23 AM ET",
-   "minutes_on_list": 125,
-   "url": "https://www.baidu.com/s?wd=%E6%A2%81%E6%9D%B0%E8%B4%A2%E6%A1%88%E5%AB%8C%E7%8A%AF%E6%AF%8D%E4%BA%B2%E6%B3%95%E5%BA%AD%E5%A4%96%E5%A4%A7%E9%AA%82%E6%91%84%E5%BD%B1%E5%B8%88",
-   "official_line": {
-    "source": "YouTube: 中国新闻社 China News Service",
-    "title": "“他已经17岁了，完全清楚自己在做什么” 美议员主张对梁杰财案17岁嫌犯判处死刑#usa #chinese",
-    "url": "https://www.youtube.com/shorts/090EC3GaBFI",
-    "published": "2026-12-10T03:32:23+00:00"
-   },
-   "official_line_zh": null,
-   "evidence": [
-    "Dropped off while hot 热度高时突然消失: peak #2, last ranks #6 → #6 → #6 → #6 → #6 → #6",
-    "Re-check after 10 min 复查: still gone from the list; search link still loads (HTTP 200) at Dec 9, 6:35 AM ET",
-    "Re-check after 1 h 复查: still gone from the list; search link still loads (HTTP 200) at Dec 9, 7:27 AM ET",
-    {
-     "type": "Still covered elsewhere 其他来源仍有报道",
-     "source": "Telegram: 新唐人電視台 NTD Chinese",
-     "url": "https://t.me/NTDChinese/87987",
-     "published": null
-    },
-    {
-     "type": "Still covered elsewhere 其他来源仍有报道",
-     "source": "NYT Chinese 纽约时报中文网",
-     "url": "https://cn.nytimes.com/usa/20261210/mamdani-jacky-liang-asian-leaders-subway-attack/?utm_source=RSS",
-     "published": null
-    },
-    {
-     "type": "Still covered elsewhere 其他来源仍有报道",
-     "source": "NYT Chinese 纽约时报中文网",
-     "url": "https://cn.nytimes.com/usa/20261210/jacky-liang-subway-death-asian-american-reaction/?utm_source=RSS",
-     "published": null
-    },
-    {
-     "type": "Still covered elsewhere 其他来源仍有报道",
-     "source": "YouTube: 靖遠開講 唐靖遠 Tang Jingyuan",
-     "url": "https://www.youtube.com/watch?v=YOUT-j9BJyA",
-     "published": null
-    },
-    {
-     "type": "Still covered elsewhere 其他来源仍有报道",
-     "source": "Sing Tao Headline 星島頭條",
-     "url": "https://www.stheadline.com/realtime-china/3646469/梁傑財案Azealia-Banks造謠拒道歉遭內地封殺-簡體字發文挑釁網民",
-     "published": null
-    }
-   ]
-  },
-  {
-   "platform": "toutiao",
-   "platform_name": "Toutiao 今日头条",
-   "title_zh": "媒体：2碗米饭违纪事件只罚老师够吗",
-   "title_en": "Media: Is it enough to punish a teacher for two bowls of rice infraction?",
-   "label": "Dropped off",
-   "label_zh": "已下榜",
-   "evidence_strength": "standard",
-   "peak_rank": 2,
-   "first_seen_et": "Dec 9, 3:07 AM ET",
-   "last_seen_et": "Dec 9, 3:47 AM ET",
-   "first_missing_et": "Dec 9, 3:50 AM ET",
-   "minutes_on_list": 41,
-   "url": "https://www.toutiao.com/trending/7716841822844403739/",
-   "official_line": "No official comment found",
-   "official_line_zh": "未找到官方回应",
-   "evidence": [
-    "Dropped off while hot 热度高时突然消失: peak #2, last ranks #5 → #5 → #4 → #4 → #4 → #2",
-    "Re-check after 10 min 复查: still gone from the list; search link still loads (HTTP 200) at Dec 9, 4:01 AM ET",
-    "Re-check after 1 h 复查: still gone from the list; search link still loads (HTTP 200) at Dec 9, 4:51 AM ET"
    ]
   },
   {
