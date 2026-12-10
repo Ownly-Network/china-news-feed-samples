@@ -64,12 +64,6 @@
     "Re-check after 1 h 复查: still gone from the list; search link still loads (HTTP 200) at Dec 9, 7:27 AM ET",
     {
      "published": null,
-     "source": "Telegram: 新唐人電視台 NTD Chinese",
-     "type": "Still covered elsewhere 其他来源仍有报道",
-     "url": "https://t.me/NTDChinese/87937"
-    },
-    {
-     "published": null,
      "source": "YouTube: BBC News 中文",
      "type": "Still covered elsewhere 其他来源仍有报道",
      "url": "https://www.youtube.com/shorts/tAyzu-Efmow"
@@ -85,6 +79,12 @@
      "source": "YouTube: 靖遠開講 唐靖遠 Tang Jingyuan",
      "type": "Still covered elsewhere 其他来源仍有报道",
      "url": "https://www.youtube.com/watch?v=YOUT-j9BJyA"
+    },
+    {
+     "published": null,
+     "source": "World Journal 世界日報 (US)",
+     "type": "Still covered elsewhere 其他来源仍有报道",
+     "url": "https://www.worldjournal.com/wj/story/121382/9931577"
     }
    ],
    "evidence_strength": "standard",
@@ -98,10 +98,10 @@
    "minutes_on_list": 125,
    "notable": true,
    "official_line": {
-    "published": "2026-12-10",
-    "source": "Shanghai Observer 上观新闻 (Jiefang Daily)",
-    "title": "“这个年纪已懂什么是杀人”，美众议员梅斯主张对梁杰财案17岁嫌犯判死刑",
-    "url": "https://www.jfdaily.com/staticsg/res/html/web/newsDetail.html?id=1228321&sid=11"
+    "published": "2026-12-10T03:32:23+00:00",
+    "source": "YouTube: 中国新闻社 China News Service",
+    "title": "“他已经17岁了，完全清楚自己在做什么” 美议员主张对梁杰财案17岁嫌犯判处死刑#usa #chinese",
+    "url": "https://www.youtube.com/shorts/090EC3GaBFI"
    },
    "official_line_zh": null,
    "peak_rank": 2,
@@ -191,9 +191,15 @@
     },
     {
      "published": null,
+     "source": "NTD 新唐人電視台",
+     "type": "Still covered elsewhere 其他来源仍有报道",
+     "url": "https://www.ntdtv.com/b5/2026/12/10/a104157886.html"
+    },
+    {
+     "published": null,
      "source": "Lianhe Zaobao 联合早报",
      "type": "Still covered elsewhere 其他来源仍有报道",
-     "url": "https://www.zaobao.com.sg/news/world/story20261210-10131653?ref=today-news-section-card-4"
+     "url": "https://www.zaobao.com.sg/news/world/story20261210-10131653?ref=today-news-section-card-5"
     },
     {
      "published": null,
@@ -219,10 +225,10 @@
    "minutes_on_list": 35,
    "notable": true,
    "official_line": {
-    "published": "2026-12-10",
-    "source": "Wen Wei Po 文匯報 (HK)",
-    "title": "黄仁勋年薪，降至1美元",
-    "url": "https://www.wenweipo.com/a/202612/10/AP6b1a03a3e4b028ec01977e9e.html"
+    "published": "2026-12-10 12:56:38",
+    "source": "Tencent News 腾讯网",
+    "title": "英伟达宣布黄仁勋基本年薪降至1美元，丧失价值上亿美元期权",
+    "url": "https://new.qq.com/rain/a/20261210A08UHI00"
    },
    "official_line_zh": null,
    "peak_rank": 2,

@@ -1,23 +1,23 @@
 {
- "generated_at_et": "2026-12-09 23:42 ET",
+ "generated_at_et": "2026-12-10 00:49 ET",
  "window_hours": 24,
  "label": "dropped off (likely censored when there is hard evidence)",
  "note": "Left a hot list from the top 10 without sliding, early for that list, still gone 1 h later. A signal, not proof. Items with hard evidence are labeled Likely censored; the rest Dropped off.",
- "count": 4,
+ "count": 5,
  "cut": {
-  "flagged": 90,
+  "flagged": 91,
   "came back once before": 3,
-  "gone under 60 min": 5,
-  "not in the top 10 when it left": 37,
+  "gone under 60 min": 8,
+  "not in the top 10 when it left": 35,
   "slid down before leaving": 3,
   "on the list a normal length of time": 21,
   "inside the list's normal rotation": 1,
-  "still on another hot list": 11,
-  "left with other flagged topics (batch drop)": 1,
+  "still on another hot list": 9,
+  "left with other flagged topics (batch drop)": 2,
   "retitled": 1,
   "topic still on the list": 3,
   "same story as a kept item": 0,
-  "kept": 4
+  "kept": 5
  },
  "items": [
   {
@@ -35,10 +35,10 @@
    "minutes_on_list": 35,
    "url": "https://www.toutiao.com/trending/7716790815410208787/",
    "official_line": {
-    "source": "Wen Wei Po 文匯報 (HK)",
-    "title": "黄仁勋年薪，降至1美元",
-    "url": "https://www.wenweipo.com/a/202612/10/AP6b1a03a3e4b028ec01977e9e.html",
-    "published": "2026-12-10"
+    "source": "Tencent News 腾讯网",
+    "title": "英伟达宣布黄仁勋基本年薪降至1美元，丧失价值上亿美元期权",
+    "url": "https://new.qq.com/rain/a/20261210A08UHI00",
+    "published": "2026-12-10 12:56:38"
    },
    "official_line_zh": null,
    "evidence": [
@@ -59,8 +59,14 @@
     },
     {
      "type": "Still covered elsewhere 其他来源仍有报道",
+     "source": "NTD 新唐人電視台",
+     "url": "https://www.ntdtv.com/b5/2026/12/10/a104157886.html",
+     "published": null
+    },
+    {
+     "type": "Still covered elsewhere 其他来源仍有报道",
      "source": "Lianhe Zaobao 联合早报",
-     "url": "https://www.zaobao.com.sg/news/world/story20261210-10131653?ref=today-news-section-card-4",
+     "url": "https://www.zaobao.com.sg/news/world/story20261210-10131653?ref=today-news-section-card-5",
      "published": null
     },
     {
@@ -73,6 +79,57 @@
      "type": "Still covered elsewhere 其他来源仍有报道",
      "source": "Business Next 數位時代",
      "url": "https://www.bnext.com.tw/article/93438/nvidia-huang-1-dollar-salary-taiwan-export-control-fines",
+     "published": null
+    }
+   ]
+  },
+  {
+   "platform": "baidu",
+   "platform_name": "Baidu 百度",
+   "title_zh": "梁杰财案嫌犯母亲法庭外大骂摄影师",
+   "title_en": "The mother of Liang Jie's suspect in the crime has been scolding the photographer outside the court.",
+   "label": "Dropped off",
+   "label_zh": "已下榜",
+   "evidence_strength": "standard",
+   "peak_rank": 2,
+   "first_seen_et": "Dec 9, 4:13 AM ET",
+   "last_seen_et": "Dec 9, 6:18 AM ET",
+   "first_missing_et": "Dec 9, 6:23 AM ET",
+   "minutes_on_list": 125,
+   "url": "https://www.baidu.com/s?wd=%E6%A2%81%E6%9D%B0%E8%B4%A2%E6%A1%88%E5%AB%8C%E7%8A%AF%E6%AF%8D%E4%BA%B2%E6%B3%95%E5%BA%AD%E5%A4%96%E5%A4%A7%E9%AA%82%E6%91%84%E5%BD%B1%E5%B8%88",
+   "official_line": {
+    "source": "YouTube: 中国新闻社 China News Service",
+    "title": "“他已经17岁了，完全清楚自己在做什么” 美议员主张对梁杰财案17岁嫌犯判处死刑#usa #chinese",
+    "url": "https://www.youtube.com/shorts/090EC3GaBFI",
+    "published": "2026-12-10T03:32:23+00:00"
+   },
+   "official_line_zh": null,
+   "evidence": [
+    "Dropped off while hot 热度高时突然消失: peak #2, last ranks #6 → #6 → #6 → #6 → #6 → #6",
+    "Re-check after 10 min 复查: still gone from the list; search link still loads (HTTP 200) at Dec 9, 6:35 AM ET",
+    "Re-check after 1 h 复查: still gone from the list; search link still loads (HTTP 200) at Dec 9, 7:27 AM ET",
+    {
+     "type": "Still covered elsewhere 其他来源仍有报道",
+     "source": "YouTube: BBC News 中文",
+     "url": "https://www.youtube.com/shorts/tAyzu-Efmow",
+     "published": null
+    },
+    {
+     "type": "Still covered elsewhere 其他来源仍有报道",
+     "source": "Telegram: 新唐人電視台 NTD Chinese",
+     "url": "https://t.me/NTDChinese/87987",
+     "published": null
+    },
+    {
+     "type": "Still covered elsewhere 其他来源仍有报道",
+     "source": "YouTube: 靖遠開講 唐靖遠 Tang Jingyuan",
+     "url": "https://www.youtube.com/watch?v=YOUT-j9BJyA",
+     "published": null
+    },
+    {
+     "type": "Still covered elsewhere 其他来源仍有报道",
+     "source": "World Journal 世界日報 (US)",
+     "url": "https://www.worldjournal.com/wj/story/121382/9931577",
      "published": null
     }
    ]
