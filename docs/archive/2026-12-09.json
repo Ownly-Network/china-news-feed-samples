@@ -1,5 +1,5 @@
 {
- "count": 6,
+ "count": 7,
  "date": "2026-12-09",
  "items": [
   {
@@ -64,12 +64,6 @@
     "Re-check after 1 h 复查: still gone from the list; search link still loads (HTTP 200) at Dec 9, 7:27 AM ET",
     {
      "published": null,
-     "source": "YouTube: BBC News 中文",
-     "type": "Still covered elsewhere 其他来源仍有报道",
-     "url": "https://www.youtube.com/shorts/tAyzu-Efmow"
-    },
-    {
-     "published": null,
      "source": "Telegram: 新唐人電視台 NTD Chinese",
      "type": "Still covered elsewhere 其他来源仍有报道",
      "url": "https://t.me/NTDChinese/87987"
@@ -94,9 +88,9 @@
     },
     {
      "published": null,
-     "source": "World Journal 世界日報 (US)",
+     "source": "Sing Tao Headline 星島頭條",
      "type": "Still covered elsewhere 其他来源仍有报道",
-     "url": "https://www.worldjournal.com/wj/story/121618/9931364"
+     "url": "https://www.stheadline.com/realtime-china/3646469/梁傑財案Azealia-Banks造謠拒道歉遭內地封殺-簡體字發文挑釁網民"
     }
    ],
    "evidence_strength": "standard",
@@ -129,7 +123,13 @@
    "evidence": [
     "Dropped off while hot 热度高时突然消失: peak #1, last ranks #1 → #1 → #1 → #1 → #1 → #1",
     "Re-check after 10 min 复查: still gone from the list; search link still loads (HTTP 200) at Dec 9, 11:19 AM ET",
-    "Re-check after 1 h 复查: still gone from the list; search link still loads (HTTP 200) at Dec 9, 12:10 PM ET"
+    "Re-check after 1 h 复查: still gone from the list; search link still loads (HTTP 200) at Dec 9, 12:10 PM ET",
+    {
+     "published": null,
+     "source": "Kanzhongguo / Secret China 看中国",
+     "type": "Still covered elsewhere 其他来源仍有报道",
+     "url": "https://www.secretchina.com/news/gb/2026/12/10/1108640.html"
+    }
    ],
    "evidence_strength": "standard",
    "first_missing_et": "Dec 9, 11:07 AM ET",
@@ -141,13 +141,8 @@
    "last_seen_et": "Dec 9, 11:02 AM ET",
    "minutes_on_list": 42,
    "notable": true,
-   "official_line": {
-    "published": "2026-12-10 08:00:16",
-    "source": "CCTV News 央视新闻 (news.cctv.com)",
-    "title": "【8点见】学生盛两碗米饭被批“重大违纪”？当地回应",
-    "url": "https://news.cctv.com/2026/12/10/ARTIlV1JXsHdx1NUbbCBMhF9261210.shtml"
-   },
-   "official_line_zh": null,
+   "official_line": "No official comment found",
+   "official_line_zh": "未找到官方回应",
    "peak_rank": 1,
    "platform": "toutiao",
    "platform_name": "Toutiao 今日头条",
@@ -197,27 +192,15 @@
     },
     {
      "published": null,
-     "source": "NTD 新唐人電視台",
-     "type": "Still covered elsewhere 其他来源仍有报道",
-     "url": "https://www.ntdtv.com/b5/2026/12/10/a104157873.html"
-    },
-    {
-     "published": null,
-     "source": "NTD 新唐人電視台",
-     "type": "Still covered elsewhere 其他来源仍有报道",
-     "url": "https://www.ntdtv.com/b5/2026/12/10/a104157886.html"
-    },
-    {
-     "published": null,
-     "source": "Lianhe Zaobao 联合早报",
-     "type": "Still covered elsewhere 其他来源仍有报道",
-     "url": "https://www.zaobao.com.sg/news/world/story20261210-10131653?ref=today-news-section-card-5"
-    },
-    {
-     "published": null,
      "source": "BBC News Chinese BBC中文",
      "type": "Still covered elsewhere 其他来源仍有报道",
      "url": "https://www.bbc.com/zhongwen/articles/c63rgyl7w73eo/trad?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "published": null,
+     "source": "World Journal 世界日報 (US)",
+     "type": "Still covered elsewhere 其他来源仍有报道",
+     "url": "https://www.worldjournal.com/wj/story/121172/9931418"
     },
     {
      "published": null,
@@ -237,10 +220,10 @@
    "minutes_on_list": 35,
    "notable": true,
    "official_line": {
-    "published": "2026-12-10 12:56:38",
-    "source": "Tencent News 腾讯网",
-    "title": "英伟达宣布黄仁勋基本年薪降至1美元，丧失价值上亿美元期权",
-    "url": "https://new.qq.com/rain/a/20261210A08UHI00"
+    "published": "2026-12-10 14:53:00",
+    "source": "Jiemian 界面新闻",
+    "title": "黄仁勋的1美元年薪背后，英伟达还有哪些麻烦？",
+    "url": "https://www.jiemian.com/article/15431113.html"
    },
    "official_line_zh": null,
    "peak_rank": 2,
@@ -250,6 +233,33 @@
    "title_en": "Jensen Huang, base annual salary down to $1.",
    "title_zh": "黄仁勋基本年薪降至1美元",
    "url": "https://www.toutiao.com/trending/7716790815410208787/"
+  },
+  {
+   "day": "2026-12-09",
+   "evidence": [
+    "Dropped off while hot 热度高时突然消失: peak #2, last ranks #2 → #2 → #2 → #2 → #2 → #2",
+    "Re-check after 10 min 复查: still gone from the list; search link still loads (HTTP 200) at Dec 9, 11:23 PM ET",
+    "Re-check after 1 h 复查: still gone from the list; search link still loads (HTTP 200) at Dec 10, 12:16 AM ET"
+   ],
+   "evidence_strength": "standard",
+   "first_missing_et": "Dec 9, 11:12 PM ET",
+   "first_missing_iso": "2026-12-09T23:12:00-05:00",
+   "first_seen_et": "Dec 9, 9:50 PM ET",
+   "key": "baidu|字节跳动8000元旧办公椅内部卖110|2026-12-09T23:12:00-05:00",
+   "label": "Dropped off",
+   "label_zh": "已下榜",
+   "last_seen_et": "Dec 9, 11:07 PM ET",
+   "minutes_on_list": 77,
+   "notable": true,
+   "official_line": "No official comment found",
+   "official_line_zh": "未找到官方回应",
+   "peak_rank": 2,
+   "platform": "baidu",
+   "platform_name": "Baidu 百度",
+   "slug": "baidu-d6b6660836f4",
+   "title_en": "ByteDance, $800,000 for the in-house sale of 110 office chairs.",
+   "title_zh": "字节跳动8000元旧办公椅内部卖110",
+   "url": "https://www.baidu.com/s?wd=%E5%AD%97%E8%8A%82%E8%B7%B3%E5%8A%A88000%E5%85%83%E6%97%A7%E5%8A%9E%E5%85%AC%E6%A4%85%E5%86%85%E9%83%A8%E5%8D%96110"
   }
  ]
 }
