@@ -141,13 +141,8 @@
    "last_seen_et": "Dec 9, 11:02 AM ET",
    "minutes_on_list": 42,
    "notable": true,
-   "official_line": {
-    "published": "2026-12-10 16:23:24",
-    "source": "The Paper 澎湃新闻",
-    "title": "“学生盛两碗饭被定性重大违纪”事件监控视频曝光？当地：系AI假视频",
-    "url": "https://www.thepaper.cn/newsDetail_forward_34668776"
-   },
-   "official_line_zh": null,
+   "official_line": "No official comment found",
+   "official_line_zh": "未找到官方回应",
    "peak_rank": 1,
    "platform": "toutiao",
    "platform_name": "Toutiao 今日头条",
@@ -218,6 +213,18 @@
      "source": "World Journal 世界日報 (US)",
      "type": "Still covered elsewhere 其他来源仍有报道",
      "url": "https://www.worldjournal.com/wj/story/121172/9931418"
+    },
+    {
+     "published": null,
+     "source": "Telegram: RFI 华语",
+     "type": "Still covered elsewhere 其他来源仍有报道",
+     "url": "https://t.me/RFI_Cn/39451"
+    },
+    {
+     "published": null,
+     "source": "DW Chinese 德国之声",
+     "type": "Still covered elsewhere 其他来源仍有报道",
+     "url": "https://www.dw.com/zh/英伟达料遭巨额罚款　黄仁勋年薪降至1美元/a-80189090?maca=chi-rss-chi-all-1127-rdf"
     }
    ],
    "evidence_strength": "standard",
@@ -231,10 +238,10 @@
    "minutes_on_list": 35,
    "notable": true,
    "official_line": {
-    "published": "2026-12-10 16:53:27",
+    "published": "2026-12-10 17:58:49",
     "source": "Tencent News 腾讯网",
-    "title": "1美元年薪换回职位，黄仁勋能换回市场信任吗？",
-    "url": "https://new.qq.com/rain/a/20261210A0BY7J00"
+    "title": "年薪砍到1美元、还丢了1.89亿美元黄仁勋复职这笔账，到底怎么算",
+    "url": "https://new.qq.com/rain/a/20261210A0CV4U00"
    },
    "official_line_zh": null,
    "peak_rank": 2,
