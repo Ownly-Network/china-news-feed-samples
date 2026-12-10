@@ -1,21 +1,21 @@
 {
- "generated_at_et": "2026-12-10 04:20 ET",
+ "generated_at_et": "2026-12-10 05:26 ET",
  "window_hours": 24,
  "label": "dropped off (likely censored when there is hard evidence)",
  "note": "Left a hot list from the top 10 without sliding, early for that list, still gone 1 h later. A signal, not proof. Items with hard evidence are labeled Likely censored; the rest Dropped off.",
  "count": 4,
  "cut": {
-  "flagged": 81,
+  "flagged": 87,
   "came back once before": 3,
-  "gone under 60 min": 6,
+  "gone under 60 min": 7,
   "not in the top 10 when it left": 24,
   "slid down before leaving": 3,
-  "on the list a normal length of time": 20,
-  "inside the list's normal rotation": 1,
-  "still on another hot list": 11,
-  "left with other flagged topics (batch drop)": 1,
+  "on the list a normal length of time": 22,
+  "inside the list's normal rotation": 2,
+  "still on another hot list": 13,
+  "left with other flagged topics (batch drop)": 2,
   "retitled": 2,
-  "topic still on the list": 6,
+  "topic still on the list": 5,
   "same story as a kept item": 0,
   "kept": 4
  },
@@ -35,10 +35,10 @@
    "minutes_on_list": 42,
    "url": "https://www.toutiao.com/trending/7717130733260754473/",
    "official_line": {
-    "source": "Tencent News 腾讯网",
-    "title": "“学生盛两碗饭被定性重大违纪”，疑似老师批评学生原视频曝光",
-    "url": "https://new.qq.com/rain/a/20261210A0BWLI00",
-    "published": "2026-12-10 16:49:02"
+    "source": "The Paper 澎湃新闻",
+    "title": "“学生盛两碗饭被定性重大违纪”事件监控视频曝光？当地：系AI假视频",
+    "url": "https://www.thepaper.cn/newsDetail_forward_34668776",
+    "published": "2026-12-10 16:23:24"
    },
    "official_line_zh": null,
    "evidence": [
@@ -67,8 +67,13 @@
    "first_missing_et": "Dec 9, 11:12 PM ET",
    "minutes_on_list": 77,
    "url": "https://www.baidu.com/s?wd=%E5%AD%97%E8%8A%82%E8%B7%B3%E5%8A%A88000%E5%85%83%E6%97%A7%E5%8A%9E%E5%85%AC%E6%A4%85%E5%86%85%E9%83%A8%E5%8D%96110",
-   "official_line": "No official comment found",
-   "official_line_zh": "未找到官方回应",
+   "official_line": {
+    "source": "Jiemian 界面新闻",
+    "title": "字节8000元旧办公椅员工内购价110元，二手平台加价转卖",
+    "url": "https://www.jiemian.com/article/15431475.html",
+    "published": "2026-12-10 17:16:00"
+   },
+   "official_line_zh": null,
    "evidence": [
     "Dropped off while hot 热度高时突然消失: peak #2, last ranks #2 → #2 → #2 → #2 → #2 → #2",
     "Re-check after 10 min 复查: still gone from the list; search link still loads (HTTP 200) at Dec 9, 11:23 PM ET",
@@ -91,9 +96,9 @@
    "url": "https://www.toutiao.com/trending/7716790815410208787/",
    "official_line": {
     "source": "Tencent News 腾讯网",
-    "title": "黄仁勋放弃1.89亿美元股权，年薪降到1美元！是个人代价还是修复信任？",
-    "url": "https://new.qq.com/rain/a/20261210A0AOQW00",
-    "published": "2026-12-10 15:18:21"
+    "title": "1美元年薪换回职位，黄仁勋能换回市场信任吗？",
+    "url": "https://new.qq.com/rain/a/20261210A0BY7J00",
+    "published": "2026-12-10 16:53:27"
    },
    "official_line_zh": null,
    "evidence": [
@@ -114,14 +119,20 @@
     },
     {
      "type": "Still covered elsewhere 其他来源仍有报道",
-     "source": "Bannedbook 禁闻网",
-     "url": "https://www.bannedbook.org/bnews/bannedvideo/20261210/2390049.html",
+     "source": "Mingjing News 明鏡網",
+     "url": "https://www.youtube.com/watch",
      "published": null
     },
     {
      "type": "Still covered elsewhere 其他来源仍有报道",
-     "source": "Mingjing News 明鏡網",
-     "url": "https://www.youtube.com/watch",
+     "source": "RFI Chinese 法广",
+     "url": "https://www.rfi.fr/cn/%E7%A7%91%E6%8A%80%E4%B8%8E%E6%96%87%E5%8C%96/20261210-%E9%BB%84%E4%BB%81%E5%8B%8B%E5%B0%86%E5%B9%B4%E8%96%AA%E9%99%8D%E8%87%B31%E7%BE%8E%E5%85%83%EF%BC%8C%E5%B9%B6%E6%94%BE%E5%BC%83%E4%BB%B7%E5%80%BC1-89%E4%BA%BF%E7%BE%8E%E5%85%83%E7%9A%84%E8%82%A1%E7%A5%A8%E5%A5%96%E5%8A%B1",
+     "published": null
+    },
+    {
+     "type": "Still covered elsewhere 其他来源仍有报道",
+     "source": "World Journal 世界日報 (US)",
+     "url": "https://www.worldjournal.com/wj/story/121172/9931418",
      "published": null
     }
    ]

@@ -142,10 +142,10 @@
    "minutes_on_list": 42,
    "notable": true,
    "official_line": {
-    "published": "2026-12-10 16:49:02",
-    "source": "Tencent News 腾讯网",
-    "title": "“学生盛两碗饭被定性重大违纪”，疑似老师批评学生原视频曝光",
-    "url": "https://new.qq.com/rain/a/20261210A0BWLI00"
+    "published": "2026-12-10 16:23:24",
+    "source": "The Paper 澎湃新闻",
+    "title": "“学生盛两碗饭被定性重大违纪”事件监控视频曝光？当地：系AI假视频",
+    "url": "https://www.thepaper.cn/newsDetail_forward_34668776"
    },
    "official_line_zh": null,
    "peak_rank": 1,
@@ -203,15 +203,21 @@
     },
     {
      "published": null,
-     "source": "Bannedbook 禁闻网",
-     "type": "Still covered elsewhere 其他来源仍有报道",
-     "url": "https://www.bannedbook.org/bnews/bannedvideo/20261210/2390049.html"
-    },
-    {
-     "published": null,
      "source": "Mingjing News 明鏡網",
      "type": "Still covered elsewhere 其他来源仍有报道",
      "url": "https://www.youtube.com/watch"
+    },
+    {
+     "published": null,
+     "source": "RFI Chinese 法广",
+     "type": "Still covered elsewhere 其他来源仍有报道",
+     "url": "https://www.rfi.fr/cn/%E7%A7%91%E6%8A%80%E4%B8%8E%E6%96%87%E5%8C%96/20261210-%E9%BB%84%E4%BB%81%E5%8B%8B%E5%B0%86%E5%B9%B4%E8%96%AA%E9%99%8D%E8%87%B31%E7%BE%8E%E5%85%83%EF%BC%8C%E5%B9%B6%E6%94%BE%E5%BC%83%E4%BB%B7%E5%80%BC1-89%E4%BA%BF%E7%BE%8E%E5%85%83%E7%9A%84%E8%82%A1%E7%A5%A8%E5%A5%96%E5%8A%B1"
+    },
+    {
+     "published": null,
+     "source": "World Journal 世界日報 (US)",
+     "type": "Still covered elsewhere 其他来源仍有报道",
+     "url": "https://www.worldjournal.com/wj/story/121172/9931418"
     }
    ],
    "evidence_strength": "standard",
@@ -225,10 +231,10 @@
    "minutes_on_list": 35,
    "notable": true,
    "official_line": {
-    "published": "2026-12-10 15:18:21",
+    "published": "2026-12-10 16:53:27",
     "source": "Tencent News 腾讯网",
-    "title": "黄仁勋放弃1.89亿美元股权，年薪降到1美元！是个人代价还是修复信任？",
-    "url": "https://new.qq.com/rain/a/20261210A0AOQW00"
+    "title": "1美元年薪换回职位，黄仁勋能换回市场信任吗？",
+    "url": "https://new.qq.com/rain/a/20261210A0BY7J00"
    },
    "official_line_zh": null,
    "peak_rank": 2,
@@ -256,8 +262,13 @@
    "last_seen_et": "Dec 9, 11:07 PM ET",
    "minutes_on_list": 77,
    "notable": true,
-   "official_line": "No official comment found",
-   "official_line_zh": "未找到官方回应",
+   "official_line": {
+    "published": "2026-12-10 17:16:00",
+    "source": "Jiemian 界面新闻",
+    "title": "字节8000元旧办公椅员工内购价110元，二手平台加价转卖",
+    "url": "https://www.jiemian.com/article/15431475.html"
+   },
+   "official_line_zh": null,
    "peak_rank": 2,
    "platform": "baidu",
    "platform_name": "Baidu 百度",
