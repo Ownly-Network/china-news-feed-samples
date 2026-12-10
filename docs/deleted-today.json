@@ -1,23 +1,23 @@
 {
- "generated_at_et": "2026-12-09 20:27 ET",
+ "generated_at_et": "2026-12-09 21:30 ET",
  "window_hours": 24,
  "label": "dropped off (likely censored when there is hard evidence)",
  "note": "Left a hot list from the top 10 without sliding, early for that list, still gone 1 h later. A signal, not proof. Items with hard evidence are labeled Likely censored; the rest Dropped off.",
- "count": 7,
+ "count": 6,
  "cut": {
-  "flagged": 92,
+  "flagged": 87,
   "came back once before": 3,
-  "gone under 60 min": 4,
-  "not in the top 10 when it left": 39,
+  "gone under 60 min": 3,
+  "not in the top 10 when it left": 38,
   "slid down before leaving": 1,
-  "on the list a normal length of time": 20,
+  "on the list a normal length of time": 19,
   "inside the list's normal rotation": 1,
-  "still on another hot list": 8,
-  "left with other flagged topics (batch drop)": 3,
+  "still on another hot list": 10,
+  "left with other flagged topics (batch drop)": 1,
   "retitled": 1,
-  "topic still on the list": 5,
+  "topic still on the list": 4,
   "same story as a kept item": 0,
-  "kept": 7
+  "kept": 6
  },
  "items": [
   {
@@ -45,57 +45,6 @@
     "Dropped off while hot 热度高时突然消失: peak #1, last ranks #1 → #1 → #1 → #1 → #1 → #1",
     "Re-check after 10 min 复查: still gone from the list; search link still loads (HTTP 200) at Dec 9, 11:19 AM ET",
     "Re-check after 1 h 复查: still gone from the list; search link still loads (HTTP 200) at Dec 9, 12:10 PM ET"
-   ]
-  },
-  {
-   "platform": "baidu",
-   "platform_name": "Baidu 百度",
-   "title_zh": "梁杰财案嫌犯母亲法庭外大骂摄影师",
-   "title_en": "The mother of Liang Jie's suspect in the crime has been scolding the photographer outside the court.",
-   "label": "Dropped off",
-   "label_zh": "已下榜",
-   "evidence_strength": "standard",
-   "peak_rank": 2,
-   "first_seen_et": "Dec 9, 4:13 AM ET",
-   "last_seen_et": "Dec 9, 6:18 AM ET",
-   "first_missing_et": "Dec 9, 6:23 AM ET",
-   "minutes_on_list": 125,
-   "url": "https://www.baidu.com/s?wd=%E6%A2%81%E6%9D%B0%E8%B4%A2%E6%A1%88%E5%AB%8C%E7%8A%AF%E6%AF%8D%E4%BA%B2%E6%B3%95%E5%BA%AD%E5%A4%96%E5%A4%A7%E9%AA%82%E6%91%84%E5%BD%B1%E5%B8%88",
-   "official_line": {
-    "source": "Shanghai Observer 上观新闻 (Jiefang Daily)",
-    "title": "“这个年纪已懂什么是杀人”，美众议员梅斯主张对梁杰财案17岁嫌犯判死刑",
-    "url": "https://www.jfdaily.com/staticsg/res/html/web/newsDetail.html?id=1228321&sid=11",
-    "published": "2026-12-10"
-   },
-   "official_line_zh": null,
-   "evidence": [
-    "Dropped off while hot 热度高时突然消失: peak #2, last ranks #6 → #6 → #6 → #6 → #6 → #6",
-    "Re-check after 10 min 复查: still gone from the list; search link still loads (HTTP 200) at Dec 9, 6:35 AM ET",
-    "Re-check after 1 h 复查: still gone from the list; search link still loads (HTTP 200) at Dec 9, 7:27 AM ET",
-    {
-     "type": "Still covered elsewhere 其他来源仍有报道",
-     "source": "Telegram: 新唐人電視台 NTD Chinese",
-     "url": "https://t.me/NTDChinese/87937",
-     "published": null
-    },
-    {
-     "type": "Still covered elsewhere 其他来源仍有报道",
-     "source": "YouTube: BBC News 中文",
-     "url": "https://www.youtube.com/shorts/tAyzu-Efmow",
-     "published": null
-    },
-    {
-     "type": "Still covered elsewhere 其他来源仍有报道",
-     "source": "Telegram: 新唐人電視台 NTD Chinese",
-     "url": "https://t.me/NTDChinese/87987",
-     "published": null
-    },
-    {
-     "type": "Still covered elsewhere 其他来源仍有报道",
-     "source": "YouTube: 靖遠開講 唐靖遠 Tang Jingyuan",
-     "url": "https://www.youtube.com/watch?v=YOUT-j9BJyA",
-     "published": null
-    }
    ]
   },
   {
@@ -177,12 +126,6 @@
     "Dropped off while hot 热度高时突然消失: peak #8, last ranks #8 → #8 → #8 → #8 → #8 → #8",
     "Re-check after 10 min 复查: still gone from the list; search link still loads (HTTP 200) at Dec 8, 11:54 PM ET",
     "Re-check after 1 h 复查: still gone from the list; search link still loads (HTTP 200) at Dec 9, 12:43 AM ET",
-    {
-     "type": "Matching entry on a censorship tracker / archive 审查追踪记录",
-     "source": "FreeWeChat 自由微信",
-     "url": "https://freewechat.com/a/MzkyMjM4NjI2OQ==/2249478176/1",
-     "published": ""
-    },
     {
      "type": "Matching entry on a censorship tracker / archive 审查追踪记录",
      "source": "China Digital Times 中国数字时代",
