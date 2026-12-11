@@ -1,0 +1,104 @@
+{
+ "count": 3,
+ "date": "2026-12-11",
+ "items": [
+  {
+   "day": "2026-12-11",
+   "evidence": [
+    "Dropped off while hot 热度高时突然消失: peak #5, last ranks #5 → #6 → #7 → #7 → #7 → #7"
+   ],
+   "evidence_strength": "standard",
+   "first_missing_et": "Dec 11, 1:50 AM ET",
+   "first_missing_iso": "2026-12-11T01:50:00-05:00",
+   "first_seen_et": "Dec 10, 11:25 PM ET",
+   "key": "baidu|女子带小13岁男友购物被夸儿子真帅|2026-12-11T01:50:00-05:00",
+   "label": "Dropped off",
+   "label_zh": "已下榜",
+   "last_seen_et": "Dec 11, 1:45 AM ET",
+   "minutes_on_list": 140,
+   "notable": false,
+   "official_line": "No official comment found",
+   "official_line_zh": "未找到官方回应",
+   "peak_rank": 5,
+   "platform": "baidu",
+   "platform_name": "Baidu 百度",
+   "slug": "baidu-b08c8510f59d",
+   "title_en": "",
+   "title_zh": "女子带小13岁男友购物被夸儿子真帅",
+   "url": "https://www.baidu.com/s?wd=%E5%A5%B3%E5%AD%90%E5%B8%A6%E5%B0%8F13%E5%B2%81%E7%94%B7%E5%8F%8B%E8%B4%AD%E7%89%A9%E8%A2%AB%E5%A4%B8%E5%84%BF%E5%AD%90%E7%9C%9F%E5%B8%85"
+  },
+  {
+   "day": "2026-12-11",
+   "evidence": [
+    "Dropped off while hot 热度高时突然消失: peak #6, last ranks #6 → #6 → #6 → #6 → #6 → #6",
+    {
+     "published": null,
+     "source": "Ming Pao 明報",
+     "type": "Still covered elsewhere 其他来源仍有报道",
+     "url": "https://news.google.com/rss/articles/CBMisAJBVV95cUxOenhtTDNyOWUyVEJCSFloMmlMUEJzV1FYaGVOcmo5U0VELUtzeU5na1gtNzdDLWlyMDFfLWxFQ2hrQzV6dkhUNFN3RGFmWkFzay0xemxWaldEVEhBc19VbFQ1cnZwYkplc1FjWGhiMUVMclpjZVJMd0ZNTm93ZDVSMUE5dTRValZFY2Q4cmNxMHBKenpNbXQ3Mlg2VFhGRzVvRWllTUdhc3NLNktOdHNGUHJvaXJES25OTGprbW9tekQyLWdWXzRBUnZuV2xsZERIc3hYNTdyWlhmR2hIN3RzczVRWEc4UzhiOExmYm0wdGlZYTRoV0Y4LWhicVJKU3EwQ3dFNzhlZUdKVFAyaG5PcURzWlk4azNEZkpuLXZITjU5Z0k5RWZIZTRPRzlYSWtt?oc=5"
+    },
+    {
+     "published": null,
+     "source": "Kanzhongguo / Secret China 看中国",
+     "type": "Still covered elsewhere 其他来源仍有报道",
+     "url": "https://www.secretchina.com/news/gb/2026/12/11/1108688.html"
+    }
+   ],
+   "evidence_strength": "standard",
+   "first_missing_et": "Dec 11, 2:35 AM ET",
+   "first_missing_iso": "2026-12-11T02:35:00-05:00",
+   "first_seen_et": "Dec 10, 11:45 PM ET",
+   "key": "baidu|宁波一厂房发生火灾致3死33伤|2026-12-11T02:35:00-05:00",
+   "label": "Dropped off",
+   "label_zh": "已下榜",
+   "last_seen_et": "Dec 11, 2:30 AM ET",
+   "minutes_on_list": 165,
+   "notable": false,
+   "official_line": {
+    "published": "2026-12-11",
+    "source": "Sina News 新浪新闻",
+    "title": "浙江宁波一厂房火灾致3死33伤",
+    "url": "https://news.sina.com.cn/c/2026-12-11/doc-inkctvii3368032.shtml"
+   },
+   "official_line_zh": null,
+   "peak_rank": 6,
+   "platform": "baidu",
+   "platform_name": "Baidu 百度",
+   "slug": "baidu-c73b58064143",
+   "title_en": "",
+   "title_zh": "宁波一厂房发生火灾致3死33伤",
+   "url": "https://www.baidu.com/s?wd=%E5%AE%81%E6%B3%A2%E4%B8%80%E5%8E%82%E6%88%BF%E5%8F%91%E7%94%9F%E7%81%AB%E7%81%BE%E8%87%B43%E6%AD%BB33%E4%BC%A4"
+  },
+  {
+   "day": "2026-12-11",
+   "evidence": [
+    "Dropped off while hot 热度高时突然消失: peak #9, last ranks #9 → #9 → #9 → #9 → #9 → #9",
+    {
+     "published": "2026-12-09T11:35:52Z",
+     "source": "China Digital Times 中国数字时代",
+     "type": "Matching entry on a censorship tracker / archive 审查追踪记录",
+     "url": "https://chinadigitaltimes.net/chinese/734823.html"
+    }
+   ],
+   "evidence_strength": "standard",
+   "first_missing_et": "Dec 11, 5:15 AM ET",
+   "first_missing_iso": "2026-12-11T05:15:00-05:00",
+   "first_seen_et": "Dec 11, 3:55 AM ET",
+   "key": "baidu|美国传奇歌手唐・麦克林因心脏病去世|2026-12-11T05:15:00-05:00",
+   "label": "Dropped off",
+   "label_zh": "已下榜",
+   "last_seen_et": "Dec 11, 5:10 AM ET",
+   "minutes_on_list": 75,
+   "notable": false,
+   "official_line": "No official comment found",
+   "official_line_zh": "未找到官方回应",
+   "peak_rank": 9,
+   "platform": "baidu",
+   "platform_name": "Baidu 百度",
+   "slug": "baidu-a19ce587ec68",
+   "title_en": "",
+   "title_zh": "美国传奇歌手唐・麦克林因心脏病去世",
+   "url": "https://www.baidu.com/s?wd=%E7%BE%8E%E5%9B%BD%E4%BC%A0%E5%A5%87%E6%AD%8C%E6%89%8B%E5%94%90%E3%83%BB%E9%BA%A6%E5%85%8B%E6%9E%97%E5%9B%A0%E5%BF%83%E8%84%8F%E7%97%85%E5%8E%BB%E4%B8%96"
+  }
+ ]
+}
