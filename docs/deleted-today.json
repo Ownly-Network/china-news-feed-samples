@@ -1,23 +1,23 @@
 {
- "generated_at_et": "2026-12-10 17:13 ET",
+ "generated_at_et": "2026-12-10 19:32 ET",
  "window_hours": 24,
  "label": "dropped off (likely censored when there is hard evidence)",
  "note": "Left a hot list from the top 10 without sliding, early for that list, still gone 1 h later. A signal, not proof. Items with hard evidence are labeled Likely censored; the rest Dropped off.",
- "count": 5,
+ "count": 4,
  "cut": {
-  "flagged": 85,
-  "came back once before": 1,
-  "gone under 60 min": 1,
-  "not in the top 10 when it left": 26,
+  "flagged": 89,
+  "came back once before": 2,
+  "gone under 60 min": 10,
+  "not in the top 10 when it left": 27,
   "slid down before leaving": 2,
-  "on the list a normal length of time": 24,
+  "on the list a normal length of time": 18,
   "inside the list's normal rotation": 5,
-  "still on another hot list": 8,
+  "still on another hot list": 7,
   "left with other flagged topics (batch drop)": 6,
   "retitled": 2,
-  "topic still on the list": 5,
+  "topic still on the list": 6,
   "same story as a kept item": 0,
-  "kept": 5
+  "kept": 4
  },
  "items": [
   {
@@ -58,9 +58,9 @@
    "url": "https://www.toutiao.com/trending/7716790815410208787/",
    "official_line": {
     "source": "Tencent News 腾讯网",
-    "title": "年薪仅1美元！黄仁勋放弃1.89亿美元奖励，仅昨天一天赚23亿美元",
-    "url": "https://new.qq.com/rain/a/20261211V0333C00",
-    "published": "2026-12-11 03:53:30"
+    "title": "英伟达CEO年薪从150万降至1美元，到底图啥？",
+    "url": "https://new.qq.com/rain/a/20261211V0251T00",
+    "published": "2026-12-11 08:00:00"
    },
    "official_line_zh": null,
    "evidence": [
@@ -125,28 +125,6 @@
      "url": "https://m.weibo.cn/search?containerid=100103type%3D1%26t%3D10%26q%3D%23%E5%A5%B3%E5%AD%90%E5%91%8A%E7%94%B7%E5%8F%8B%E5%BC%BA%E5%A5%B8%E5%90%8E%E5%A4%8D%E5%90%88%E9%81%87%E5%AE%B3%E4%B8%80%E5%AE%A1%E5%BC%80%E5%BA%AD%23&stream_entry_id=31&isnewpage=1&extparam=seat%3D1%26lcate%3D5001%26c_type%3D31%26q%3D%2523%25E5%25A5%25B3%25E5%25AD%2590%25E5%2591%258A%25E7%2594%25B7%25E5%258F%258B%25E5%25BC%25BA%25E5%25A5%25B8%25E5%2590%258E%25E5%25A4%258D%25E5%2590%2588%25E9%2581%2587%25E5%25AE%25B3%25E4%25B8%2580%25E5%25AE%25A1%25E5%25BC%2580%25E5%25BA%25AD%2523%26cate%3D5001%26dgr%3D0%26filter_type%3Drealtimehot%26stream_entry_id%3D31%26flag%3D1%26pos%3D1%26realpos%3D2%26band_rank%3D2%26display_time%3D1796894782%26pre_seqid%3D17968947826080752822138&launchid=10000360-page_H5",
      "published": "2026-12-10"
     }
-   ]
-  },
-  {
-   "platform": "zhihu",
-   "platform_name": "Zhihu 知乎",
-   "title_zh": "闹天宫时神仙打不过孙悟空，取经路上孙悟空打不过妖怪，到底是神仙放水了，还是孙悟空放水了?",
-   "title_en": "When we were at the palace, the fairy couldn't beat Sun Wukong, and the ghost couldn't beat Sun Wukong on the way.",
-   "label": "Dropped off",
-   "label_zh": "已下榜",
-   "evidence_strength": "standard",
-   "peak_rank": 9,
-   "first_seen_et": "Dec 9, 6:40 PM ET",
-   "last_seen_et": "Dec 9, 7:15 PM ET",
-   "first_missing_et": "Dec 9, 7:20 PM ET",
-   "minutes_on_list": 35,
-   "url": "https://www.zhihu.com/question/1922202699388138758",
-   "official_line": "No official comment found",
-   "official_line_zh": "未找到官方回应",
-   "evidence": [
-    "Dropped off while hot 热度高时突然消失: peak #9, last ranks #9 → #9 → #9 → #9 → #9 → #9",
-    "Re-check after 10 min 复查: still gone from the list; link check inconclusive at Dec 9, 7:38 PM ET",
-    "Re-check after 1 h 复查: still gone from the list; link check inconclusive at Dec 9, 8:23 PM ET"
    ]
   },
   {
