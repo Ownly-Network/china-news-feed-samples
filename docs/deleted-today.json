@@ -1,23 +1,23 @@
 {
- "generated_at_et": "2026-12-10 19:32 ET",
+ "generated_at_et": "2026-12-10 21:11 ET",
  "window_hours": 24,
  "label": "dropped off (likely censored when there is hard evidence)",
  "note": "Left a hot list from the top 10 without sliding, early for that list, still gone 1 h later. A signal, not proof. Items with hard evidence are labeled Likely censored; the rest Dropped off.",
- "count": 4,
+ "count": 3,
  "cut": {
-  "flagged": 89,
+  "flagged": 87,
   "came back once before": 2,
-  "gone under 60 min": 10,
-  "not in the top 10 when it left": 27,
+  "gone under 60 min": 1,
+  "not in the top 10 when it left": 33,
   "slid down before leaving": 2,
   "on the list a normal length of time": 18,
   "inside the list's normal rotation": 5,
   "still on another hot list": 7,
-  "left with other flagged topics (batch drop)": 6,
-  "retitled": 2,
+  "left with other flagged topics (batch drop)": 7,
+  "retitled": 3,
   "topic still on the list": 6,
   "same story as a kept item": 0,
-  "kept": 4
+  "kept": 3
  },
  "items": [
   {
@@ -40,63 +40,6 @@
     "Dropped off while hot 热度高时突然消失: peak #2, last ranks #2 → #2 → #2 → #2 → #2 → #2",
     "Re-check after 10 min 复查: still gone from the list; search link still loads (HTTP 200) at Dec 9, 11:23 PM ET",
     "Re-check after 1 h 复查: still gone from the list; search link still loads (HTTP 200) at Dec 10, 12:16 AM ET"
-   ]
-  },
-  {
-   "platform": "toutiao",
-   "platform_name": "Toutiao 今日头条",
-   "title_zh": "黄仁勋基本年薪降至1美元",
-   "title_en": "Jensen Huang, base annual salary down to $1.",
-   "label": "Dropped off",
-   "label_zh": "已下榜",
-   "evidence_strength": "standard",
-   "peak_rank": 2,
-   "first_seen_et": "Dec 9, 7:55 PM ET",
-   "last_seen_et": "Dec 9, 8:30 PM ET",
-   "first_missing_et": "Dec 9, 8:32 PM ET",
-   "minutes_on_list": 35,
-   "url": "https://www.toutiao.com/trending/7716790815410208787/",
-   "official_line": {
-    "source": "Tencent News 腾讯网",
-    "title": "英伟达CEO年薪从150万降至1美元，到底图啥？",
-    "url": "https://new.qq.com/rain/a/20261211V0251T00",
-    "published": "2026-12-11 08:00:00"
-   },
-   "official_line_zh": null,
-   "evidence": [
-    "Dropped off while hot 热度高时突然消失: peak #2, last ranks #4 → #2 → #2 → #2 → #2 → #2",
-    "Re-check after 10 min 复查: still gone from the list; search link still loads (HTTP 200) at Dec 9, 9:04 PM ET",
-    "Re-check after 1 h 复查: still gone from the list; search link still loads (HTTP 200) at Dec 9, 9:32 PM ET",
-    {
-     "type": "Still covered elsewhere 其他来源仍有报道",
-     "source": "BBC News Chinese BBC中文",
-     "url": "https://www.bbc.com/zhongwen/articles/c63rgyl7w73eo/trad?at_medium=RSS&at_campaign=rss",
-     "published": null
-    },
-    {
-     "type": "Still covered elsewhere 其他来源仍有报道",
-     "source": "RFI Chinese 法广",
-     "url": "https://www.rfi.fr/cn/%E7%A7%91%E6%8A%80%E4%B8%8E%E6%96%87%E5%8C%96/20261210-%E9%BB%84%E4%BB%81%E5%8B%8B%E5%B0%86%E5%B9%B4%E8%96%AA%E9%99%8D%E8%87%B31%E7%BE%8E%E5%85%83%EF%BC%8C%E5%B9%B6%E6%94%BE%E5%BC%83%E4%BB%B7%E5%80%BC1-89%E4%BA%BF%E7%BE%8E%E5%85%83%E7%9A%84%E8%82%A1%E7%A5%A8%E5%A5%96%E5%8A%B1",
-     "published": null
-    },
-    {
-     "type": "Still covered elsewhere 其他来源仍有报道",
-     "source": "Telegram: RFI 华语",
-     "url": "https://t.me/RFI_Cn/39451",
-     "published": null
-    },
-    {
-     "type": "Still covered elsewhere 其他来源仍有报道",
-     "source": "DW Chinese 德国之声",
-     "url": "https://www.dw.com/zh/英伟达料遭巨额罚款　黄仁勋年薪降至1美元/a-80189090?maca=chi-rss-chi-all-1127-rdf",
-     "published": null
-    },
-    {
-     "type": "Still covered elsewhere 其他来源仍有报道",
-     "source": "NZ Chinese Herald 新西兰中文先驱报",
-     "url": "https://www.chineseherald.co.nz/news/property/nvidia-ceo-jensen-huang-one-dollar-salary/",
-     "published": null
-    }
    ]
   },
   {
