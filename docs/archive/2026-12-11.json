@@ -1,11 +1,13 @@
 {
- "count": 3,
+ "count": 4,
  "date": "2026-12-11",
  "items": [
   {
    "day": "2026-12-11",
    "evidence": [
-    "Dropped off while hot 热度高时突然消失: peak #5, last ranks #5 → #6 → #7 → #7 → #7 → #7"
+    "Dropped off while hot 热度高时突然消失: peak #5, last ranks #5 → #6 → #7 → #7 → #7 → #7",
+    "Re-check after 10 min 复查: still gone from the list; search link still loads (HTTP 200) at Dec 11, 7:13 AM ET",
+    "Re-check after 1 h 复查: still gone from the list; search link still loads (HTTP 200) at Dec 11, 7:14 AM ET"
    ],
    "evidence_strength": "standard",
    "first_missing_et": "Dec 11, 1:50 AM ET",
@@ -23,14 +25,48 @@
    "platform": "baidu",
    "platform_name": "Baidu 百度",
    "slug": "baidu-b08c8510f59d",
-   "title_en": "",
+   "title_en": "A girl with a 13-year-old boyfriend is so handsome.",
    "title_zh": "女子带小13岁男友购物被夸儿子真帅",
    "url": "https://www.baidu.com/s?wd=%E5%A5%B3%E5%AD%90%E5%B8%A6%E5%B0%8F13%E5%B2%81%E7%94%B7%E5%8F%8B%E8%B4%AD%E7%89%A9%E8%A2%AB%E5%A4%B8%E5%84%BF%E5%AD%90%E7%9C%9F%E5%B8%85"
   },
   {
    "day": "2026-12-11",
    "evidence": [
+    "Dropped off while hot 热度高时突然消失: peak #6, last ranks #8 → #6 → #6 → #6 → #6 → #6",
+    "Re-check after 10 min 复查: still gone from the list; search link still loads (HTTP 200) at Dec 11, 7:14 AM ET",
+    "Re-check after 1 h 复查: still gone from the list; search link still loads (HTTP 200) at Dec 11, 7:14 AM ET"
+   ],
+   "evidence_strength": "standard",
+   "first_missing_et": "Dec 11, 1:55 AM ET",
+   "first_missing_iso": "2026-12-11T01:55:00-05:00",
+   "first_seen_et": "Dec 11, 12:25 AM ET",
+   "key": "baidu|GTA6夺年度游戏等8大奖项|2026-12-11T01:55:00-05:00",
+   "label": "Dropped off",
+   "label_zh": "已下榜",
+   "last_seen_et": "Dec 11, 1:50 AM ET",
+   "minutes_on_list": 85,
+   "notable": false,
+   "official_line": {
+    "published": "2026-12-11T07:23:04Z",
+    "source": "36Kr",
+    "title": "对话鹰角CEO丨拿下Google Play年度游戏，对终末地来说只是开始",
+    "url": "https://36kr.com/p/4107346188305928?f=rss"
+   },
+   "official_line_zh": null,
+   "peak_rank": 6,
+   "platform": "baidu",
+   "platform_name": "Baidu 百度",
+   "slug": "baidu-8140ef9dbd2f",
+   "title_en": "Eight prizes for the annual game of the GTA6",
+   "title_zh": "GTA6夺年度游戏等8大奖项",
+   "url": "https://www.baidu.com/s?wd=GTA6%E5%A4%BA%E5%B9%B4%E5%BA%A6%E6%B8%B8%E6%88%8F%E7%AD%898%E5%A4%A7%E5%A5%96%E9%A1%B9"
+  },
+  {
+   "day": "2026-12-11",
+   "evidence": [
     "Dropped off while hot 热度高时突然消失: peak #6, last ranks #6 → #6 → #6 → #6 → #6 → #6",
+    "Re-check after 10 min 复查: still gone from the list; search link still loads (HTTP 200) at Dec 11, 7:14 AM ET",
+    "Re-check after 1 h 复查: still gone from the list; search link still loads (HTTP 200) at Dec 11, 7:17 AM ET",
     {
      "published": null,
      "source": "Ming Pao 明報",
@@ -65,7 +101,7 @@
    "platform": "baidu",
    "platform_name": "Baidu 百度",
    "slug": "baidu-c73b58064143",
-   "title_en": "",
+   "title_en": "Fire at Ningbo One plant, 3 dead and 33 wounded.",
    "title_zh": "宁波一厂房发生火灾致3死33伤",
    "url": "https://www.baidu.com/s?wd=%E5%AE%81%E6%B3%A2%E4%B8%80%E5%8E%82%E6%88%BF%E5%8F%91%E7%94%9F%E7%81%AB%E7%81%BE%E8%87%B43%E6%AD%BB33%E4%BC%A4"
   },
@@ -73,6 +109,8 @@
    "day": "2026-12-11",
    "evidence": [
     "Dropped off while hot 热度高时突然消失: peak #9, last ranks #9 → #9 → #9 → #9 → #9 → #9",
+    "Re-check after 10 min 复查: still gone from the list; search link still loads (HTTP 200) at Dec 11, 7:29 AM ET",
+    "Re-check after 1 h 复查: still gone from the list; search link still loads (HTTP 200) at Dec 11, 7:52 AM ET",
     {
      "published": "2026-12-09T11:35:52Z",
      "source": "China Digital Times 中国数字时代",
@@ -96,7 +134,7 @@
    "platform": "baidu",
    "platform_name": "Baidu 百度",
    "slug": "baidu-a19ce587ec68",
-   "title_en": "",
+   "title_en": "American legend Don McLean died of a heart attack.",
    "title_zh": "美国传奇歌手唐・麦克林因心脏病去世",
    "url": "https://www.baidu.com/s?wd=%E7%BE%8E%E5%9B%BD%E4%BC%A0%E5%A5%87%E6%AD%8C%E6%89%8B%E5%94%90%E3%83%BB%E9%BA%A6%E5%85%8B%E6%9E%97%E5%9B%A0%E5%BF%83%E8%84%8F%E7%97%85%E5%8E%BB%E4%B8%96"
   }

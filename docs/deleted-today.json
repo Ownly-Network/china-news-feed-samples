@@ -1,30 +1,30 @@
 {
- "generated_at_et": "2026-12-11 06:40 ET",
+ "generated_at_et": "2026-12-11 07:56 ET",
  "window_hours": 24,
  "label": "dropped off (likely censored when there is hard evidence)",
  "note": "Left a hot list from the top 10 without sliding, early for that list, still gone 1 h later. A signal, not proof. Items with hard evidence are labeled Likely censored; the rest Dropped off.",
- "count": 4,
+ "count": 5,
  "cut": {
-  "flagged": 75,
+  "flagged": 72,
   "came back once before": 2,
-  "gone under 60 min": 4,
+  "gone under 60 min": 3,
   "not in the top 10 when it left": 34,
   "slid down before leaving": 0,
-  "on the list a normal length of time": 14,
-  "inside the list's normal rotation": 3,
+  "on the list a normal length of time": 11,
+  "inside the list's normal rotation": 2,
   "still on another hot list": 3,
-  "left with other flagged topics (batch drop)": 3,
+  "left with other flagged topics (batch drop)": 4,
   "retitled": 3,
-  "topic still on the list": 3,
-  "same story as a kept item": 2,
-  "kept": 4
+  "topic still on the list": 4,
+  "same story as a kept item": 1,
+  "kept": 5
  },
  "items": [
   {
    "platform": "baidu",
    "platform_name": "Baidu 百度",
    "title_zh": "女子带小13岁男友购物被夸儿子真帅",
-   "title_en": "",
+   "title_en": "A girl with a 13-year-old boyfriend is so handsome.",
    "label": "Dropped off",
    "label_zh": "已下榜",
    "evidence_strength": "standard",
@@ -37,14 +37,16 @@
    "official_line": "No official comment found",
    "official_line_zh": "未找到官方回应",
    "evidence": [
-    "Dropped off while hot 热度高时突然消失: peak #5, last ranks #5 → #6 → #7 → #7 → #7 → #7"
+    "Dropped off while hot 热度高时突然消失: peak #5, last ranks #5 → #6 → #7 → #7 → #7 → #7",
+    "Re-check after 10 min 复查: still gone from the list; search link still loads (HTTP 200) at Dec 11, 7:13 AM ET",
+    "Re-check after 1 h 复查: still gone from the list; search link still loads (HTTP 200) at Dec 11, 7:14 AM ET"
    ]
   },
   {
    "platform": "baidu",
    "platform_name": "Baidu 百度",
    "title_zh": "宁波一厂房发生火灾致3死33伤",
-   "title_en": "",
+   "title_en": "Fire at Ningbo One plant, 3 dead and 33 wounded.",
    "label": "Dropped off",
    "label_zh": "已下榜",
    "evidence_strength": "standard",
@@ -63,6 +65,8 @@
    "official_line_zh": null,
    "evidence": [
     "Dropped off while hot 热度高时突然消失: peak #6, last ranks #6 → #6 → #6 → #6 → #6 → #6",
+    "Re-check after 10 min 复查: still gone from the list; search link still loads (HTTP 200) at Dec 11, 7:14 AM ET",
+    "Re-check after 1 h 复查: still gone from the list; search link still loads (HTTP 200) at Dec 11, 7:17 AM ET",
     {
      "type": "Still covered elsewhere 其他来源仍有报道",
      "source": "Ming Pao 明報",
@@ -80,8 +84,35 @@
   {
    "platform": "baidu",
    "platform_name": "Baidu 百度",
+   "title_zh": "GTA6夺年度游戏等8大奖项",
+   "title_en": "Eight prizes for the annual game of the GTA6",
+   "label": "Dropped off",
+   "label_zh": "已下榜",
+   "evidence_strength": "standard",
+   "peak_rank": 6,
+   "first_seen_et": "Dec 11, 12:25 AM ET",
+   "last_seen_et": "Dec 11, 1:50 AM ET",
+   "first_missing_et": "Dec 11, 1:55 AM ET",
+   "minutes_on_list": 85,
+   "url": "https://www.baidu.com/s?wd=GTA6%E5%A4%BA%E5%B9%B4%E5%BA%A6%E6%B8%B8%E6%88%8F%E7%AD%898%E5%A4%A7%E5%A5%96%E9%A1%B9",
+   "official_line": {
+    "source": "36Kr",
+    "title": "对话鹰角CEO丨拿下Google Play年度游戏，对终末地来说只是开始",
+    "url": "https://36kr.com/p/4107346188305928?f=rss",
+    "published": "2026-12-11T07:23:04Z"
+   },
+   "official_line_zh": null,
+   "evidence": [
+    "Dropped off while hot 热度高时突然消失: peak #6, last ranks #8 → #6 → #6 → #6 → #6 → #6",
+    "Re-check after 10 min 复查: still gone from the list; search link still loads (HTTP 200) at Dec 11, 7:14 AM ET",
+    "Re-check after 1 h 复查: still gone from the list; search link still loads (HTTP 200) at Dec 11, 7:14 AM ET"
+   ]
+  },
+  {
+   "platform": "baidu",
+   "platform_name": "Baidu 百度",
    "title_zh": "美国传奇歌手唐・麦克林因心脏病去世",
-   "title_en": "",
+   "title_en": "American legend Don McLean died of a heart attack.",
    "label": "Dropped off",
    "label_zh": "已下榜",
    "evidence_strength": "standard",
@@ -95,6 +126,8 @@
    "official_line_zh": "未找到官方回应",
    "evidence": [
     "Dropped off while hot 热度高时突然消失: peak #9, last ranks #9 → #9 → #9 → #9 → #9 → #9",
+    "Re-check after 10 min 复查: still gone from the list; search link still loads (HTTP 200) at Dec 11, 7:29 AM ET",
+    "Re-check after 1 h 复查: still gone from the list; search link still loads (HTTP 200) at Dec 11, 7:52 AM ET",
     {
      "type": "Matching entry on a censorship tracker / archive 审查追踪记录",
      "source": "China Digital Times 中国数字时代",
