@@ -1,47 +1,25 @@
 {
- "generated_at_et": "2026-12-12 09:49 ET",
+ "generated_at_et": "2026-12-12 10:53 ET",
  "window_hours": 24,
  "label": "dropped off (likely censored when there is hard evidence)",
  "note": "Left a hot list from the top 10 without sliding, early for that list, still gone 1 h later. A signal, not proof. Items with hard evidence are labeled Likely censored; the rest Dropped off.",
- "count": 3,
+ "count": 2,
  "cut": {
-  "flagged": 71,
-  "came back once before": 2,
-  "gone under 60 min": 0,
-  "not in the top 10 when it left": 29,
+  "flagged": 70,
+  "came back once before": 3,
+  "gone under 60 min": 4,
+  "not in the top 10 when it left": 24,
   "slid down before leaving": 0,
   "on the list a normal length of time": 17,
   "inside the list's normal rotation": 0,
-  "still on another hot list": 5,
-  "left with other flagged topics (batch drop)": 6,
-  "retitled": 1,
-  "topic still on the list": 8,
+  "still on another hot list": 4,
+  "left with other flagged topics (batch drop)": 7,
+  "retitled": 2,
+  "topic still on the list": 7,
   "same story as a kept item": 0,
-  "kept": 3
+  "kept": 2
  },
  "items": [
-  {
-   "platform": "baidu",
-   "platform_name": "Baidu 百度",
-   "title_zh": "“老师难当”",
-   "title_en": "\"Students are tough.\"",
-   "label": "Dropped off",
-   "label_zh": "已下榜",
-   "evidence_strength": "standard",
-   "peak_rank": 4,
-   "first_seen_et": "Dec 11, 8:05 AM ET",
-   "last_seen_et": "Dec 11, 10:45 AM ET",
-   "first_missing_et": "Dec 11, 10:50 AM ET",
-   "minutes_on_list": 160,
-   "url": "https://www.baidu.com/s?wd=%E2%80%9C%E8%80%81%E5%B8%88%E9%9A%BE%E5%BD%93%E2%80%9D",
-   "official_line": "No official comment found",
-   "official_line_zh": "未找到官方回应",
-   "evidence": [
-    "Dropped off while hot 热度高时突然消失: peak #4, last ranks #4 → #4 → #4 → #4 → #4 → #4",
-    "Re-check after 10 min 复查: still gone from the list; search link still loads (HTTP 200) at Dec 11, 4:41 PM ET",
-    "Re-check after 1 h 复查: still gone from the list; search link still loads (HTTP 200) at Dec 11, 5:25 PM ET"
-   ]
-  },
   {
    "platform": "baidu",
    "platform_name": "Baidu 百度",
