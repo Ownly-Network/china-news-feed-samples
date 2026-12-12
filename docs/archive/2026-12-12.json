@@ -1,0 +1,60 @@
+{
+ "count": 2,
+ "date": "2026-12-12",
+ "items": [
+  {
+   "day": "2026-12-12",
+   "evidence": [
+    "Dropped off while hot 热度高时突然消失: peak #9, last ranks #14 → #16 → #15 → #14 → #14 → #9",
+    "Re-check after 10 min 复查: still gone from the list; search link still loads (HTTP 200) at Dec 12, 7:26 AM ET",
+    "Re-check after 1 h 复查: still gone from the list; search link still loads (HTTP 200) at Dec 12, 7:27 AM ET"
+   ],
+   "evidence_strength": "standard",
+   "first_missing_et": "Dec 12, 12:10 AM ET",
+   "first_missing_iso": "2026-12-12T00:10:00-05:00",
+   "first_seen_et": "Dec 11, 10:41 PM ET",
+   "key": "baidu|女司机高速逆行狂飙50公里 获刑3年|2026-12-12T00:10:00-05:00",
+   "label": "Dropped off",
+   "label_zh": "已下榜",
+   "last_seen_et": "Dec 12, 12:05 AM ET",
+   "minutes_on_list": 84,
+   "notable": false,
+   "official_line": "No official comment found",
+   "official_line_zh": "未找到官方回应",
+   "peak_rank": 9,
+   "platform": "baidu",
+   "platform_name": "Baidu 百度",
+   "slug": "baidu-1936b2327278",
+   "title_en": "The female driver was 50 kilometers away, sentenced to three years' imprisonment.",
+   "title_zh": "女司机高速逆行狂飙50公里 获刑3年",
+   "url": "https://www.baidu.com/s?wd=%E5%A5%B3%E5%8F%B8%E6%9C%BA%E9%AB%98%E9%80%9F%E9%80%86%E8%A1%8C%E7%8B%82%E9%A3%9950%E5%85%AC%E9%87%8C+%E8%8E%B7%E5%88%913%E5%B9%B4"
+  },
+  {
+   "day": "2026-12-12",
+   "evidence": [
+    "Dropped off while hot 热度高时突然消失: peak #9, last ranks #9 → #9 → #9 → #9 → #9 → #9",
+    "Re-check after 10 min 复查: still gone from the list; search link still loads (HTTP 200) at Dec 12, 7:33 AM ET",
+    "Re-check after 1 h 复查: still gone from the list; search link still loads (HTTP 200) at Dec 12, 8:12 AM ET"
+   ],
+   "evidence_strength": "standard",
+   "first_missing_et": "Dec 12, 3:55 AM ET",
+   "first_missing_iso": "2026-12-12T03:55:00-05:00",
+   "first_seen_et": "Dec 12, 3:05 AM ET",
+   "key": "baidu|GPT6.3重建《清明上河图》|2026-12-12T03:55:00-05:00",
+   "label": "Dropped off",
+   "label_zh": "已下榜",
+   "last_seen_et": "Dec 12, 3:50 AM ET",
+   "minutes_on_list": 45,
+   "notable": false,
+   "official_line": "No official comment found",
+   "official_line_zh": "未找到官方回应",
+   "peak_rank": 9,
+   "platform": "baidu",
+   "platform_name": "Baidu 百度",
+   "slug": "baidu-64097fb566aa",
+   "title_en": "GPT 6.3 Reconstructing the Qingming River Map",
+   "title_zh": "GPT6.3重建《清明上河图》",
+   "url": "https://www.baidu.com/s?wd=GPT6.3%E9%87%8D%E5%BB%BA%E3%80%8A%E6%B8%85%E6%98%8E%E4%B8%8A%E6%B2%B3%E5%9B%BE%E3%80%8B"
+  }
+ ]
+}
