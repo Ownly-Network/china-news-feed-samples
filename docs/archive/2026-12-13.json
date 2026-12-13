@@ -34,25 +34,7 @@
    "evidence": [
     "Dropped off while hot 热度高时突然消失: peak #6, last ranks #6 → #6 → #6 → #6 → #6 → #6",
     "Re-check after 10 min 复查: still gone from the list; search link still loads (HTTP 200) at Dec 13, 7:27 AM ET",
-    "Re-check after 1 h 复查: still gone from the list; search link still loads (HTTP 200) at Dec 13, 7:31 AM ET",
-    {
-     "published": null,
-     "source": "Lianhe Zaobao 联合早报",
-     "type": "Still covered elsewhere 其他来源仍有报道",
-     "url": "https://www.zaobao.com.sg/news/singapore/story20261213-10148126?ref=today-news-section-card-7"
-    },
-    {
-     "published": null,
-     "source": "8world News 8视界",
-     "type": "Still covered elsewhere 其他来源仍有报道",
-     "url": "https://www.8world.com/singapore/greenmead-ave-housebreaking-cases-3368606"
-    },
-    {
-     "published": null,
-     "source": "YouTube: 联合早报 zaobao.sg",
-     "type": "Still covered elsewhere 其他来源仍有报道",
-     "url": "https://www.youtube.com/shorts/JX46jESUPzU"
-    }
+    "Re-check after 1 h 复查: still gone from the list; search link still loads (HTTP 200) at Dec 13, 7:31 AM ET"
    ],
    "evidence_strength": "standard",
    "first_missing_et": "Dec 13, 1:55 AM ET",

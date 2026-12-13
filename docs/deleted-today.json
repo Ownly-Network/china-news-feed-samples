@@ -1,23 +1,23 @@
 {
- "generated_at_et": "2026-12-13 09:38 ET",
+ "generated_at_et": "2026-12-13 10:45 ET",
  "window_hours": 24,
  "label": "dropped off (likely censored when there is hard evidence)",
  "note": "Left a hot list from the top 10 without sliding, early for that list, still gone 1 h later. A signal, not proof. Items with hard evidence are labeled Likely censored; the rest Dropped off.",
- "count": 5,
+ "count": 4,
  "cut": {
-  "flagged": 77,
+  "flagged": 74,
   "came back once before": 4,
-  "gone under 60 min": 6,
-  "not in the top 10 when it left": 26,
+  "gone under 60 min": 1,
+  "not in the top 10 when it left": 27,
   "slid down before leaving": 1,
-  "on the list a normal length of time": 23,
+  "on the list a normal length of time": 25,
   "inside the list's normal rotation": 1,
-  "still on another hot list": 6,
+  "still on another hot list": 5,
   "left with other flagged topics (batch drop)": 4,
-  "retitled": 0,
+  "retitled": 1,
   "topic still on the list": 1,
   "same story as a kept item": 0,
-  "kept": 5
+  "kept": 4
  },
  "items": [
   {
@@ -45,39 +45,6 @@
   {
    "platform": "toutiao",
    "platform_name": "Toutiao 今日头条",
-   "title_zh": "马斯克与前女友争夺儿子抚养权",
-   "title_en": "Musk versus his ex-girlfriend for custody of his son.",
-   "label": "Dropped off",
-   "label_zh": "已下榜",
-   "evidence_strength": "standard",
-   "peak_rank": 5,
-   "first_seen_et": "Dec 12, 8:35 AM ET",
-   "last_seen_et": "Dec 12, 9:50 AM ET",
-   "first_missing_et": "Dec 12, 9:55 AM ET",
-   "minutes_on_list": 75,
-   "url": "https://www.toutiao.com/trending/7718288981510930995/",
-   "official_line": {
-    "source": "Tencent News 腾讯网",
-    "title": "为了儿子抚养权世界首富马斯克也硬不起来了，与28岁网红对簿公堂马斯克在推特上主动约她生娃！可怜天下父母心！",
-    "url": "https://new.qq.com/rain/a/20261213A0BRZC00",
-    "published": "2026-12-13 19:53:49"
-   },
-   "official_line_zh": null,
-   "evidence": [
-    "Dropped off while hot 热度高时突然消失: peak #5, last ranks #6 → #6 → #8 → #8 → #9 → #9",
-    "Re-check after 10 min 复查: still gone from the list; link check inconclusive at Dec 12, 10:12 AM ET",
-    "Re-check after 1 h 复查: still gone from the list; search link still loads (HTTP 200) at Dec 12, 11:02 AM ET",
-    {
-     "type": "Still covered elsewhere 其他来源仍有报道",
-     "source": "Sing Tao Daily Europe 星島日報 (歐洲版)",
-     "url": "https://www.singtao.co.uk/2026-12-12/%e9%a6%ac%e6%96%af%e5%85%8b%e7%88%ad%e6%92%ab%e9%a4%8a%e6%ac%8a%e6%a1%88%e3%80%8c%e5%b7%b2%e8%a7%a3%e6%b1%ba%e3%80%8d-%e8%88%87%e7%b6%b2%e7%b4%85%e4%bd%9c%e5%ae%b6%e8%81%96%e5%85%8b%e8%90%8a%e7%88%be/4770137",
-     "published": null
-    }
-   ]
-  },
-  {
-   "platform": "toutiao",
-   "platform_name": "Toutiao 今日头条",
    "title_zh": "45岁男子在公厕去世65小时后被发现",
    "title_en": "A 45-year-old man was found dead in the public toilet for 65 hours.",
    "label": "Dropped off",
@@ -94,25 +61,7 @@
    "evidence": [
     "Dropped off while hot 热度高时突然消失: peak #6, last ranks #6 → #6 → #6 → #6 → #6 → #6",
     "Re-check after 10 min 复查: still gone from the list; search link still loads (HTTP 200) at Dec 13, 7:27 AM ET",
-    "Re-check after 1 h 复查: still gone from the list; search link still loads (HTTP 200) at Dec 13, 7:31 AM ET",
-    {
-     "type": "Still covered elsewhere 其他来源仍有报道",
-     "source": "Lianhe Zaobao 联合早报",
-     "url": "https://www.zaobao.com.sg/news/singapore/story20261213-10148126?ref=today-news-section-card-7",
-     "published": null
-    },
-    {
-     "type": "Still covered elsewhere 其他来源仍有报道",
-     "source": "8world News 8视界",
-     "url": "https://www.8world.com/singapore/greenmead-ave-housebreaking-cases-3368606",
-     "published": null
-    },
-    {
-     "type": "Still covered elsewhere 其他来源仍有报道",
-     "source": "YouTube: 联合早报 zaobao.sg",
-     "url": "https://www.youtube.com/shorts/JX46jESUPzU",
-     "published": null
-    }
+    "Re-check after 1 h 复查: still gone from the list; search link still loads (HTTP 200) at Dec 13, 7:31 AM ET"
    ]
   },
   {
