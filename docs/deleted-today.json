@@ -1,21 +1,21 @@
 {
- "generated_at_et": "2026-12-13 07:23 ET",
+ "generated_at_et": "2026-12-13 09:38 ET",
  "window_hours": 24,
  "label": "dropped off (likely censored when there is hard evidence)",
  "note": "Left a hot list from the top 10 without sliding, early for that list, still gone 1 h later. A signal, not proof. Items with hard evidence are labeled Likely censored; the rest Dropped off.",
  "count": 5,
  "cut": {
-  "flagged": 67,
+  "flagged": 77,
   "came back once before": 4,
-  "gone under 60 min": 5,
-  "not in the top 10 when it left": 24,
+  "gone under 60 min": 6,
+  "not in the top 10 when it left": 26,
   "slid down before leaving": 1,
-  "on the list a normal length of time": 18,
+  "on the list a normal length of time": 23,
   "inside the list's normal rotation": 1,
-  "still on another hot list": 4,
-  "left with other flagged topics (batch drop)": 5,
+  "still on another hot list": 6,
+  "left with other flagged topics (batch drop)": 4,
   "retitled": 0,
-  "topic still on the list": 0,
+  "topic still on the list": 1,
   "same story as a kept item": 0,
   "kept": 5
  },
@@ -92,14 +92,34 @@
    "official_line": "No official comment found",
    "official_line_zh": "未找到官方回应",
    "evidence": [
-    "Dropped off while hot 热度高时突然消失: peak #6, last ranks #6 → #6 → #6 → #6 → #6 → #6"
+    "Dropped off while hot 热度高时突然消失: peak #6, last ranks #6 → #6 → #6 → #6 → #6 → #6",
+    "Re-check after 10 min 复查: still gone from the list; search link still loads (HTTP 200) at Dec 13, 7:27 AM ET",
+    "Re-check after 1 h 复查: still gone from the list; search link still loads (HTTP 200) at Dec 13, 7:31 AM ET",
+    {
+     "type": "Still covered elsewhere 其他来源仍有报道",
+     "source": "Lianhe Zaobao 联合早报",
+     "url": "https://www.zaobao.com.sg/news/singapore/story20261213-10148126?ref=today-news-section-card-7",
+     "published": null
+    },
+    {
+     "type": "Still covered elsewhere 其他来源仍有报道",
+     "source": "8world News 8视界",
+     "url": "https://www.8world.com/singapore/greenmead-ave-housebreaking-cases-3368606",
+     "published": null
+    },
+    {
+     "type": "Still covered elsewhere 其他来源仍有报道",
+     "source": "YouTube: 联合早报 zaobao.sg",
+     "url": "https://www.youtube.com/shorts/JX46jESUPzU",
+     "published": null
+    }
    ]
   },
   {
    "platform": "baidu",
    "platform_name": "Baidu 百度",
    "title_zh": "这就是89年前的南京",
-   "title_en": "",
+   "title_en": "This is Nanking, 89 years ago.",
    "label": "Dropped off",
    "label_zh": "已下榜",
    "evidence_strength": "standard",
@@ -112,14 +132,16 @@
    "official_line": "No official comment found",
    "official_line_zh": "未找到官方回应",
    "evidence": [
-    "Dropped off while hot 热度高时突然消失: peak #8, last ranks #9 → #9 → #9 → #17 → #9 → #8"
+    "Dropped off while hot 热度高时突然消失: peak #8, last ranks #9 → #9 → #9 → #17 → #9 → #8",
+    "Re-check after 10 min 复查: still gone from the list; search link still loads (HTTP 200) at Dec 13, 7:31 AM ET",
+    "Re-check after 1 h 复查: still gone from the list; search link still loads (HTTP 200) at Dec 13, 8:08 AM ET"
    ]
   },
   {
    "platform": "baidu",
    "platform_name": "Baidu 百度",
    "title_zh": "小罗伯特唐尼第一个拥抱刘思慕",
-   "title_en": "",
+   "title_en": "Little Robert Donny was the first to embrace Liu Si Mu.",
    "label": "Dropped off",
    "label_zh": "已下榜",
    "evidence_strength": "standard",
@@ -132,7 +154,9 @@
    "official_line": "No official comment found",
    "official_line_zh": "未找到官方回应",
    "evidence": [
-    "Dropped off while hot 热度高时突然消失: peak #9, last ranks #34 → #29 → #30 → #30 → #9 → #9"
+    "Dropped off while hot 热度高时突然消失: peak #9, last ranks #34 → #29 → #30 → #30 → #9 → #9",
+    "Re-check after 10 min 复查: still gone from the list; search link still loads (HTTP 200) at Dec 13, 7:26 AM ET",
+    "Re-check after 1 h 复查: still gone from the list; search link still loads (HTTP 200) at Dec 13, 7:26 AM ET"
    ]
   }
  ]

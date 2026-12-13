@@ -5,7 +5,9 @@
   {
    "day": "2026-12-13",
    "evidence": [
-    "Dropped off while hot 热度高时突然消失: peak #9, last ranks #34 → #29 → #30 → #30 → #9 → #9"
+    "Dropped off while hot 热度高时突然消失: peak #9, last ranks #34 → #29 → #30 → #30 → #9 → #9",
+    "Re-check after 10 min 复查: still gone from the list; search link still loads (HTTP 200) at Dec 13, 7:26 AM ET",
+    "Re-check after 1 h 复查: still gone from the list; search link still loads (HTTP 200) at Dec 13, 7:26 AM ET"
    ],
    "evidence_strength": "standard",
    "first_missing_et": "Dec 13, 12:30 AM ET",
@@ -23,14 +25,34 @@
    "platform": "baidu",
    "platform_name": "Baidu 百度",
    "slug": "baidu-642e5a6ef9f4",
-   "title_en": "",
+   "title_en": "Little Robert Donny was the first to embrace Liu Si Mu.",
    "title_zh": "小罗伯特唐尼第一个拥抱刘思慕",
    "url": "https://www.baidu.com/s?wd=%E5%B0%8F%E7%BD%97%E4%BC%AF%E7%89%B9%E5%94%90%E5%B0%BC%E7%AC%AC%E4%B8%80%E4%B8%AA%E6%8B%A5%E6%8A%B1%E5%88%98%E6%80%9D%E6%85%95"
   },
   {
    "day": "2026-12-13",
    "evidence": [
-    "Dropped off while hot 热度高时突然消失: peak #6, last ranks #6 → #6 → #6 → #6 → #6 → #6"
+    "Dropped off while hot 热度高时突然消失: peak #6, last ranks #6 → #6 → #6 → #6 → #6 → #6",
+    "Re-check after 10 min 复查: still gone from the list; search link still loads (HTTP 200) at Dec 13, 7:27 AM ET",
+    "Re-check after 1 h 复查: still gone from the list; search link still loads (HTTP 200) at Dec 13, 7:31 AM ET",
+    {
+     "published": null,
+     "source": "Lianhe Zaobao 联合早报",
+     "type": "Still covered elsewhere 其他来源仍有报道",
+     "url": "https://www.zaobao.com.sg/news/singapore/story20261213-10148126?ref=today-news-section-card-7"
+    },
+    {
+     "published": null,
+     "source": "8world News 8视界",
+     "type": "Still covered elsewhere 其他来源仍有报道",
+     "url": "https://www.8world.com/singapore/greenmead-ave-housebreaking-cases-3368606"
+    },
+    {
+     "published": null,
+     "source": "YouTube: 联合早报 zaobao.sg",
+     "type": "Still covered elsewhere 其他来源仍有报道",
+     "url": "https://www.youtube.com/shorts/JX46jESUPzU"
+    }
    ],
    "evidence_strength": "standard",
    "first_missing_et": "Dec 13, 1:55 AM ET",
@@ -55,7 +77,9 @@
   {
    "day": "2026-12-13",
    "evidence": [
-    "Dropped off while hot 热度高时突然消失: peak #8, last ranks #9 → #9 → #9 → #17 → #9 → #8"
+    "Dropped off while hot 热度高时突然消失: peak #8, last ranks #9 → #9 → #9 → #17 → #9 → #8",
+    "Re-check after 10 min 复查: still gone from the list; search link still loads (HTTP 200) at Dec 13, 7:31 AM ET",
+    "Re-check after 1 h 复查: still gone from the list; search link still loads (HTTP 200) at Dec 13, 8:08 AM ET"
    ],
    "evidence_strength": "standard",
    "first_missing_et": "Dec 13, 2:40 AM ET",
@@ -73,7 +97,7 @@
    "platform": "baidu",
    "platform_name": "Baidu 百度",
    "slug": "baidu-0285b4c32484",
-   "title_en": "",
+   "title_en": "This is Nanking, 89 years ago.",
    "title_zh": "这就是89年前的南京",
    "url": "https://www.baidu.com/s?wd=%E8%BF%99%E5%B0%B1%E6%98%AF89%E5%B9%B4%E5%89%8D%E7%9A%84%E5%8D%97%E4%BA%AC"
   }
