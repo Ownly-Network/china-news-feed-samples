@@ -88,13 +88,7 @@
    "evidence": [
     "Dropped off while hot 热度高时突然消失: peak #6, last ranks #6 → #6 → #6 → #6 → #6 → #6",
     "Re-check after 10 min 复查: still gone from the list; search link still loads (HTTP 200) at Dec 13, 9:05 PM ET",
-    "Re-check after 1 h 复查: still gone from the list; search link still loads (HTTP 200) at Dec 13, 9:45 PM ET",
-    {
-     "published": "2026-12-14",
-     "source": "Weibo 微博 trending history 热搜历史 (GitHub, justjavac)",
-     "type": "Matching entry on a censorship tracker / archive 审查追踪记录",
-     "url": "https://s.weibo.com//weibo?q=%23%E5%A5%B3%E5%AD%90%E6%9C%BA%E6%B4%97%E7%AA%97%E5%B8%98%E5%90%8E%E5%A4%A9%E5%A1%8C%E4%BA%86%23&t=31&band_rank=8&Refer=top"
-    }
+    "Re-check after 1 h 复查: still gone from the list; search link still loads (HTTP 200) at Dec 13, 9:45 PM ET"
    ],
    "evidence_strength": "standard",
    "first_missing_et": "Dec 13, 8:37 PM ET",
