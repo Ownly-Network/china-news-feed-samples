@@ -1,5 +1,5 @@
 {
- "generated_at_et": "2026-12-14 14:56 ET",
+ "generated_at_et": "2026-12-14 16:01 ET",
  "window_hours": 24,
  "label": "dropped off (likely censored when there is hard evidence)",
  "note": "Left a hot list from the top 10 without sliding, early for that list, still gone 1 h later. A signal, not proof. Items with hard evidence are labeled Likely censored; the rest Dropped off.",
@@ -12,8 +12,8 @@
   "slid down before leaving": 0,
   "on the list a normal length of time": 37,
   "inside the list's normal rotation": 0,
-  "still on another hot list": 12,
-  "left with other flagged topics (batch drop)": 13,
+  "still on another hot list": 13,
+  "left with other flagged topics (batch drop)": 12,
   "retitled": 4,
   "topic still on the list": 4,
   "same story as a kept item": 0,
