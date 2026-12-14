@@ -1,0 +1,37 @@
+{
+ "count": 1,
+ "date": "2026-12-14",
+ "items": [
+  {
+   "day": "2026-12-14",
+   "evidence": [
+    "Dropped off while hot 热度高时突然消失: peak #10, last ranks #10 → #10 → #10 → #10 → #10 → #10",
+    {
+     "published": "2026-12-11T17:43:31Z",
+     "source": "China Digital Times 中国数字时代",
+     "type": "Matching entry on a censorship tracker / archive 审查追踪记录",
+     "url": "https://chinadigitaltimes.net/chinese/734900.html"
+    }
+   ],
+   "evidence_strength": "standard",
+   "first_missing_et": "Dec 14, 1:45 AM ET",
+   "first_missing_iso": "2026-12-14T01:45:00-05:00",
+   "first_seen_et": "Dec 13, 9:43 PM ET",
+   "key": "zhihu|2026的哪个瞬间，让你重新认识了世界，重新认识了自己？|2026-12-14T01:45:00-05:00",
+   "label": "Dropped off",
+   "label_zh": "已下榜",
+   "last_seen_et": "Dec 14, 1:40 AM ET",
+   "minutes_on_list": 237,
+   "notable": false,
+   "official_line": "No official comment found",
+   "official_line_zh": "未找到官方回应",
+   "peak_rank": 10,
+   "platform": "zhihu",
+   "platform_name": "Zhihu 知乎",
+   "slug": "zhihu-70ef65d36ae2",
+   "title_en": "Which moment did 2026 give you a new look at the world and a new look at yourself?",
+   "title_zh": "2026的哪个瞬间，让你重新认识了世界，重新认识了自己？",
+   "url": "https://www.zhihu.com/question/2108257018284700700"
+  }
+ ]
+}

@@ -1,5 +1,5 @@
 {
- "count": 3,
+ "count": 5,
  "date": "2026-12-13",
  "items": [
   {
@@ -82,6 +82,71 @@
    "title_en": "This is Nanking, 89 years ago.",
    "title_zh": "这就是89年前的南京",
    "url": "https://www.baidu.com/s?wd=%E8%BF%99%E5%B0%B1%E6%98%AF89%E5%B9%B4%E5%89%8D%E7%9A%84%E5%8D%97%E4%BA%AC"
+  },
+  {
+   "day": "2026-12-13",
+   "evidence": [
+    "Dropped off while hot 热度高时突然消失: peak #6, last ranks #6 → #6 → #6 → #6 → #6 → #6",
+    "Re-check after 10 min 复查: still gone from the list; search link still loads (HTTP 200) at Dec 13, 9:05 PM ET",
+    "Re-check after 1 h 复查: still gone from the list; search link still loads (HTTP 200) at Dec 13, 9:45 PM ET",
+    {
+     "published": "2026-12-14",
+     "source": "Weibo 微博 trending history 热搜历史 (GitHub, justjavac)",
+     "type": "Matching entry on a censorship tracker / archive 审查追踪记录",
+     "url": "https://s.weibo.com//weibo?q=%23%E5%A5%B3%E5%AD%90%E6%9C%BA%E6%B4%97%E7%AA%97%E5%B8%98%E5%90%8E%E5%A4%A9%E5%A1%8C%E4%BA%86%23&t=31&band_rank=8&Refer=top"
+    }
+   ],
+   "evidence_strength": "standard",
+   "first_missing_et": "Dec 13, 8:37 PM ET",
+   "first_missing_iso": "2026-12-13T20:37:00-05:00",
+   "first_seen_et": "Dec 13, 7:32 PM ET",
+   "key": "baidu|女子机洗窗帘后天塌了|2026-12-13T20:37:00-05:00",
+   "label": "Dropped off",
+   "label_zh": "已下榜",
+   "last_seen_et": "Dec 13, 8:30 PM ET",
+   "minutes_on_list": 58,
+   "notable": false,
+   "official_line": "No official comment found",
+   "official_line_zh": "未找到官方回应",
+   "peak_rank": 6,
+   "platform": "baidu",
+   "platform_name": "Baidu 百度",
+   "slug": "baidu-26d3f312990e",
+   "title_en": "The curtains were washed by the girls and the sky collapsed.",
+   "title_zh": "女子机洗窗帘后天塌了",
+   "url": "https://www.baidu.com/s?wd=%E5%A5%B3%E5%AD%90%E6%9C%BA%E6%B4%97%E7%AA%97%E5%B8%98%E5%90%8E%E5%A4%A9%E5%A1%8C%E4%BA%86"
+  },
+  {
+   "day": "2026-12-13",
+   "evidence": [
+    "Dropped off while hot 热度高时突然消失: peak #8, last ranks #8 → #11 → #38 → #45 → #46 → #10",
+    "Re-check after 10 min 复查: still gone from the list; link check inconclusive at Dec 13, 10:07 PM ET",
+    "Re-check after 1 h 复查: still gone from the list; link check inconclusive at Dec 14, 6:36 AM ET"
+   ],
+   "evidence_strength": "standard",
+   "first_missing_et": "Dec 13, 9:50 PM ET",
+   "first_missing_iso": "2026-12-13T21:50:00-05:00",
+   "first_seen_et": "Dec 13, 9:06 PM ET",
+   "key": "weibo|中美元首将历史性实现年内四次会晤|2026-12-13T21:50:00-05:00",
+   "label": "Dropped off",
+   "label_zh": "已下榜",
+   "last_seen_et": "Dec 13, 9:43 PM ET",
+   "minutes_on_list": 37,
+   "notable": false,
+   "official_line": {
+    "published": "",
+    "source": "Kankan News 看看新闻 (SMG)",
+    "title": "G20观察：中美元首年内四会 延续战略稳定成众望",
+    "url": "https://www.kankanews.com/detail/M8Q807EdXQL"
+   },
+   "official_line_zh": null,
+   "peak_rank": 8,
+   "platform": "weibo",
+   "platform_name": "Weibo 微博",
+   "slug": "weibo-a50ce9896648",
+   "title_en": "Four meetings between the heads of State of China and the United States during the historic year",
+   "title_zh": "中美元首将历史性实现年内四次会晤",
+   "url": "https://s.weibo.com/weibo?q=%23%E4%B8%AD%E7%BE%8E%E5%85%83%E9%A6%96%E5%B0%86%E5%8E%86%E5%8F%B2%E6%80%A7%E5%AE%9E%E7%8E%B0%E5%B9%B4%E5%86%85%E5%9B%9B%E6%AC%A1%E4%BC%9A%E6%99%A4%23&t=31&band_rank=10"
   }
  ]
 }
