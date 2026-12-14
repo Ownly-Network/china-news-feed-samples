@@ -1,47 +1,25 @@
 {
- "generated_at_et": "2026-12-13 20:22 ET",
+ "generated_at_et": "2026-12-13 21:26 ET",
  "window_hours": 24,
  "label": "dropped off (likely censored when there is hard evidence)",
  "note": "Left a hot list from the top 10 without sliding, early for that list, still gone 1 h later. A signal, not proof. Items with hard evidence are labeled Likely censored; the rest Dropped off.",
- "count": 4,
+ "count": 3,
  "cut": {
-  "flagged": 93,
+  "flagged": 92,
   "came back once before": 4,
-  "gone under 60 min": 7,
-  "not in the top 10 when it left": 29,
+  "gone under 60 min": 2,
+  "not in the top 10 when it left": 31,
   "slid down before leaving": 1,
-  "on the list a normal length of time": 34,
+  "on the list a normal length of time": 38,
   "inside the list's normal rotation": 1,
-  "still on another hot list": 4,
-  "left with other flagged topics (batch drop)": 5,
+  "still on another hot list": 5,
+  "left with other flagged topics (batch drop)": 3,
   "retitled": 1,
   "topic still on the list": 3,
   "same story as a kept item": 0,
-  "kept": 4
+  "kept": 3
  },
  "items": [
-  {
-   "platform": "toutiao",
-   "platform_name": "Toutiao 今日头条",
-   "title_zh": "孟晓苏：一线城市已出现房价见底",
-   "title_en": "Meng Xiaosu: House prices are already at the bottom of the front line.",
-   "label": "Dropped off",
-   "label_zh": "已下榜",
-   "evidence_strength": "standard",
-   "peak_rank": 5,
-   "first_seen_et": "Dec 12, 8:08 PM ET",
-   "last_seen_et": "Dec 12, 9:15 PM ET",
-   "first_missing_et": "Dec 12, 9:20 PM ET",
-   "minutes_on_list": 68,
-   "url": "https://www.toutiao.com/trending/7718417707548934694/",
-   "official_line": "No official comment found",
-   "official_line_zh": "未找到官方回应",
-   "evidence": [
-    "Dropped off while hot 热度高时突然消失: peak #5, last ranks #7 → #6 → #7 → #7 → #5 → #7",
-    "Re-check after 10 min 复查: still gone from the list; search link still loads (HTTP 200) at Dec 12, 9:42 PM ET",
-    "Re-check after 1 h 复查: still gone from the list; search link still loads (HTTP 200) at Dec 12, 10:23 PM ET"
-   ]
-  },
   {
    "platform": "toutiao",
    "platform_name": "Toutiao 今日头条",
