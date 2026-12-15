@@ -1,0 +1,84 @@
+{
+ "count": 3,
+ "date": "2026-12-15",
+ "items": [
+  {
+   "day": "2026-12-15",
+   "evidence": [
+    "Dropped off while hot 热度高时突然消失: peak #4, last ranks #6 → #6 → #6 → #6 → #6 → #6",
+    "Re-check after 10 min 复查: still gone from the list; search link still loads (HTTP 200) at Dec 15, 6:39 AM ET",
+    "Re-check after 1 h 复查: still gone from the list; search link still loads (HTTP 200) at Dec 15, 6:43 AM ET"
+   ],
+   "evidence_strength": "standard",
+   "first_missing_et": "Dec 15, 12:05 AM ET",
+   "first_missing_iso": "2026-12-15T00:05:00-05:00",
+   "first_seen_et": "Dec 14, 10:35 PM ET",
+   "key": "toutiao|日本高校学生集体参拜靖国神社|2026-12-15T00:05:00-05:00",
+   "label": "Dropped off",
+   "label_zh": "已下榜",
+   "last_seen_et": "Dec 15, 12:00 AM ET",
+   "minutes_on_list": 85,
+   "notable": false,
+   "official_line": "No official comment found",
+   "official_line_zh": "未找到官方回应",
+   "peak_rank": 4,
+   "platform": "toutiao",
+   "platform_name": "Toutiao 今日头条",
+   "slug": "toutiao-2b2b7842a8f9",
+   "title_en": "Students of Japanese higher education collective worship the Yasukuni Shinto",
+   "title_zh": "日本高校学生集体参拜靖国神社",
+   "url": "https://www.toutiao.com/trending/7719192076533039626/"
+  },
+  {
+   "day": "2026-12-15",
+   "evidence": [
+    "Dropped off while hot 热度高时突然消失: peak #10, last ranks #50 → #10 → #10 → #10 → #10 → #10",
+    "Re-check after 10 min 复查: still gone from the list; search link still loads (HTTP 200) at Dec 15, 7:22 AM ET"
+   ],
+   "evidence_strength": "standard",
+   "first_missing_et": "Dec 15, 5:45 AM ET",
+   "first_missing_iso": "2026-12-15T05:45:00-05:00",
+   "first_seen_et": "Dec 15, 3:20 AM ET",
+   "key": "baidu|派出所所长跳水破窗搜救落水车辆|2026-12-15T05:45:00-05:00",
+   "label": "Dropped off",
+   "label_zh": "已下榜",
+   "last_seen_et": "Dec 15, 5:40 AM ET",
+   "minutes_on_list": 140,
+   "notable": false,
+   "official_line": "No official comment found",
+   "official_line_zh": "未找到官方回应",
+   "peak_rank": 10,
+   "platform": "baidu",
+   "platform_name": "Baidu 百度",
+   "slug": "baidu-a72d63974b16",
+   "title_en": "Police station chief dives through windows and rescues vehicles",
+   "title_zh": "派出所所长跳水破窗搜救落水车辆",
+   "url": "https://www.baidu.com/s?wd=%E6%B4%BE%E5%87%BA%E6%89%80%E6%89%80%E9%95%BF%E8%B7%B3%E6%B0%B4%E7%A0%B4%E7%AA%97%E6%90%9C%E6%95%91%E8%90%BD%E6%B0%B4%E8%BD%A6%E8%BE%86"
+  },
+  {
+   "day": "2026-12-15",
+   "evidence": [
+    "Dropped off while hot 热度高时突然消失: peak #6, last ranks #37 → #21 → #7 → #7 → #6 → #6"
+   ],
+   "evidence_strength": "standard",
+   "first_missing_et": "Dec 15, 6:41 AM ET",
+   "first_missing_iso": "2026-12-15T06:41:00-05:00",
+   "first_seen_et": "Dec 15, 6:05 AM ET",
+   "key": "toutiao|海底捞向会宁捐3万盒自热火锅等物资|2026-12-15T06:41:00-05:00",
+   "label": "Dropped off",
+   "label_zh": "已下榜",
+   "last_seen_et": "Dec 15, 6:36 AM ET",
+   "minutes_on_list": 31,
+   "notable": false,
+   "official_line": "No official comment found",
+   "official_line_zh": "未找到官方回应",
+   "peak_rank": 6,
+   "platform": "toutiao",
+   "platform_name": "Toutiao 今日头条",
+   "slug": "toutiao-19331b54eabd",
+   "title_en": "Under the sea, they'd rather donate 30,000 boxes of their own hot pots and stuff.",
+   "title_zh": "海底捞向会宁捐3万盒自热火锅等物资",
+   "url": "https://www.toutiao.com/trending/7719420300722979355/"
+  }
+ ]
+}
