@@ -1,21 +1,21 @@
 {
- "generated_at_et": "2026-12-14 18:50 ET",
+ "generated_at_et": "2026-12-14 20:10 ET",
  "window_hours": 24,
  "label": "dropped off (likely censored when there is hard evidence)",
  "note": "Left a hot list from the top 10 without sliding, early for that list, still gone 1 h later. A signal, not proof. Items with hard evidence are labeled Likely censored; the rest Dropped off.",
  "count": 3,
  "cut": {
-  "flagged": 108,
+  "flagged": 101,
   "came back once before": 2,
   "gone under 60 min": 1,
-  "not in the top 10 when it left": 38,
+  "not in the top 10 when it left": 35,
   "slid down before leaving": 0,
-  "on the list a normal length of time": 32,
+  "on the list a normal length of time": 28,
   "inside the list's normal rotation": 0,
   "still on another hot list": 13,
-  "left with other flagged topics (batch drop)": 12,
+  "left with other flagged topics (batch drop)": 11,
   "retitled": 4,
-  "topic still on the list": 3,
+  "topic still on the list": 4,
   "same story as a kept item": 0,
   "kept": 3
  },
@@ -57,10 +57,10 @@
    "minutes_on_list": 37,
    "url": "https://s.weibo.com/weibo?q=%23%E4%B8%AD%E7%BE%8E%E5%85%83%E9%A6%96%E5%B0%86%E5%8E%86%E5%8F%B2%E6%80%A7%E5%AE%9E%E7%8E%B0%E5%B9%B4%E5%86%85%E5%9B%9B%E6%AC%A1%E4%BC%9A%E6%99%A4%23&t=31&band_rank=10",
    "official_line": {
-    "source": "Kankan News 看看新闻 (SMG)",
-    "title": "G20观察：中美元首年内四会 延续战略稳定成众望",
-    "url": "https://www.kankanews.com/detail/M8Q807EdXQL",
-    "published": ""
+    "source": "Caixin 财新网",
+    "title": "迈阿密G20促成中美元首年内四度会面 特朗普郑重邀请习近平讲话",
+    "url": "https://international.caixin.com/2026-12-15/102515464.html",
+    "published": "2026-12-15"
    },
    "official_line_zh": null,
    "evidence": [
@@ -70,7 +70,7 @@
     {
      "type": "Still covered elsewhere 其他来源仍有报道",
      "source": "Lianhe Zaobao 联合早报",
-     "url": "https://www.zaobao.com.sg/news/world/story20261215-10154965?ref=today-news-section-card-1",
+     "url": "https://www.zaobao.com.sg/news/world/story20261215-10154965?ref=today-news-section-card-2",
      "published": null
     }
    ]
@@ -94,13 +94,7 @@
    "evidence": [
     "Dropped off while hot 热度高时突然消失: peak #10, last ranks #10 → #10 → #10 → #10 → #10 → #10",
     "Re-check after 10 min 复查: still gone from the list; link check inconclusive at Dec 14, 7:45 AM ET",
-    "Re-check after 1 h 复查: still gone from the list; link check inconclusive at Dec 14, 8:26 AM ET",
-    {
-     "type": "Matching entry on a censorship tracker / archive 审查追踪记录",
-     "source": "China Digital Times 中国数字时代",
-     "url": "https://chinadigitaltimes.net/chinese/734900.html",
-     "published": "2026-12-11T17:43:31Z"
-    }
+    "Re-check after 1 h 复查: still gone from the list; link check inconclusive at Dec 14, 8:26 AM ET"
    ]
   }
  ]
