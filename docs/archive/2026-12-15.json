@@ -1,5 +1,5 @@
 {
- "count": 4,
+ "count": 5,
  "date": "2026-12-15",
  "items": [
   {
@@ -109,6 +109,33 @@
    "title_en": "Global gold is changing hands.",
    "title_zh": "全球黄金正在大换手",
    "url": "https://www.toutiao.com/trending/7719457844549914175/"
+  },
+  {
+   "day": "2026-12-15",
+   "evidence": [
+    "Dropped off while hot 热度高时突然消失: peak #2, last ranks #2 → #2 → #2 → #2 → #2 → #2",
+    "Re-check after 10 min 复查: still gone from the list; search link still loads (HTTP 200) at Dec 15, 12:07 PM ET",
+    "Re-check after 1 h 复查: still gone from the list; search link still loads (HTTP 200) at Dec 15, 12:55 PM ET"
+   ],
+   "evidence_strength": "standard",
+   "first_missing_et": "Dec 15, 11:51 AM ET",
+   "first_missing_iso": "2026-12-15T11:51:00-05:00",
+   "first_seen_et": "Dec 15, 9:45 AM ET",
+   "key": "toutiao|现金为王时代又回来了吗|2026-12-15T11:51:00-05:00",
+   "label": "Dropped off",
+   "label_zh": "已下榜",
+   "last_seen_et": "Dec 15, 11:46 AM ET",
+   "minutes_on_list": 121,
+   "notable": true,
+   "official_line": "No official comment found",
+   "official_line_zh": "未找到官方回应",
+   "peak_rank": 2,
+   "platform": "toutiao",
+   "platform_name": "Toutiao 今日头条",
+   "slug": "toutiao-6594bcd22afd",
+   "title_en": "Is the cash the King's age back?",
+   "title_zh": "现金为王时代又回来了吗",
+   "url": "https://www.toutiao.com/trending/7719523619813985828/"
   }
  ]
 }
