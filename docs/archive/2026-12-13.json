@@ -115,7 +115,13 @@
    "evidence": [
     "Dropped off while hot 热度高时突然消失: peak #8, last ranks #8 → #11 → #38 → #45 → #46 → #10",
     "Re-check after 10 min 复查: still gone from the list; link check inconclusive at Dec 13, 10:07 PM ET",
-    "Re-check after 1 h 复查: still gone from the list; link check inconclusive at Dec 14, 6:36 AM ET"
+    "Re-check after 1 h 复查: still gone from the list; link check inconclusive at Dec 14, 6:36 AM ET",
+    {
+     "published": null,
+     "source": "Lianhe Zaobao 联合早报",
+     "type": "Still covered elsewhere 其他来源仍有报道",
+     "url": "https://www.zaobao.com.sg/news/world/story20261215-10154965?ref=today-news-section-card-1"
+    }
    ],
    "evidence_strength": "standard",
    "first_missing_et": "Dec 13, 9:50 PM ET",
