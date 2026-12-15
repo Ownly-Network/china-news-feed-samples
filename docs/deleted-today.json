@@ -1,23 +1,23 @@
 {
- "generated_at_et": "2026-12-15 09:13 ET",
+ "generated_at_et": "2026-12-15 10:51 ET",
  "window_hours": 24,
  "label": "dropped off (likely censored when there is hard evidence)",
  "note": "Left a hot list from the top 10 without sliding, early for that list, still gone 1 h later. A signal, not proof. Items with hard evidence are labeled Likely censored; the rest Dropped off.",
- "count": 4,
+ "count": 3,
  "cut": {
-  "flagged": 70,
+  "flagged": 71,
   "came back once before": 3,
-  "gone under 60 min": 5,
-  "not in the top 10 when it left": 20,
+  "gone under 60 min": 4,
+  "not in the top 10 when it left": 25,
   "slid down before leaving": 0,
-  "on the list a normal length of time": 24,
+  "on the list a normal length of time": 25,
   "inside the list's normal rotation": 0,
   "still on another hot list": 3,
-  "left with other flagged topics (batch drop)": 3,
-  "retitled": 6,
+  "left with other flagged topics (batch drop)": 2,
+  "retitled": 4,
   "topic still on the list": 2,
   "same story as a kept item": 0,
-  "kept": 4
+  "kept": 3
  },
  "items": [
   {
@@ -34,13 +34,8 @@
    "first_missing_et": "Dec 15, 7:40 AM ET",
    "minutes_on_list": 65,
    "url": "https://www.toutiao.com/trending/7719457844549914175/",
-   "official_line": {
-    "source": "Yicai 第一财经",
-    "title": "全球央行黄金操作分化，谁还买，谁在卖？",
-    "url": "https://www.yicai.com/news/103483835.html",
-    "published": "2026-12-15T21:07:43"
-   },
-   "official_line_zh": null,
+   "official_line": "No official comment found",
+   "official_line_zh": "未找到官方回应",
    "evidence": [
     "Dropped off while hot 热度高时突然消失: peak #4, last ranks #7 → #6 → #7 → #8 → #7 → #7",
     "Re-check after 10 min 复查: still gone from the list; search link still loads (HTTP 200) at Dec 15, 8:24 AM ET",
@@ -89,28 +84,6 @@
     "Dropped off while hot 热度高时突然消失: peak #6, last ranks #37 → #21 → #7 → #7 → #6 → #6",
     "Re-check after 10 min 复查: still gone from the list; search link still loads (HTTP 200) at Dec 15, 8:08 AM ET",
     "Re-check after 1 h 复查: still gone from the list; search link still loads (HTTP 200) at Dec 15, 8:18 AM ET"
-   ]
-  },
-  {
-   "platform": "baidu",
-   "platform_name": "Baidu 百度",
-   "title_zh": "派出所所长跳水破窗搜救落水车辆",
-   "title_en": "Police station chief dives through windows and rescues vehicles",
-   "label": "Dropped off",
-   "label_zh": "已下榜",
-   "evidence_strength": "standard",
-   "peak_rank": 10,
-   "first_seen_et": "Dec 15, 3:20 AM ET",
-   "last_seen_et": "Dec 15, 5:40 AM ET",
-   "first_missing_et": "Dec 15, 5:45 AM ET",
-   "minutes_on_list": 140,
-   "url": "https://www.baidu.com/s?wd=%E6%B4%BE%E5%87%BA%E6%89%80%E6%89%80%E9%95%BF%E8%B7%B3%E6%B0%B4%E7%A0%B4%E7%AA%97%E6%90%9C%E6%95%91%E8%90%BD%E6%B0%B4%E8%BD%A6%E8%BE%86",
-   "official_line": "No official comment found",
-   "official_line_zh": "未找到官方回应",
-   "evidence": [
-    "Dropped off while hot 热度高时突然消失: peak #10, last ranks #50 → #10 → #10 → #10 → #10 → #10",
-    "Re-check after 10 min 复查: still gone from the list; search link still loads (HTTP 200) at Dec 15, 7:22 AM ET",
-    "Re-check after 1 h 复查: still gone from the list; search link still loads (HTTP 200) at Dec 15, 8:08 AM ET"
    ]
   }
  ]
