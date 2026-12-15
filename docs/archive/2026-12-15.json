@@ -1,5 +1,5 @@
 {
- "count": 3,
+ "count": 4,
  "date": "2026-12-15",
  "items": [
   {
@@ -33,7 +33,8 @@
    "day": "2026-12-15",
    "evidence": [
     "Dropped off while hot 热度高时突然消失: peak #10, last ranks #50 → #10 → #10 → #10 → #10 → #10",
-    "Re-check after 10 min 复查: still gone from the list; search link still loads (HTTP 200) at Dec 15, 7:22 AM ET"
+    "Re-check after 10 min 复查: still gone from the list; search link still loads (HTTP 200) at Dec 15, 7:22 AM ET",
+    "Re-check after 1 h 复查: still gone from the list; search link still loads (HTTP 200) at Dec 15, 8:08 AM ET"
    ],
    "evidence_strength": "standard",
    "first_missing_et": "Dec 15, 5:45 AM ET",
@@ -58,7 +59,9 @@
   {
    "day": "2026-12-15",
    "evidence": [
-    "Dropped off while hot 热度高时突然消失: peak #6, last ranks #37 → #21 → #7 → #7 → #6 → #6"
+    "Dropped off while hot 热度高时突然消失: peak #6, last ranks #37 → #21 → #7 → #7 → #6 → #6",
+    "Re-check after 10 min 复查: still gone from the list; search link still loads (HTTP 200) at Dec 15, 8:08 AM ET",
+    "Re-check after 1 h 复查: still gone from the list; search link still loads (HTTP 200) at Dec 15, 8:18 AM ET"
    ],
    "evidence_strength": "standard",
    "first_missing_et": "Dec 15, 6:41 AM ET",
@@ -79,6 +82,38 @@
    "title_en": "Under the sea, they'd rather donate 30,000 boxes of their own hot pots and stuff.",
    "title_zh": "海底捞向会宁捐3万盒自热火锅等物资",
    "url": "https://www.toutiao.com/trending/7719420300722979355/"
+  },
+  {
+   "day": "2026-12-15",
+   "evidence": [
+    "Dropped off while hot 热度高时突然消失: peak #4, last ranks #7 → #6 → #7 → #8 → #7 → #7",
+    "Re-check after 10 min 复查: still gone from the list; search link still loads (HTTP 200) at Dec 15, 8:24 AM ET",
+    "Re-check after 1 h 复查: still gone from the list; search link still loads (HTTP 200) at Dec 15, 8:48 AM ET"
+   ],
+   "evidence_strength": "standard",
+   "first_missing_et": "Dec 15, 7:40 AM ET",
+   "first_missing_iso": "2026-12-15T07:40:00-05:00",
+   "first_seen_et": "Dec 15, 6:30 AM ET",
+   "key": "toutiao|全球黄金正在大换手|2026-12-15T07:40:00-05:00",
+   "label": "Dropped off",
+   "label_zh": "已下榜",
+   "last_seen_et": "Dec 15, 7:35 AM ET",
+   "minutes_on_list": 65,
+   "notable": false,
+   "official_line": {
+    "published": "2026-12-15T21:07:43",
+    "source": "Yicai 第一财经",
+    "title": "全球央行黄金操作分化，谁还买，谁在卖？",
+    "url": "https://www.yicai.com/news/103483835.html"
+   },
+   "official_line_zh": null,
+   "peak_rank": 4,
+   "platform": "toutiao",
+   "platform_name": "Toutiao 今日头条",
+   "slug": "toutiao-db02cb909306",
+   "title_en": "Global gold is changing hands.",
+   "title_zh": "全球黄金正在大换手",
+   "url": "https://www.toutiao.com/trending/7719457844549914175/"
   }
  ]
 }
