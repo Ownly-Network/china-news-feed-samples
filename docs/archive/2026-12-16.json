@@ -1,5 +1,5 @@
 {
- "count": 2,
+ "count": 3,
  "date": "2026-12-16",
  "items": [
   {
@@ -55,6 +55,33 @@
    "title_en": "What kind of people are they in Ming Dynasty? Why are they destroyed by Gangnam Nu?",
    "title_zh": "徐霞客他们家是明朝哪一类人？为什么会被江南奴变灭门？",
    "url": "https://www.zhihu.com/question/1913869232594224600"
+  },
+  {
+   "day": "2026-12-16",
+   "evidence": [
+    "Dropped off while hot 热度高时突然消失: peak #2, last ranks #2 → #2 → #2 → #2 → #2 → #2",
+    "Re-check after 10 min 复查: still gone from the list; search link still loads (HTTP 200) at Dec 16, 12:17 PM ET",
+    "Re-check after 1 h 复查: still gone from the list; search link still loads (HTTP 200) at Dec 16, 1:06 PM ET"
+   ],
+   "evidence_strength": "standard",
+   "first_missing_et": "Dec 16, 11:55 AM ET",
+   "first_missing_iso": "2026-12-16T11:55:00-05:00",
+   "first_seen_et": "Dec 16, 10:15 AM ET",
+   "key": "baidu|充电宝 年抛|2026-12-16T11:55:00-05:00",
+   "label": "Dropped off",
+   "label_zh": "已下榜",
+   "last_seen_et": "Dec 16, 11:50 AM ET",
+   "minutes_on_list": 95,
+   "notable": true,
+   "official_line": "No official comment found",
+   "official_line_zh": "未找到官方回应",
+   "peak_rank": 2,
+   "platform": "baidu",
+   "platform_name": "Baidu 百度",
+   "slug": "baidu-2560a2c09c24",
+   "title_en": "Charging treasures, annual dumps.",
+   "title_zh": "充电宝 年抛",
+   "url": "https://www.baidu.com/s?wd=%E5%85%85%E7%94%B5%E5%AE%9D+%E5%B9%B4%E6%8A%9B"
   }
  ]
 }
