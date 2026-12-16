@@ -1,23 +1,23 @@
 {
- "generated_at_et": "2026-12-15 22:06 ET",
+ "generated_at_et": "2026-12-15 23:21 ET",
  "window_hours": 24,
  "label": "dropped off (likely censored when there is hard evidence)",
  "note": "Left a hot list from the top 10 without sliding, early for that list, still gone 1 h later. A signal, not proof. Items with hard evidence are labeled Likely censored; the rest Dropped off.",
- "count": 4,
+ "count": 5,
  "cut": {
-  "flagged": 70,
+  "flagged": 77,
   "came back once before": 1,
   "gone under 60 min": 4,
   "not in the top 10 when it left": 30,
   "slid down before leaving": 2,
-  "on the list a normal length of time": 21,
+  "on the list a normal length of time": 27,
   "inside the list's normal rotation": 0,
   "still on another hot list": 1,
   "left with other flagged topics (batch drop)": 3,
-  "retitled": 4,
-  "topic still on the list": 0,
+  "retitled": 3,
+  "topic still on the list": 1,
   "same story as a kept item": 0,
-  "kept": 4
+  "kept": 5
  },
  "items": [
   {
@@ -106,6 +106,33 @@
     "Dropped off while hot 热度高时突然消失: peak #6, last ranks #37 → #21 → #7 → #7 → #6 → #6",
     "Re-check after 10 min 复查: still gone from the list; search link still loads (HTTP 200) at Dec 15, 8:08 AM ET",
     "Re-check after 1 h 复查: still gone from the list; search link still loads (HTTP 200) at Dec 15, 8:18 AM ET"
+   ]
+  },
+  {
+   "platform": "baidu",
+   "platform_name": "Baidu 百度",
+   "title_zh": "《复仇者联盟5》今日上映",
+   "title_en": "The Avengers Five is on the air today.",
+   "label": "Dropped off",
+   "label_zh": "已下榜",
+   "evidence_strength": "standard",
+   "peak_rank": 10,
+   "first_seen_et": "Dec 15, 7:52 PM ET",
+   "last_seen_et": "Dec 15, 9:44 PM ET",
+   "first_missing_et": "Dec 15, 9:49 PM ET",
+   "minutes_on_list": 112,
+   "url": "https://www.baidu.com/s?wd=%E3%80%8A%E5%A4%8D%E4%BB%87%E8%80%85%E8%81%94%E7%9B%9F5%E3%80%8B%E4%BB%8A%E6%97%A5%E4%B8%8A%E6%98%A0",
+   "official_line": {
+    "source": "National Business Daily 每经网",
+    "title": "《复仇者联盟5》今日上映，预售破3亿元，预测票房已超24亿元",
+    "url": "https://www.nbd.com.cn/articles/2026-12-16/4679578.html",
+    "published": "2026-12-16"
+   },
+   "official_line_zh": null,
+   "evidence": [
+    "Dropped off while hot 热度高时突然消失: peak #10, last ranks #10 → #10 → #10 → #10 → #10 → #10",
+    "Re-check after 10 min 复查: still gone from the list; search link still loads (HTTP 200) at Dec 15, 10:02 PM ET",
+    "Re-check after 1 h 复查: still gone from the list; search link still loads (HTTP 200) at Dec 15, 10:51 PM ET"
    ]
   }
  ]
