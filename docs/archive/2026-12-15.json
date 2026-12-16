@@ -1,5 +1,5 @@
 {
- "count": 6,
+ "count": 7,
  "date": "2026-12-15",
  "items": [
   {
@@ -154,13 +154,8 @@
    "last_seen_et": "Dec 15, 9:44 PM ET",
    "minutes_on_list": 112,
    "notable": false,
-   "official_line": {
-    "published": "2026-12-16",
-    "source": "National Business Daily 每经网",
-    "title": "《复仇者联盟5》今日上映，预售破3亿元，预测票房已超24亿元",
-    "url": "https://www.nbd.com.cn/articles/2026-12-16/4679578.html"
-   },
-   "official_line_zh": null,
+   "official_line": "No official comment found",
+   "official_line_zh": "未找到官方回应",
    "peak_rank": 10,
    "platform": "baidu",
    "platform_name": "Baidu 百度",
@@ -168,6 +163,33 @@
    "title_en": "The Avengers Five is on the air today.",
    "title_zh": "《复仇者联盟5》今日上映",
    "url": "https://www.baidu.com/s?wd=%E3%80%8A%E5%A4%8D%E4%BB%87%E8%80%85%E8%81%94%E7%9B%9F5%E3%80%8B%E4%BB%8A%E6%97%A5%E4%B8%8A%E6%98%A0"
+  },
+  {
+   "day": "2026-12-15",
+   "evidence": [
+    "Dropped off while hot 热度高时突然消失: peak #5, last ranks #5 → #5 → #5 → #5 → #5 → #5",
+    "Re-check after 10 min 复查: still gone from the list; link check inconclusive at Dec 15, 11:16 PM ET",
+    "Re-check after 1 h 复查: still gone from the list; search link still loads (HTTP 200) at Dec 15, 11:46 PM ET"
+   ],
+   "evidence_strength": "standard",
+   "first_missing_et": "Dec 15, 10:44 PM ET",
+   "first_missing_iso": "2026-12-15T22:44:00-05:00",
+   "first_seen_et": "Dec 15, 9:44 PM ET",
+   "key": "baidu|AI让碎纸机变得不堪一击|2026-12-15T22:44:00-05:00",
+   "label": "Dropped off",
+   "label_zh": "已下榜",
+   "last_seen_et": "Dec 15, 10:39 PM ET",
+   "minutes_on_list": 55,
+   "notable": false,
+   "official_line": "No official comment found",
+   "official_line_zh": "未找到官方回应",
+   "peak_rank": 5,
+   "platform": "baidu",
+   "platform_name": "Baidu 百度",
+   "slug": "baidu-fb44abacdb8b",
+   "title_en": "AI made the shredder vulnerable.",
+   "title_zh": "AI让碎纸机变得不堪一击",
+   "url": "https://www.baidu.com/s?wd=AI%E8%AE%A9%E7%A2%8E%E7%BA%B8%E6%9C%BA%E5%8F%98%E5%BE%97%E4%B8%8D%E5%A0%AA%E4%B8%80%E5%87%BB"
   }
  ]
 }
