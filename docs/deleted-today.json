@@ -1,23 +1,23 @@
 {
- "generated_at_et": "2026-12-16 10:10 ET",
+ "generated_at_et": "2026-12-16 11:22 ET",
  "window_hours": 24,
  "label": "dropped off (likely censored when there is hard evidence)",
  "note": "Left a hot list from the top 10 without sliding, early for that list, still gone 1 h later. A signal, not proof. Items with hard evidence are labeled Likely censored; the rest Dropped off.",
- "count": 3,
+ "count": 5,
  "cut": {
-  "flagged": 86,
+  "flagged": 88,
   "came back once before": 3,
-  "gone under 60 min": 2,
+  "gone under 60 min": 3,
   "not in the top 10 when it left": 35,
-  "slid down before leaving": 2,
+  "slid down before leaving": 1,
   "on the list a normal length of time": 27,
   "inside the list's normal rotation": 0,
-  "still on another hot list": 5,
+  "still on another hot list": 4,
   "left with other flagged topics (batch drop)": 3,
-  "retitled": 3,
-  "topic still on the list": 3,
+  "retitled": 2,
+  "topic still on the list": 5,
   "same story as a kept item": 0,
-  "kept": 3
+  "kept": 5
  },
  "items": [
   {
@@ -43,6 +43,28 @@
    ]
   },
   {
+   "platform": "zhihu",
+   "platform_name": "Zhihu 知乎",
+   "title_zh": "《复联 5》烂番茄新鲜度 50%，或成系列最低分，你看后观感如何？这个评级客观吗？",
+   "title_en": "How do you feel about Reunification Five, 50% fresh, or the lowest score in the series? Is that an objective rating?",
+   "label": "Dropped off",
+   "label_zh": "已下榜",
+   "evidence_strength": "standard",
+   "peak_rank": 4,
+   "first_seen_et": "Dec 16, 3:00 AM ET",
+   "last_seen_et": "Dec 16, 5:00 AM ET",
+   "first_missing_et": "Dec 16, 5:05 AM ET",
+   "minutes_on_list": 120,
+   "url": "https://www.zhihu.com/question/2116488076625305600",
+   "official_line": "No official comment found",
+   "official_line_zh": "未找到官方回应",
+   "evidence": [
+    "Dropped off while hot 热度高时突然消失: peak #4, last ranks #30 → #4",
+    "Re-check after 10 min 复查: still gone from the list; link check inconclusive at Dec 16, 5:42 AM ET",
+    "Re-check after 1 h 复查: still gone from the list; link check inconclusive at Dec 16, 6:23 AM ET"
+   ]
+  },
+  {
    "platform": "baidu",
    "platform_name": "Baidu 百度",
    "title_zh": "AI让碎纸机变得不堪一击",
@@ -62,6 +84,28 @@
     "Dropped off while hot 热度高时突然消失: peak #5, last ranks #5 → #5 → #5 → #5 → #5 → #5",
     "Re-check after 10 min 复查: still gone from the list; link check inconclusive at Dec 15, 11:16 PM ET",
     "Re-check after 1 h 复查: still gone from the list; search link still loads (HTTP 200) at Dec 15, 11:46 PM ET"
+   ]
+  },
+  {
+   "platform": "zhihu",
+   "platform_name": "Zhihu 知乎",
+   "title_zh": "徐霞客他们家是明朝哪一类人？为什么会被江南奴变灭门？",
+   "title_en": "What kind of people are they in Ming Dynasty? Why are they destroyed by Gangnam Nu?",
+   "label": "Dropped off",
+   "label_zh": "已下榜",
+   "evidence_strength": "standard",
+   "peak_rank": 6,
+   "first_seen_et": "Dec 16, 9:25 AM ET",
+   "last_seen_et": "Dec 16, 9:55 AM ET",
+   "first_missing_et": "Dec 16, 9:58 AM ET",
+   "minutes_on_list": 30,
+   "url": "https://www.zhihu.com/question/1913869232594224600",
+   "official_line": "No official comment found",
+   "official_line_zh": "未找到官方回应",
+   "evidence": [
+    "Dropped off while hot 热度高时突然消失: peak #6, last ranks #6 → #6 → #6 → #6 → #6 → #6",
+    "Re-check after 10 min 复查: still gone from the list; link check inconclusive at Dec 16, 10:13 AM ET",
+    "Re-check after 1 h 复查: still gone from the list; link check inconclusive at Dec 16, 10:59 AM ET"
    ]
   },
   {
