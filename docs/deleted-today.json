@@ -1,21 +1,21 @@
 {
- "generated_at_et": "2026-12-17 08:23 ET",
+ "generated_at_et": "2026-12-17 09:32 ET",
  "window_hours": 24,
  "label": "dropped off (likely censored when there is hard evidence)",
  "note": "Left a hot list from the top 10 without sliding, early for that list, still gone 1 h later. A signal, not proof. Items with hard evidence are labeled Likely censored; the rest Dropped off.",
  "count": 7,
  "cut": {
-  "flagged": 84,
+  "flagged": 87,
   "came back once before": 7,
-  "gone under 60 min": 2,
-  "not in the top 10 when it left": 34,
+  "gone under 60 min": 3,
+  "not in the top 10 when it left": 35,
   "slid down before leaving": 1,
-  "on the list a normal length of time": 23,
+  "on the list a normal length of time": 24,
   "inside the list's normal rotation": 0,
   "still on another hot list": 2,
   "left with other flagged topics (batch drop)": 2,
-  "retitled": 3,
-  "topic still on the list": 3,
+  "retitled": 4,
+  "topic still on the list": 2,
   "same story as a kept item": 0,
   "kept": 7
  },
@@ -122,8 +122,13 @@
    "first_missing_et": "Dec 16, 7:43 PM ET",
    "minutes_on_list": 60,
    "url": "https://www.toutiao.com/trending/7719414363408891945/",
-   "official_line": "No official comment found",
-   "official_line_zh": "未找到官方回应",
+   "official_line": {
+    "source": "People's Daily app 人民日报客户端 (peopleapp.com)",
+    "title": "雪天该不该点外卖引争议，要用制度为骑手“兜底”",
+    "url": "https://www.peopleapp.com/column/30053796220-500007835468",
+    "published": "2026-12-17T12:29:51Z"
+   },
+   "official_line_zh": null,
    "evidence": [
     "Dropped off while hot 热度高时突然消失: peak #4, last ranks #5 → #4 → #4 → #4 → #4 → #4",
     "Re-check after 10 min 复查: still gone from the list; search link still loads (HTTP 200) at Dec 16, 8:11 PM ET",
@@ -176,13 +181,7 @@
    "evidence": [
     "Dropped off while hot 热度高时突然消失: peak #8, last ranks #8 → #8 → #8 → #8 → #8 → #8",
     "Re-check after 10 min 复查: still gone from the list; search link still loads (HTTP 200) at Dec 17, 6:15 AM ET",
-    "Re-check after 1 h 复查: still gone from the list; search link still loads (HTTP 200) at Dec 17, 6:41 AM ET",
-    {
-     "type": "Still covered elsewhere 其他来源仍有报道",
-     "source": "Epoch Times Chinese 大纪元",
-     "url": "https://www.epochtimes.com/b5/26/12/17/n14909115.htm",
-     "published": null
-    }
+    "Re-check after 1 h 复查: still gone from the list; search link still loads (HTTP 200) at Dec 17, 6:41 AM ET"
    ]
   }
  ]

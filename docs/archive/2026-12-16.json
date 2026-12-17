@@ -100,8 +100,13 @@
    "last_seen_et": "Dec 16, 7:40 PM ET",
    "minutes_on_list": 60,
    "notable": false,
-   "official_line": "No official comment found",
-   "official_line_zh": "未找到官方回应",
+   "official_line": {
+    "published": "2026-12-17T12:29:51Z",
+    "source": "People's Daily app 人民日报客户端 (peopleapp.com)",
+    "title": "雪天该不该点外卖引争议，要用制度为骑手“兜底”",
+    "url": "https://www.peopleapp.com/column/30053796220-500007835468"
+   },
+   "official_line_zh": null,
    "peak_rank": 4,
    "platform": "toutiao",
    "platform_name": "Toutiao 今日头条",
