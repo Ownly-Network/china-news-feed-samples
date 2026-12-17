@@ -120,13 +120,7 @@
    "evidence": [
     "Dropped off while hot 热度高时突然消失: peak #4, last ranks #14 → #14 → #4 → #4 → #4 → #4",
     "Re-check after 10 min 复查: still gone from the list; search link still loads (HTTP 200) at Dec 16, 8:39 PM ET",
-    "Re-check after 1 h 复查: still gone from the list; search link still loads (HTTP 200) at Dec 16, 9:29 PM ET",
-    {
-     "published": null,
-     "source": "World Journal 世界日報 (US)",
-     "type": "Still covered elsewhere 其他来源仍有报道",
-     "url": "https://www.worldjournal.com/wj/story/121477/9947442"
-    }
+    "Re-check after 1 h 复查: still gone from the list; search link still loads (HTTP 200) at Dec 16, 9:29 PM ET"
    ],
    "evidence_strength": "standard",
    "first_missing_et": "Dec 16, 8:25 PM ET",

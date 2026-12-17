@@ -1,14 +1,14 @@
 {
- "generated_at_et": "2026-12-17 12:52 ET",
+ "generated_at_et": "2026-12-17 13:59 ET",
  "window_hours": 24,
  "label": "dropped off (likely censored when there is hard evidence)",
  "note": "Left a hot list from the top 10 without sliding, early for that list, still gone 1 h later. A signal, not proof. Items with hard evidence are labeled Likely censored; the rest Dropped off.",
  "count": 5,
  "cut": {
-  "flagged": 83,
+  "flagged": 81,
   "came back once before": 7,
   "gone under 60 min": 0,
-  "not in the top 10 when it left": 38,
+  "not in the top 10 when it left": 36,
   "slid down before leaving": 2,
   "on the list a normal length of time": 22,
   "inside the list's normal rotation": 1,
@@ -83,13 +83,7 @@
    "evidence": [
     "Dropped off while hot 热度高时突然消失: peak #4, last ranks #14 → #14 → #4 → #4 → #4 → #4",
     "Re-check after 10 min 复查: still gone from the list; search link still loads (HTTP 200) at Dec 16, 8:39 PM ET",
-    "Re-check after 1 h 复查: still gone from the list; search link still loads (HTTP 200) at Dec 16, 9:29 PM ET",
-    {
-     "type": "Still covered elsewhere 其他来源仍有报道",
-     "source": "World Journal 世界日報 (US)",
-     "url": "https://www.worldjournal.com/wj/story/121477/9947442",
-     "published": null
-    }
+    "Re-check after 1 h 复查: still gone from the list; search link still loads (HTTP 200) at Dec 16, 9:29 PM ET"
    ]
   },
   {
