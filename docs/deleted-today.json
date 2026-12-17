@@ -1,20 +1,20 @@
 {
- "generated_at_et": "2026-12-17 07:16 ET",
+ "generated_at_et": "2026-12-17 08:23 ET",
  "window_hours": 24,
  "label": "dropped off (likely censored when there is hard evidence)",
  "note": "Left a hot list from the top 10 without sliding, early for that list, still gone 1 h later. A signal, not proof. Items with hard evidence are labeled Likely censored; the rest Dropped off.",
  "count": 7,
  "cut": {
-  "flagged": 87,
+  "flagged": 84,
   "came back once before": 7,
-  "gone under 60 min": 5,
-  "not in the top 10 when it left": 33,
-  "slid down before leaving": 0,
-  "on the list a normal length of time": 24,
+  "gone under 60 min": 2,
+  "not in the top 10 when it left": 34,
+  "slid down before leaving": 1,
+  "on the list a normal length of time": 23,
   "inside the list's normal rotation": 0,
-  "still on another hot list": 3,
-  "left with other flagged topics (batch drop)": 3,
-  "retitled": 2,
+  "still on another hot list": 2,
+  "left with other flagged topics (batch drop)": 2,
+  "retitled": 3,
   "topic still on the list": 3,
   "same story as a kept item": 0,
   "kept": 7
@@ -167,16 +167,22 @@
    "minutes_on_list": 43,
    "url": "https://www.toutiao.com/trending/7719877492903297562/",
    "official_line": {
-    "source": "Beijing News 新京报",
-    "title": "研考周六开考，多地明确：戴眼镜考生须自行摘下眼镜配合专项检查",
-    "url": "https://www.bjnews.com.cn/detail/1797491479168188.html",
-    "published": "2026-12-17T07:42:23Z"
+    "source": "People's Daily+ 人民网+ app",
+    "title": "北京、上海考研规定考生须摘眼镜检查",
+    "url": "https://app.people.cn/h5/detail/normal/7139094108390400",
+    "published": "2026-12-17T06:37:13Z"
    },
    "official_line_zh": null,
    "evidence": [
     "Dropped off while hot 热度高时突然消失: peak #8, last ranks #8 → #8 → #8 → #8 → #8 → #8",
     "Re-check after 10 min 复查: still gone from the list; search link still loads (HTTP 200) at Dec 17, 6:15 AM ET",
-    "Re-check after 1 h 复查: still gone from the list; search link still loads (HTTP 200) at Dec 17, 6:41 AM ET"
+    "Re-check after 1 h 复查: still gone from the list; search link still loads (HTTP 200) at Dec 17, 6:41 AM ET",
+    {
+     "type": "Still covered elsewhere 其他来源仍有报道",
+     "source": "Epoch Times Chinese 大纪元",
+     "url": "https://www.epochtimes.com/b5/26/12/17/n14909115.htm",
+     "published": null
+    }
    ]
   }
  ]

@@ -34,7 +34,13 @@
    "evidence": [
     "Dropped off while hot 热度高时突然消失: peak #8, last ranks #8 → #8 → #8 → #8 → #8 → #8",
     "Re-check after 10 min 复查: still gone from the list; search link still loads (HTTP 200) at Dec 17, 6:15 AM ET",
-    "Re-check after 1 h 复查: still gone from the list; search link still loads (HTTP 200) at Dec 17, 6:41 AM ET"
+    "Re-check after 1 h 复查: still gone from the list; search link still loads (HTTP 200) at Dec 17, 6:41 AM ET",
+    {
+     "published": null,
+     "source": "Epoch Times Chinese 大纪元",
+     "type": "Still covered elsewhere 其他来源仍有报道",
+     "url": "https://www.epochtimes.com/b5/26/12/17/n14909115.htm"
+    }
    ],
    "evidence_strength": "standard",
    "first_missing_et": "Dec 17, 5:25 AM ET",
@@ -47,10 +53,10 @@
    "minutes_on_list": 43,
    "notable": false,
    "official_line": {
-    "published": "2026-12-17T07:42:23Z",
-    "source": "Beijing News 新京报",
-    "title": "研考周六开考，多地明确：戴眼镜考生须自行摘下眼镜配合专项检查",
-    "url": "https://www.bjnews.com.cn/detail/1797491479168188.html"
+    "published": "2026-12-17T06:37:13Z",
+    "source": "People's Daily+ 人民网+ app",
+    "title": "北京、上海考研规定考生须摘眼镜检查",
+    "url": "https://app.people.cn/h5/detail/normal/7139094108390400"
    },
    "official_line_zh": null,
    "peak_rank": 8,
