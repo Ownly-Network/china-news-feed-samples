@@ -1,14 +1,14 @@
 {
- "generated_at_et": "2026-12-17 17:26 ET",
+ "generated_at_et": "2026-12-17 18:43 ET",
  "window_hours": 24,
  "label": "dropped off (likely censored when there is hard evidence)",
  "note": "Left a hot list from the top 10 without sliding, early for that list, still gone 1 h later. A signal, not proof. Items with hard evidence are labeled Likely censored; the rest Dropped off.",
  "count": 5,
  "cut": {
-  "flagged": 81,
-  "came back once before": 7,
-  "gone under 60 min": 0,
-  "not in the top 10 when it left": 36,
+  "flagged": 80,
+  "came back once before": 5,
+  "gone under 60 min": 2,
+  "not in the top 10 when it left": 35,
   "slid down before leaving": 2,
   "on the list a normal length of time": 22,
   "inside the list's normal rotation": 1,
@@ -101,10 +101,10 @@
    "minutes_on_list": 60,
    "url": "https://www.toutiao.com/trending/7719414363408891945/",
    "official_line": {
-    "source": "People's Daily app 人民日报客户端 (peopleapp.com)",
-    "title": "雪天该不该点外卖引争议，要用制度为骑手“兜底”",
-    "url": "https://www.peopleapp.com/column/30053796220-500007835468",
-    "published": "2026-12-17T12:29:51Z"
+    "source": "Yangcheng Evening News 羊城晚报 (金羊网)",
+    "title": "雪天该不该点外卖不该再成为一个问题",
+    "url": "https://ep.ycwb.com/epaper/ycwb/html/2026-12/18/content_2977_775916.htm",
+    "published": "2026-12-18"
    },
    "official_line_zh": null,
    "evidence": [
@@ -128,10 +128,10 @@
    "minutes_on_list": 43,
    "url": "https://www.toutiao.com/trending/7719877492903297562/",
    "official_line": {
-    "source": "Tencent News 腾讯网",
-    "title": "今日数据精选：存储芯片近期告别普涨；京沪考研考生须摘眼镜检查",
-    "url": "https://new.qq.com/rain/a/20261218A036X500",
-    "published": "2026-12-18 04:21:10"
+    "source": "People's Daily+ 人民网+ app",
+    "title": "北京、上海考研规定考生须摘眼镜检查",
+    "url": "https://app.people.cn/h5/detail/normal/7139094108390400",
+    "published": "2026-12-17T06:37:13Z"
    },
    "official_line_zh": null,
    "evidence": [
