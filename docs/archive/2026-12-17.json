@@ -99,12 +99,6 @@
     },
     {
      "published": null,
-     "source": "Weibo 微博 trending history 热搜历史 (GitHub, justjavac)",
-     "type": "Still covered elsewhere 其他来源仍有报道",
-     "url": "https://s.weibo.com//weibo?q=%23%E8%8B%B9%E6%9E%9C%E6%94%B6%E7%B4%A7Apple%E8%B4%A6%E6%88%B7%E9%99%90%E5%88%B6%23&t=31&band_rank=4&Refer=top"
-    },
-    {
-     "published": null,
      "source": "Weibo 微博 trending history 热搜历史 (GitHub, bhwa233)",
      "type": "Still covered elsewhere 其他来源仍有报道",
      "url": "https://m.weibo.cn/search?containerid=100103type%3D1%26t%3D10%26q%3D%23%E8%8B%B9%E6%9E%9C%E6%94%B6%E7%B4%A7Apple%E8%B4%A6%E6%88%B7%E9%99%90%E5%88%B6%23&stream_entry_id=31&isnewpage=1&extparam=seat%3D1%26lcate%3D5001%26pos%3D4%26band_rank%3D4%26q%3D%2523%25E8%258B%25B9%25E6%259E%259C%25E6%2594%25B6%25E7%25B4%25A7Apple%25E8%25B4%25A6%25E6%2588%25B7%25E9%2599%2590%25E5%2588%25B6%2523%26cate%3D5001%26dgr%3D0%26stream_entry_id%3D31%26realpos%3D4%26flag%3D1%26filter_type%3Drealtimehot%26c_type%3D31%26display_time%3D1797525028%26pre_seqid%3D179752502842403524877127&launchid=10000360-page_H5"
@@ -120,13 +114,8 @@
    "last_seen_et": "Dec 17, 8:05 PM ET",
    "minutes_on_list": 43,
    "notable": false,
-   "official_line": {
-    "published": "2026-12-18T04:11:31Z",
-    "source": "IT Home IT之家",
-    "title": "ChatGPT 智能体 Dots 登陆苹果 Apple Watch",
-    "url": "https://www.ithome.com/1/043/973.htm"
-   },
-   "official_line_zh": null,
+   "official_line": "No official comment found",
+   "official_line_zh": "未找到官方回应",
    "peak_rank": 9,
    "platform": "toutiao",
    "platform_name": "Toutiao 今日头条",
@@ -180,10 +169,10 @@
    "minutes_on_list": 103,
    "notable": false,
    "official_line": {
-    "published": "2026-12-18T12:32:55",
-    "source": "Yicai 第一财经",
-    "title": "一财主播说｜AI用22分钟破解打码图 马赛克不安全了怎么办？",
-    "url": "https://www.yicai.com/news/103496662.html"
+    "published": "2026-12-18 09:23:04",
+    "source": "NetEase News 网易新闻",
+    "title": "打马赛克可能也不安全了 实测AI用22分钟破解聊天记录",
+    "url": "https://www.163.com/dy/article/LECVRHGS0519DDQ2.html"
    },
    "official_line_zh": null,
    "peak_rank": 5,
@@ -205,12 +194,6 @@
      "source": "Weibo 微博 trending history 热搜历史 (GitHub, bhwa233)",
      "type": "Matching entry on a censorship tracker / archive 审查追踪记录",
      "url": "https://m.weibo.cn/search?containerid=100103type%3D1%26t%3D10%26q%3D%23%E5%A5%B3%E5%AD%90%E8%A2%AB%E9%A2%86%E5%AF%BC%E5%8F%AB%E4%B9%96%E5%AE%9D5%E5%B9%B4%E7%A1%AE%E8%AF%8A%E6%8A%91%E9%83%81%23&stream_entry_id=31&isnewpage=1&extparam=seat%3D1%26filter_type%3Drealtimehot%26lcate%3D5001%26realpos%3D1%26flag%3D1%26cate%3D5001%26dgr%3D0%26stream_entry_id%3D31%26c_type%3D31%26band_rank%3D1%26pos%3D0%26q%3D%2523%25E5%25A5%25B3%25E5%25AD%2590%25E8%25A2%25AB%25E9%25A2%2586%25E5%25AF%25BC%25E5%258F%25AB%25E4%25B9%2596%25E5%25AE%259D5%25E5%25B9%25B4%25E7%25A1%25AE%25E8%25AF%258A%25E6%258A%2591%25E9%2583%2581%2523%26display_time%3D1797557165%26pre_seqid%3D179755716526201590250122&launchid=10000360-page_H5"
-    },
-    {
-     "published": "2026-12-18",
-     "source": "Weibo 微博 trending history 热搜历史 (GitHub, justjavac)",
-     "type": "Matching entry on a censorship tracker / archive 审查追踪记录",
-     "url": "https://s.weibo.com//weibo?q=%23%E5%A5%B3%E5%AD%90%E8%A2%AB%E9%A2%86%E5%AF%BC%E5%8F%AB%E4%B9%96%E5%AE%9D5%E5%B9%B4%E7%A1%AE%E8%AF%8A%E6%8A%91%E9%83%81%23&t=31&band_rank=2&Refer=top"
     }
    ],
    "evidence_strength": "standard",
@@ -224,10 +207,10 @@
    "minutes_on_list": 57,
    "notable": false,
    "official_line": {
-    "published": "2026-12-18 13:21:59",
-    "source": "Tencent News 腾讯网",
-    "title": "入职5年，领导常喊“乖宝”“小公主”，还称我就是要宠着你，女子应激确诊抑郁后起诉，法院：不构成性骚扰，判赔8000元并在公司大群道歉",
-    "url": "https://new.qq.com/rain/a/20261218A0AFEB00"
+    "published": "2026-12-18 10:19:52",
+    "source": "NetEase News 网易新闻",
+    "title": "女子被领导叫＂最完美的小公主＂5年 确诊重度焦虑抑郁",
+    "url": "https://www.163.com/dy/article/LEE3I40T0550HXM1.html"
    },
    "official_line_zh": null,
    "peak_rank": 7,
@@ -262,10 +245,10 @@
    "minutes_on_list": 107,
    "notable": false,
    "official_line": {
-    "published": "",
-    "source": "Cailian Press 财联社",
-    "title": "安卓版微信有漏洞能被攻破？微信刚刚回应",
-    "url": "https://www.cls.cn/detail/2565858"
+    "published": "2026-12-18 14:04:58",
+    "source": "NetEase News 网易新闻",
+    "title": "微信回应＂安卓版本可被攻破＂：已快速完成全量修复",
+    "url": "https://www.163.com/news/article/LEEGE95R0001899O.html"
    },
    "official_line_zh": null,
    "peak_rank": 8,
