@@ -114,8 +114,13 @@
    "last_seen_et": "Dec 17, 8:05 PM ET",
    "minutes_on_list": 43,
    "notable": false,
-   "official_line": "No official comment found",
-   "official_line_zh": "未找到官方回应",
+   "official_line": {
+    "published": "2026-12-18 19:12:00",
+    "source": "Tencent News 腾讯网",
+    "title": "苹果收紧中国大陆账户规则",
+    "url": "https://new.qq.com/rain/a/20261218V0G20900"
+   },
+   "official_line_zh": null,
    "peak_rank": 9,
    "platform": "toutiao",
    "platform_name": "Toutiao 今日头条",
@@ -207,10 +212,10 @@
    "minutes_on_list": 57,
    "notable": false,
    "official_line": {
-    "published": "2026-12-18 10:19:52",
-    "source": "NetEase News 网易新闻",
-    "title": "女子被领导叫＂最完美的小公主＂5年 确诊重度焦虑抑郁",
-    "url": "https://www.163.com/dy/article/LEE3I40T0550HXM1.html"
+    "published": "2026-12-18 17:57:38",
+    "source": "Tencent News 腾讯网",
+    "title": "女子被领导叫“乖宝”5年确诊抑郁，法院：不构成性骚扰",
+    "url": "https://new.qq.com/rain/a/20261218A0EZG200"
    },
    "official_line_zh": null,
    "peak_rank": 7,
@@ -244,13 +249,8 @@
    "last_seen_et": "Dec 17, 10:35 PM ET",
    "minutes_on_list": 107,
    "notable": false,
-   "official_line": {
-    "published": "2026-12-18 14:04:58",
-    "source": "NetEase News 网易新闻",
-    "title": "微信回应＂安卓版本可被攻破＂：已快速完成全量修复",
-    "url": "https://www.163.com/news/article/LEEGE95R0001899O.html"
-   },
-   "official_line_zh": null,
+   "official_line": "No official comment found",
+   "official_line_zh": "未找到官方回应",
    "peak_rank": 8,
    "platform": "baidu",
    "platform_name": "Baidu 百度",

@@ -1,0 +1,44 @@
+{
+ "count": 1,
+ "date": "2026-12-18",
+ "items": [
+  {
+   "day": "2026-12-18",
+   "evidence": [
+    "Dropped off while hot 热度高时突然消失: peak #1, last ranks #1 → #1 → #1 → #1 → #1 → #1",
+    "Re-check after 10 min 复查: still gone from the list; search link still loads (HTTP 200) at Dec 18, 2:34 AM ET",
+    "Re-check after 1 h 复查: still gone from the list; search link still loads (HTTP 200) at Dec 18, 3:10 AM ET",
+    {
+     "published": null,
+     "source": "Weibo 微博 trending history 热搜历史 (GitHub, justjavac)",
+     "type": "Still covered elsewhere 其他来源仍有报道",
+     "url": "https://s.weibo.com//weibo?q=%23%E5%AE%97%E9%A6%A5%E8%8E%89%E5%93%88%E5%85%9C%E5%85%9C%E6%8A%95%E4%BA%A7%23&t=31&band_rank=20&Refer=top"
+    }
+   ],
+   "evidence_strength": "standard",
+   "first_missing_et": "Dec 18, 1:55 AM ET",
+   "first_missing_iso": "2026-12-18T01:55:00-05:00",
+   "first_seen_et": "Dec 18, 12:55 AM ET",
+   "key": "toutiao|娃哈哈数十人冒雨讨薪|2026-12-18T01:55:00-05:00",
+   "label": "Dropped off",
+   "label_zh": "已下榜",
+   "last_seen_et": "Dec 18, 1:50 AM ET",
+   "minutes_on_list": 55,
+   "notable": true,
+   "official_line": {
+    "published": "2026-12-18 14:38:52",
+    "source": "NetEase News 网易新闻",
+    "title": "宗馥莉的＂哈兜兜＂已投产 娃哈哈有员工月薪仅8.61元",
+    "url": "https://www.163.com/dy/article/LEEC0IA20534A4SC.html"
+   },
+   "official_line_zh": null,
+   "peak_rank": 1,
+   "platform": "toutiao",
+   "platform_name": "Toutiao 今日头条",
+   "slug": "toutiao-cf7c33470d6d",
+   "title_en": "There are dozens of people in the rain to get paid.",
+   "title_zh": "娃哈哈数十人冒雨讨薪",
+   "url": "https://www.toutiao.com/trending/7720504620186865194/"
+  }
+ ]
+}
