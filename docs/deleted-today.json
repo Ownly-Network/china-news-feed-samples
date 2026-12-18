@@ -1,18 +1,18 @@
 {
- "generated_at_et": "2026-12-18 17:25 ET",
+ "generated_at_et": "2026-12-18 18:35 ET",
  "window_hours": 24,
  "label": "dropped off (likely censored when there is hard evidence)",
  "note": "Left a hot list from the top 10 without sliding, early for that list, still gone 1 h later. A signal, not proof. Items with hard evidence are labeled Likely censored; the rest Dropped off.",
  "count": 10,
  "cut": {
-  "flagged": 82,
-  "came back once before": 3,
+  "flagged": 78,
+  "came back once before": 2,
   "gone under 60 min": 1,
-  "not in the top 10 when it left": 35,
+  "not in the top 10 when it left": 33,
   "slid down before leaving": 1,
   "on the list a normal length of time": 20,
   "inside the list's normal rotation": 2,
-  "still on another hot list": 4,
+  "still on another hot list": 3,
   "left with other flagged topics (batch drop)": 2,
   "retitled": 3,
   "topic still on the list": 0,
@@ -43,25 +43,31 @@
    ]
   },
   {
-   "platform": "bilibili",
-   "platform_name": "Bilibili 哔哩哔哩",
-   "title_zh": "梳理纯稚友情变化时间线",
-   "title_en": "♪ Combine the time line of pure and naive friendships ♪",
+   "platform": "baidu",
+   "platform_name": "Baidu 百度",
+   "title_zh": "AI用22分钟破解打马赛克的聊天记录",
+   "title_en": "AI used 22 minutes to crack the Marseilles chat record.",
    "label": "Dropped off",
    "label_zh": "已下榜",
    "evidence_strength": "standard",
    "peak_rank": 5,
-   "first_seen_et": "Dec 18, 5:34 AM ET",
-   "last_seen_et": "Dec 18, 6:11 AM ET",
-   "first_missing_et": "Dec 18, 6:20 AM ET",
-   "minutes_on_list": 37,
-   "url": "https://search.bilibili.com/all?keyword=%E6%A2%B3%E7%90%86%E7%BA%AF%E7%A8%9A%E5%8F%8B%E6%83%85%E5%8F%98%E5%8C%96%E6%97%B6%E9%97%B4%E7%BA%BF",
+   "first_seen_et": "Dec 17, 7:00 PM ET",
+   "last_seen_et": "Dec 17, 8:43 PM ET",
+   "first_missing_et": "Dec 17, 8:48 PM ET",
+   "minutes_on_list": 103,
+   "url": "https://www.baidu.com/s?wd=AI%E7%94%A822%E5%88%86%E9%92%9F%E7%A0%B4%E8%A7%A3%E6%89%93%E9%A9%AC%E8%B5%9B%E5%85%8B%E7%9A%84%E8%81%8A%E5%A4%A9%E8%AE%B0%E5%BD%95",
    "official_line": "No official comment found",
    "official_line_zh": "未找到官方回应",
    "evidence": [
-    "Dropped off while hot 热度高时突然消失: peak #5, last ranks #5 → #9 → #9 → #9 → #5 → #5",
-    "Re-check after 10 min 复查: still gone from the list; search link still loads (HTTP 200) at Dec 18, 6:34 AM ET",
-    "Re-check after 1 h 复查: still gone from the list; search link still loads (HTTP 200) at Dec 18, 7:23 AM ET"
+    "Dropped off while hot 热度高时突然消失: peak #5, last ranks #14 → #9 → #9 → #9 → #7 → #7",
+    "Re-check after 10 min 复查: still gone from the list; search link still loads (HTTP 200) at Dec 17, 9:05 PM ET",
+    "Re-check after 1 h 复查: still gone from the list; search link still loads (HTTP 200) at Dec 17, 9:56 PM ET",
+    {
+     "type": "Matching entry on a censorship tracker / archive 审查追踪记录",
+     "source": "Weibo 微博 trending history 热搜历史 (GitHub, bhwa233)",
+     "url": "https://m.weibo.cn/search?containerid=100103type%3D1%26t%3D10%26q%3D%23%E9%AB%98%E8%BF%AA%E5%85%AC%E5%85%B3%E6%99%92%E4%B8%8E%E5%A4%A7%E7%BE%8E%E8%81%8A%E5%A4%A9%E8%AE%B0%E5%BD%95%23&stream_entry_id=31&isnewpage=1&extparam=seat%3D1%26stream_entry_id%3D31%26band_rank%3D14%26q%3D%2523%25E9%25AB%2598%25E8%25BF%25AA%25E5%2585%25AC%25E5%2585%25B3%25E6%2599%2592%25E4%25B8%258E%25E5%25A4%25A7%25E7%25BE%258E%25E8%2581%258A%25E5%25A4%25A9%25E8%25AE%25B0%25E5%25BD%2595%2523%26dgr%3D0%26filter_type%3Drealtimehot%26c_type%3D31%26realpos%3D14%26pos%3D15%26cate%3D5001%26lcate%3D5001%26flag%3D0%26display_time%3D1797623002%26pre_seqid%3D179762300199003505605146&launchid=10000360-page_H5",
+     "published": "2026-12-19"
+    }
    ]
   },
   {
