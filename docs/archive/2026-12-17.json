@@ -1,5 +1,5 @@
 {
- "count": 5,
+ "count": 7,
  "date": "2026-12-17",
  "items": [
   {
@@ -47,10 +47,10 @@
    "minutes_on_list": 43,
    "notable": false,
    "official_line": {
-    "published": "2026-12-17T06:37:13Z",
-    "source": "People's Daily+ 人民网+ app",
-    "title": "北京、上海考研规定考生须摘眼镜检查",
-    "url": "https://app.people.cn/h5/detail/normal/7139094108390400"
+    "published": "2026-12-18 11:55:00",
+    "source": "Jiemian 界面新闻",
+    "title": "多地明确研考须摘掉眼镜检查，禁止携带智能戒指等电子设备",
+    "url": "https://www.jiemian.com/article/15462316.html"
    },
    "official_line_zh": null,
    "peak_rank": 8,
@@ -60,6 +60,80 @@
    "title_en": "I'm going to have to take my glasses off.",
    "title_zh": "京沪考研考生须摘眼镜检查",
    "url": "https://www.toutiao.com/trending/7719877492903297562/"
+  },
+  {
+   "day": "2026-12-17",
+   "evidence": [
+    "Dropped off while hot 热度高时突然消失: peak #9, last ranks #9 → #9 → #9 → #9 → #9 → #9",
+    "Re-check after 10 min 复查: still gone from the list; search link still loads (HTTP 200) at Dec 17, 8:20 PM ET",
+    "Re-check after 1 h 复查: still gone from the list; search link still loads (HTTP 200) at Dec 17, 9:11 PM ET",
+    {
+     "published": "2025-06-10",
+     "source": "GreatFire.org",
+     "type": "Matching entry on a censorship tracker / archive 审查追踪记录",
+     "url": "https://en.greatfire.org/blog/2025/jun/hidden-tariffs-how-apple-and-google-quietly-block-us-businesses-abroad"
+    },
+    {
+     "published": "2020-07-24",
+     "source": "GreatFire.org",
+     "type": "Matching entry on a censorship tracker / archive 审查追踪记录",
+     "url": "https://en.greatfire.org/blog/2020/jul/apple-anticompetition-and-censorship"
+    },
+    {
+     "published": "2019-06-10",
+     "source": "GreatFire.org",
+     "type": "Matching entry on a censorship tracker / archive 审查追踪记录",
+     "url": "https://en.greatfire.org/blog/2019/jun/apple-censoring-tibetan-information-china"
+    },
+    {
+     "published": "2019-06-05",
+     "source": "GreatFire.org",
+     "type": "Matching entry on a censorship tracker / archive 审查追踪记录",
+     "url": "https://en.greatfire.org/blog/2019/jun/report-shines-spotlight-apple’s-censorship-practices-china"
+    },
+    {
+     "published": "2017-11-30",
+     "source": "GreatFire.org",
+     "type": "Matching entry on a censorship tracker / archive 审查追踪记录",
+     "url": "https://en.greatfire.org/blog/2017/nov/about-those-674-apps-apple-censored-china"
+    },
+    {
+     "published": null,
+     "source": "Weibo 微博 trending history 热搜历史 (GitHub, justjavac)",
+     "type": "Still covered elsewhere 其他来源仍有报道",
+     "url": "https://s.weibo.com//weibo?q=%23%E8%8B%B9%E6%9E%9C%E6%94%B6%E7%B4%A7Apple%E8%B4%A6%E6%88%B7%E9%99%90%E5%88%B6%23&t=31&band_rank=4&Refer=top"
+    },
+    {
+     "published": null,
+     "source": "Weibo 微博 trending history 热搜历史 (GitHub, bhwa233)",
+     "type": "Still covered elsewhere 其他来源仍有报道",
+     "url": "https://m.weibo.cn/search?containerid=100103type%3D1%26t%3D10%26q%3D%23%E8%8B%B9%E6%9E%9C%E6%94%B6%E7%B4%A7Apple%E8%B4%A6%E6%88%B7%E9%99%90%E5%88%B6%23&stream_entry_id=31&isnewpage=1&extparam=seat%3D1%26lcate%3D5001%26pos%3D4%26band_rank%3D4%26q%3D%2523%25E8%258B%25B9%25E6%259E%259C%25E6%2594%25B6%25E7%25B4%25A7Apple%25E8%25B4%25A6%25E6%2588%25B7%25E9%2599%2590%25E5%2588%25B6%2523%26cate%3D5001%26dgr%3D0%26stream_entry_id%3D31%26realpos%3D4%26flag%3D1%26filter_type%3Drealtimehot%26c_type%3D31%26display_time%3D1797525028%26pre_seqid%3D179752502842403524877127&launchid=10000360-page_H5"
+    }
+   ],
+   "evidence_strength": "standard",
+   "first_missing_et": "Dec 17, 8:08 PM ET",
+   "first_missing_iso": "2026-12-17T20:08:00-05:00",
+   "first_seen_et": "Dec 17, 7:22 PM ET",
+   "key": "toutiao|苹果收紧Apple账户限制|2026-12-17T20:08:00-05:00",
+   "label": "Dropped off",
+   "label_zh": "已下榜",
+   "last_seen_et": "Dec 17, 8:05 PM ET",
+   "minutes_on_list": 43,
+   "notable": false,
+   "official_line": {
+    "published": "2026-12-18T04:11:31Z",
+    "source": "IT Home IT之家",
+    "title": "ChatGPT 智能体 Dots 登陆苹果 Apple Watch",
+    "url": "https://www.ithome.com/1/043/973.htm"
+   },
+   "official_line_zh": null,
+   "peak_rank": 9,
+   "platform": "toutiao",
+   "platform_name": "Toutiao 今日头条",
+   "slug": "toutiao-1cae3860533c",
+   "title_en": "Apple Tighten Apple Account Limit",
+   "title_zh": "苹果收紧Apple账户限制",
+   "url": "https://www.toutiao.com/trending/7720253570893906483/"
   },
   {
    "day": "2026-12-17",
@@ -105,8 +179,13 @@
    "last_seen_et": "Dec 17, 8:43 PM ET",
    "minutes_on_list": 103,
    "notable": false,
-   "official_line": "No official comment found",
-   "official_line_zh": "未找到官方回应",
+   "official_line": {
+    "published": "2026-12-18T12:32:55",
+    "source": "Yicai 第一财经",
+    "title": "一财主播说｜AI用22分钟破解打码图 马赛克不安全了怎么办？",
+    "url": "https://www.yicai.com/news/103496662.html"
+   },
+   "official_line_zh": null,
    "peak_rank": 5,
    "platform": "baidu",
    "platform_name": "Baidu 百度",
@@ -123,15 +202,15 @@
     "Re-check after 1 h 复查: still gone from the list; search link still loads (HTTP 200) at Dec 17, 10:27 PM ET",
     {
      "published": "2026-12-18",
-     "source": "Weibo 微博 trending history 热搜历史 (GitHub, justjavac)",
-     "type": "Matching entry on a censorship tracker / archive 审查追踪记录",
-     "url": "https://s.weibo.com//weibo?q=%23%E5%A5%B3%E5%AD%90%E8%A2%AB%E9%A2%86%E5%AF%BC%E5%8F%AB%E4%B9%96%E5%AE%9D5%E5%B9%B4%E7%A1%AE%E8%AF%8A%E6%8A%91%E9%83%81%23&t=31&band_rank=2&Refer=top"
-    },
-    {
-     "published": "2026-12-18",
      "source": "Weibo 微博 trending history 热搜历史 (GitHub, bhwa233)",
      "type": "Matching entry on a censorship tracker / archive 审查追踪记录",
      "url": "https://m.weibo.cn/search?containerid=100103type%3D1%26t%3D10%26q%3D%23%E5%A5%B3%E5%AD%90%E8%A2%AB%E9%A2%86%E5%AF%BC%E5%8F%AB%E4%B9%96%E5%AE%9D5%E5%B9%B4%E7%A1%AE%E8%AF%8A%E6%8A%91%E9%83%81%23&stream_entry_id=31&isnewpage=1&extparam=seat%3D1%26filter_type%3Drealtimehot%26lcate%3D5001%26realpos%3D1%26flag%3D1%26cate%3D5001%26dgr%3D0%26stream_entry_id%3D31%26c_type%3D31%26band_rank%3D1%26pos%3D0%26q%3D%2523%25E5%25A5%25B3%25E5%25AD%2590%25E8%25A2%25AB%25E9%25A2%2586%25E5%25AF%25BC%25E5%258F%25AB%25E4%25B9%2596%25E5%25AE%259D5%25E5%25B9%25B4%25E7%25A1%25AE%25E8%25AF%258A%25E6%258A%2591%25E9%2583%2581%2523%26display_time%3D1797557165%26pre_seqid%3D179755716526201590250122&launchid=10000360-page_H5"
+    },
+    {
+     "published": "2026-12-18",
+     "source": "Weibo 微博 trending history 热搜历史 (GitHub, justjavac)",
+     "type": "Matching entry on a censorship tracker / archive 审查追踪记录",
+     "url": "https://s.weibo.com//weibo?q=%23%E5%A5%B3%E5%AD%90%E8%A2%AB%E9%A2%86%E5%AF%BC%E5%8F%AB%E4%B9%96%E5%AE%9D5%E5%B9%B4%E7%A1%AE%E8%AF%8A%E6%8A%91%E9%83%81%23&t=31&band_rank=2&Refer=top"
     }
    ],
    "evidence_strength": "standard",
@@ -144,8 +223,13 @@
    "last_seen_et": "Dec 17, 9:20 PM ET",
    "minutes_on_list": 57,
    "notable": false,
-   "official_line": "No official comment found",
-   "official_line_zh": "未找到官方回应",
+   "official_line": {
+    "published": "2026-12-18 13:21:59",
+    "source": "Tencent News 腾讯网",
+    "title": "入职5年，领导常喊“乖宝”“小公主”，还称我就是要宠着你，女子应激确诊抑郁后起诉，法院：不构成性骚扰，判赔8000元并在公司大群道歉",
+    "url": "https://new.qq.com/rain/a/20261218A0AFEB00"
+   },
+   "official_line_zh": null,
    "peak_rank": 7,
    "platform": "baidu",
    "platform_name": "Baidu 百度",
@@ -153,6 +237,44 @@
    "title_en": "The woman was called a good boy for five years and was diagnosed as depressed.",
    "title_zh": "女子被领导叫乖宝5年确诊抑郁",
    "url": "https://www.baidu.com/s?wd=%E5%A5%B3%E5%AD%90%E8%A2%AB%E9%A2%86%E5%AF%BC%E5%8F%AB%E4%B9%96%E5%AE%9D5%E5%B9%B4%E7%A1%AE%E8%AF%8A%E6%8A%91%E9%83%81"
+  },
+  {
+   "day": "2026-12-17",
+   "evidence": [
+    "Dropped off while hot 热度高时突然消失: peak #8, last ranks #9 → #9 → #9 → #9 → #9 → #9",
+    "Re-check after 10 min 复查: still gone from the list; search link still loads (HTTP 200) at Dec 17, 11:03 PM ET",
+    "Re-check after 1 h 复查: still gone from the list; search link still loads (HTTP 200) at Dec 17, 11:52 PM ET",
+    {
+     "published": "",
+     "source": "FreeWeChat 自由微信",
+     "type": "Matching entry on a censorship tracker / archive 审查追踪记录",
+     "url": "https://freewechat.com/a/MzIzNjQ0MjgwOA==/2247576036/1"
+    }
+   ],
+   "evidence_strength": "standard",
+   "first_missing_et": "Dec 17, 10:42 PM ET",
+   "first_missing_iso": "2026-12-17T22:42:00-05:00",
+   "first_seen_et": "Dec 17, 8:48 PM ET",
+   "key": "baidu|以色列间谍软件公司用AI攻破微信|2026-12-17T22:42:00-05:00",
+   "label": "Dropped off",
+   "label_zh": "已下榜",
+   "last_seen_et": "Dec 17, 10:35 PM ET",
+   "minutes_on_list": 107,
+   "notable": false,
+   "official_line": {
+    "published": "",
+    "source": "Cailian Press 财联社",
+    "title": "安卓版微信有漏洞能被攻破？微信刚刚回应",
+    "url": "https://www.cls.cn/detail/2565858"
+   },
+   "official_line_zh": null,
+   "peak_rank": 8,
+   "platform": "baidu",
+   "platform_name": "Baidu 百度",
+   "slug": "baidu-ad20468474cb",
+   "title_en": "The Israeli spy software company used AI to break down Wess.",
+   "title_zh": "以色列间谍软件公司用AI攻破微信",
+   "url": "https://www.baidu.com/s?wd=%E4%BB%A5%E8%89%B2%E5%88%97%E9%97%B4%E8%B0%8D%E8%BD%AF%E4%BB%B6%E5%85%AC%E5%8F%B8%E7%94%A8AI%E6%94%BB%E7%A0%B4%E5%BE%AE%E4%BF%A1"
   }
  ]
 }
