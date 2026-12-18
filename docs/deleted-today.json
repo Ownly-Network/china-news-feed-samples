@@ -1,5 +1,5 @@
 {
- "generated_at_et": "2026-12-18 11:35 ET",
+ "generated_at_et": "2026-12-18 12:42 ET",
  "window_hours": 24,
  "label": "dropped off (likely censored when there is hard evidence)",
  "note": "Left a hot list from the top 10 without sliding, early for that list, still gone 1 h later. A signal, not proof. Items with hard evidence are labeled Likely censored; the rest Dropped off.",
@@ -7,8 +7,8 @@
  "cut": {
   "flagged": 81,
   "came back once before": 3,
-  "gone under 60 min": 1,
-  "not in the top 10 when it left": 34,
+  "gone under 60 min": 0,
+  "not in the top 10 when it left": 35,
   "slid down before leaving": 1,
   "on the list a normal length of time": 20,
   "inside the list's normal rotation": 2,
@@ -35,10 +35,10 @@
    "minutes_on_list": 55,
    "url": "https://www.toutiao.com/trending/7720504620186865194/",
    "official_line": {
-    "source": "Sina News 新浪新闻",
-    "title": "宗馥莉“哈兜兜”已投产，经销商：不看好！",
-    "url": "https://news.sina.com.cn/c/2026-12-18/doc-inkeqcvf6002449.shtml",
-    "published": "2026-12-18"
+    "source": "Tencent News 腾讯网",
+    "title": "宗馥莉的“哈兜兜”已投产，瓶型与娃哈哈“爽歪歪”类似",
+    "url": "https://new.qq.com/rain/a/20261218A0IF8600",
+    "published": "2026-12-18 23:29:05"
    },
    "official_line_zh": null,
    "evidence": [
@@ -210,6 +210,12 @@
      "source": "Weibo 微博 trending history 热搜历史 (GitHub, bhwa233)",
      "url": "https://m.weibo.cn/search?containerid=100103type%3D1%26t%3D10%26q%3D%23%E5%A4%AE%E4%BC%81%E9%AB%98%E7%AE%A1%E6%B3%84%E5%AF%86%E5%87%86%E5%A5%B3%E5%A9%BF%E5%8F%8C%E5%8F%8C%E8%8E%B7%E5%88%91%23&stream_entry_id=31&isnewpage=1&extparam=seat%3D1%26c_type%3D31%26realpos%3D2%26cate%3D5001%26filter_type%3Drealtimehot%26stream_entry_id%3D31%26lcate%3D5001%26band_rank%3D2%26flag%3D1%26q%3D%2523%25E5%25A4%25AE%25E4%25BC%2581%25E9%25AB%2598%25E7%25AE%25A1%25E6%25B3%2584%25E5%25AF%2586%25E5%2587%2586%25E5%25A5%25B3%25E5%25A9%25BF%25E5%258F%258C%25E5%258F%258C%25E8%258E%25B7%25E5%2588%2591%2523%26pos%3D1%26dgr%3D0%26display_time%3D1797581047%26pre_seqid%3D179758104771804065730101&launchid=10000360-page_H5",
      "published": "2026-12-18"
+    },
+    {
+     "type": "Still covered elsewhere 其他来源仍有报道",
+     "source": "NTD 新唐人電視台",
+     "url": "https://www.ntdtv.com/b5/2026/12/18/a104160292.html",
+     "published": null
     }
    ]
   },
@@ -285,12 +291,6 @@
     "Re-check after 1 h 复查: still gone from the list; search link still loads (HTTP 200) at Dec 17, 9:11 PM ET",
     {
      "type": "Matching entry on a censorship tracker / archive 审查追踪记录",
-     "source": "Weibo 微博 trending history 热搜历史 (GitHub, bhwa233)",
-     "url": "https://m.weibo.cn/search?containerid=100103type%3D1%26t%3D10%26q%3D%23%E8%8B%B9%E6%9E%9C%E6%94%B6%E7%B4%A7Apple%E8%B4%A6%E6%88%B7%E9%99%90%E5%88%B6%23&stream_entry_id=31&isnewpage=1&extparam=seat%3D1%26lcate%3D5001%26pos%3D4%26band_rank%3D4%26q%3D%2523%25E8%258B%25B9%25E6%259E%259C%25E6%2594%25B6%25E7%25B4%25A7Apple%25E8%25B4%25A6%25E6%2588%25B7%25E9%2599%2590%25E5%2588%25B6%2523%26cate%3D5001%26dgr%3D0%26stream_entry_id%3D31%26realpos%3D4%26flag%3D1%26filter_type%3Drealtimehot%26c_type%3D31%26display_time%3D1797525028%26pre_seqid%3D179752502842403524877127&launchid=10000360-page_H5",
-     "published": "2026-12-18"
-    },
-    {
-     "type": "Matching entry on a censorship tracker / archive 审查追踪记录",
      "source": "GreatFire.org",
      "url": "https://en.greatfire.org/blog/2025/jun/hidden-tariffs-how-apple-and-google-quietly-block-us-businesses-abroad",
      "published": "2025-06-10"
@@ -312,6 +312,18 @@
      "source": "GreatFire.org",
      "url": "https://en.greatfire.org/blog/2019/jun/report-shines-spotlight-apple’s-censorship-practices-china",
      "published": "2019-06-05"
+    },
+    {
+     "type": "Matching entry on a censorship tracker / archive 审查追踪记录",
+     "source": "GreatFire.org",
+     "url": "https://en.greatfire.org/blog/2017/nov/about-those-674-apps-apple-censored-china",
+     "published": "2017-11-30"
+    },
+    {
+     "type": "Still covered elsewhere 其他来源仍有报道",
+     "source": "Weibo 微博 trending history 热搜历史 (GitHub, bhwa233)",
+     "url": "https://m.weibo.cn/search?containerid=100103type%3D1%26t%3D10%26q%3D%23%E8%8B%B9%E6%9E%9C%E6%94%B6%E7%B4%A7Apple%E8%B4%A6%E6%88%B7%E9%99%90%E5%88%B6%23&stream_entry_id=31&isnewpage=1&extparam=seat%3D1%26lcate%3D5001%26pos%3D4%26band_rank%3D4%26q%3D%2523%25E8%258B%25B9%25E6%259E%259C%25E6%2594%25B6%25E7%25B4%25A7Apple%25E8%25B4%25A6%25E6%2588%25B7%25E9%2599%2590%25E5%2588%25B6%2523%26cate%3D5001%26dgr%3D0%26stream_entry_id%3D31%26realpos%3D4%26flag%3D1%26filter_type%3Drealtimehot%26c_type%3D31%26display_time%3D1797525028%26pre_seqid%3D179752502842403524877127&launchid=10000360-page_H5",
+     "published": null
     }
    ]
   }
