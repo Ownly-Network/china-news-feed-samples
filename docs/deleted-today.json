@@ -1,23 +1,23 @@
 {
- "generated_at_et": "2026-12-18 21:53 ET",
+ "generated_at_et": "2026-12-18 23:11 ET",
  "window_hours": 24,
  "label": "dropped off (likely censored when there is hard evidence)",
  "note": "Left a hot list from the top 10 without sliding, early for that list, still gone 1 h later. A signal, not proof. Items with hard evidence are labeled Likely censored; the rest Dropped off.",
- "count": 7,
+ "count": 6,
  "cut": {
-  "flagged": 81,
+  "flagged": 72,
   "came back once before": 2,
-  "gone under 60 min": 4,
-  "not in the top 10 when it left": 34,
-  "slid down before leaving": 1,
-  "on the list a normal length of time": 22,
+  "gone under 60 min": 1,
+  "not in the top 10 when it left": 32,
+  "slid down before leaving": 2,
+  "on the list a normal length of time": 21,
   "inside the list's normal rotation": 2,
   "still on another hot list": 2,
-  "left with other flagged topics (batch drop)": 4,
-  "retitled": 2,
+  "left with other flagged topics (batch drop)": 2,
+  "retitled": 1,
   "topic still on the list": 0,
   "same story as a kept item": 1,
-  "kept": 7
+  "kept": 6
  },
  "items": [
   {
@@ -39,7 +39,13 @@
    "evidence": [
     "Dropped off while hot 热度高时突然消失: peak #1, last ranks #1 → #1 → #1 → #1 → #1 → #1",
     "Re-check after 10 min 复查: still gone from the list; search link still loads (HTTP 200) at Dec 18, 2:34 AM ET",
-    "Re-check after 1 h 复查: still gone from the list; search link still loads (HTTP 200) at Dec 18, 3:10 AM ET"
+    "Re-check after 1 h 复查: still gone from the list; search link still loads (HTTP 200) at Dec 18, 3:10 AM ET",
+    {
+     "type": "Still covered elsewhere 其他来源仍有报道",
+     "source": "World Journal 世界日報 (US)",
+     "url": "https://www.worldjournal.com/wj/story/121343/9949878",
+     "published": null
+    }
    ]
   },
   {
@@ -128,28 +134,6 @@
     "Dropped off while hot 热度高时突然消失: peak #8, last ranks #8 → #8 → #8 → #8 → #8 → #8",
     "Re-check after 10 min 复查: still gone from the list; search link still loads (HTTP 200) at Dec 18, 3:49 AM ET",
     "Re-check after 1 h 复查: still gone from the list; search link still loads (HTTP 200) at Dec 18, 4:35 AM ET"
-   ]
-  },
-  {
-   "platform": "baidu",
-   "platform_name": "Baidu 百度",
-   "title_zh": "以色列间谍软件公司用AI攻破微信",
-   "title_en": "The Israeli spy software company used AI to break down Wess.",
-   "label": "Dropped off",
-   "label_zh": "已下榜",
-   "evidence_strength": "standard",
-   "peak_rank": 8,
-   "first_seen_et": "Dec 17, 8:48 PM ET",
-   "last_seen_et": "Dec 17, 10:35 PM ET",
-   "first_missing_et": "Dec 17, 10:42 PM ET",
-   "minutes_on_list": 107,
-   "url": "https://www.baidu.com/s?wd=%E4%BB%A5%E8%89%B2%E5%88%97%E9%97%B4%E8%B0%8D%E8%BD%AF%E4%BB%B6%E5%85%AC%E5%8F%B8%E7%94%A8AI%E6%94%BB%E7%A0%B4%E5%BE%AE%E4%BF%A1",
-   "official_line": "No official comment found",
-   "official_line_zh": "未找到官方回应",
-   "evidence": [
-    "Dropped off while hot 热度高时突然消失: peak #8, last ranks #9 → #9 → #9 → #9 → #9 → #9",
-    "Re-check after 10 min 复查: still gone from the list; search link still loads (HTTP 200) at Dec 17, 11:03 PM ET",
-    "Re-check after 1 h 复查: still gone from the list; search link still loads (HTTP 200) at Dec 17, 11:52 PM ET"
    ]
   },
   {
