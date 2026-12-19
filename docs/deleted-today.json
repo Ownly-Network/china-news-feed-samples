@@ -1,23 +1,23 @@
 {
- "generated_at_et": "2026-12-18 19:40 ET",
+ "generated_at_et": "2026-12-18 20:46 ET",
  "window_hours": 24,
  "label": "dropped off (likely censored when there is hard evidence)",
  "note": "Left a hot list from the top 10 without sliding, early for that list, still gone 1 h later. A signal, not proof. Items with hard evidence are labeled Likely censored; the rest Dropped off.",
- "count": 10,
+ "count": 8,
  "cut": {
-  "flagged": 84,
+  "flagged": 86,
   "came back once before": 2,
-  "gone under 60 min": 4,
+  "gone under 60 min": 7,
   "not in the top 10 when it left": 35,
   "slid down before leaving": 1,
-  "on the list a normal length of time": 21,
+  "on the list a normal length of time": 22,
   "inside the list's normal rotation": 2,
-  "still on another hot list": 1,
-  "left with other flagged topics (batch drop)": 4,
+  "still on another hot list": 2,
+  "left with other flagged topics (batch drop)": 3,
   "retitled": 3,
   "topic still on the list": 0,
   "same story as a kept item": 1,
-  "kept": 10
+  "kept": 8
  },
  "items": [
   {
@@ -133,28 +133,6 @@
   {
    "platform": "toutiao",
    "platform_name": "Toutiao 今日头条",
-   "title_zh": "昨夜外围大涨 A股早盘如何应对",
-   "title_en": "Last night there was a huge increase in the outside.",
-   "label": "Dropped off",
-   "label_zh": "已下榜",
-   "evidence_strength": "standard",
-   "peak_rank": 7,
-   "first_seen_et": "Dec 17, 6:35 PM ET",
-   "last_seen_et": "Dec 17, 8:28 PM ET",
-   "first_missing_et": "Dec 17, 8:33 PM ET",
-   "minutes_on_list": 113,
-   "url": "https://www.toutiao.com/trending/7720403648065110579/",
-   "official_line": "No official comment found",
-   "official_line_zh": "未找到官方回应",
-   "evidence": [
-    "Dropped off while hot 热度高时突然消失: peak #7, last ranks #10 → #9 → #8 → #8 → #8 → #8",
-    "Re-check after 10 min 复查: still gone from the list; link check inconclusive at Dec 17, 8:46 PM ET",
-    "Re-check after 1 h 复查: still gone from the list; search link still loads (HTTP 200) at Dec 17, 9:35 PM ET"
-   ]
-  },
-  {
-   "platform": "toutiao",
-   "platform_name": "Toutiao 今日头条",
    "title_zh": "央企高管泄露内幕给准女婿双双获刑",
    "title_en": "Zong Zhang's senior executive has been sentenced to double punishment for leaking information.",
    "label": "Dropped off",
@@ -216,58 +194,6 @@
     "Dropped off while hot 热度高时突然消失: peak #9, last ranks #49 → #9",
     "Re-check after 10 min 复查: still gone from the list; search link still loads (HTTP 200) at Dec 18, 7:48 AM ET",
     "Re-check after 1 h 复查: still gone from the list; search link still loads (HTTP 200) at Dec 18, 8:28 AM ET"
-   ]
-  },
-  {
-   "platform": "toutiao",
-   "platform_name": "Toutiao 今日头条",
-   "title_zh": "苹果收紧Apple账户限制",
-   "title_en": "Apple Tighten Apple Account Limit",
-   "label": "Dropped off",
-   "label_zh": "已下榜",
-   "evidence_strength": "standard",
-   "peak_rank": 9,
-   "first_seen_et": "Dec 17, 7:22 PM ET",
-   "last_seen_et": "Dec 17, 8:05 PM ET",
-   "first_missing_et": "Dec 17, 8:08 PM ET",
-   "minutes_on_list": 43,
-   "url": "https://www.toutiao.com/trending/7720253570893906483/",
-   "official_line": "No official comment found",
-   "official_line_zh": "未找到官方回应",
-   "evidence": [
-    "Dropped off while hot 热度高时突然消失: peak #9, last ranks #9 → #9 → #9 → #9 → #9 → #9",
-    "Re-check after 10 min 复查: still gone from the list; search link still loads (HTTP 200) at Dec 17, 8:20 PM ET",
-    "Re-check after 1 h 复查: still gone from the list; search link still loads (HTTP 200) at Dec 17, 9:11 PM ET",
-    {
-     "type": "Matching entry on a censorship tracker / archive 审查追踪记录",
-     "source": "GreatFire.org",
-     "url": "https://en.greatfire.org/blog/2025/jun/hidden-tariffs-how-apple-and-google-quietly-block-us-businesses-abroad",
-     "published": "2025-06-10"
-    },
-    {
-     "type": "Matching entry on a censorship tracker / archive 审查追踪记录",
-     "source": "GreatFire.org",
-     "url": "https://en.greatfire.org/blog/2020/jul/apple-anticompetition-and-censorship",
-     "published": "2020-07-24"
-    },
-    {
-     "type": "Matching entry on a censorship tracker / archive 审查追踪记录",
-     "source": "GreatFire.org",
-     "url": "https://en.greatfire.org/blog/2019/jun/apple-censoring-tibetan-information-china",
-     "published": "2019-06-10"
-    },
-    {
-     "type": "Matching entry on a censorship tracker / archive 审查追踪记录",
-     "source": "GreatFire.org",
-     "url": "https://en.greatfire.org/blog/2019/jun/report-shines-spotlight-apple’s-censorship-practices-china",
-     "published": "2019-06-05"
-    },
-    {
-     "type": "Matching entry on a censorship tracker / archive 审查追踪记录",
-     "source": "GreatFire.org",
-     "url": "https://en.greatfire.org/blog/2017/nov/about-those-674-apps-apple-censored-china",
-     "published": "2017-11-30"
-    }
    ]
   }
  ]
