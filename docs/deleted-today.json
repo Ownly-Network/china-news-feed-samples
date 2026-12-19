@@ -1,23 +1,23 @@
 {
- "generated_at_et": "2026-12-19 06:07 ET",
+ "generated_at_et": "2026-12-19 08:24 ET",
  "window_hours": 24,
  "label": "dropped off (likely censored when there is hard evidence)",
  "note": "Left a hot list from the top 10 without sliding, early for that list, still gone 1 h later. A signal, not proof. Items with hard evidence are labeled Likely censored; the rest Dropped off.",
- "count": 5,
+ "count": 2,
  "cut": {
-  "flagged": 65,
-  "came back once before": 2,
-  "gone under 60 min": 2,
-  "not in the top 10 when it left": 22,
+  "flagged": 59,
+  "came back once before": 0,
+  "gone under 60 min": 6,
+  "not in the top 10 when it left": 20,
   "slid down before leaving": 1,
-  "on the list a normal length of time": 25,
-  "inside the list's normal rotation": 1,
-  "still on another hot list": 3,
-  "left with other flagged topics (batch drop)": 4,
+  "on the list a normal length of time": 23,
+  "inside the list's normal rotation": 2,
+  "still on another hot list": 0,
+  "left with other flagged topics (batch drop)": 5,
   "retitled": 0,
   "topic still on the list": 0,
   "same story as a kept item": 0,
-  "kept": 5
+  "kept": 2
  },
  "items": [
   {
@@ -43,50 +43,6 @@
    ]
   },
   {
-   "platform": "bilibili",
-   "platform_name": "Bilibili 哔哩哔哩",
-   "title_zh": "马嘉祺B站独家直播",
-   "title_en": "Margarita B is the exclusive.",
-   "label": "Dropped off",
-   "label_zh": "已下榜",
-   "evidence_strength": "standard",
-   "peak_rank": 6,
-   "first_seen_et": "Dec 18, 7:31 AM ET",
-   "last_seen_et": "Dec 18, 8:10 AM ET",
-   "first_missing_et": "Dec 18, 8:15 AM ET",
-   "minutes_on_list": 39,
-   "url": "https://search.bilibili.com/all?keyword=%E9%A9%AC%E5%98%89%E7%A5%BAB%E7%AB%99%E7%8B%AC%E5%AE%B6%E7%9B%B4%E6%92%AD",
-   "official_line": "No official comment found",
-   "official_line_zh": "未找到官方回应",
-   "evidence": [
-    "Dropped off while hot 热度高时突然消失: peak #6, last ranks #6 → #8 → #9",
-    "Re-check after 10 min 复查: still gone from the list; search link still loads (HTTP 200) at Dec 18, 8:28 AM ET",
-    "Re-check after 1 h 复查: still gone from the list; search link still loads (HTTP 200) at Dec 18, 9:20 AM ET"
-   ]
-  },
-  {
-   "platform": "bilibili",
-   "platform_name": "Bilibili 哔哩哔哩",
-   "title_zh": "颉斌斌讲考研考场注意事项",
-   "title_en": "Zhu Bin Bin is talking about the SAT.",
-   "label": "Dropped off",
-   "label_zh": "已下榜",
-   "evidence_strength": "standard",
-   "peak_rank": 7,
-   "first_seen_et": "Dec 18, 6:39 AM ET",
-   "last_seen_et": "Dec 18, 7:11 AM ET",
-   "first_missing_et": "Dec 18, 7:15 AM ET",
-   "minutes_on_list": 32,
-   "url": "https://search.bilibili.com/all?keyword=%E9%A2%89%E6%96%8C%E6%96%8C%E8%AE%B2%E8%80%83%E7%A0%94%E8%80%83%E5%9C%BA%E6%B3%A8%E6%84%8F%E4%BA%8B%E9%A1%B9",
-   "official_line": "No official comment found",
-   "official_line_zh": "未找到官方回应",
-   "evidence": [
-    "Dropped off while hot 热度高时突然消失: peak #7, last ranks #8 → #9 → #9 → #8 → #7",
-    "Re-check after 10 min 复查: still gone from the list; search link still loads (HTTP 200) at Dec 18, 7:28 AM ET",
-    "Re-check after 1 h 复查: still gone from the list; search link still loads (HTTP 200) at Dec 18, 8:18 AM ET"
-   ]
-  },
-  {
    "platform": "baidu",
    "platform_name": "Baidu 百度",
    "title_zh": "#魏牌首款纯电中大型SUV上市#",
@@ -106,28 +62,6 @@
     "Dropped off while hot 热度高时突然消失: peak #9, last ranks #9 → #9 → #9 → #9 → #9 → #9",
     "Re-check after 10 min 复查: still gone from the list; search link still loads (HTTP 200) at Dec 18, 11:18 PM ET",
     "Re-check after 1 h 复查: still gone from the list; search link still loads (HTTP 200) at Dec 19, 12:07 AM ET"
-   ]
-  },
-  {
-   "platform": "toutiao",
-   "platform_name": "Toutiao 今日头条",
-   "title_zh": "媒体：路透社登上蠢货榜榜首不冤",
-   "title_en": "Media: Reuters is on the top of the stupid list.",
-   "label": "Dropped off",
-   "label_zh": "已下榜",
-   "evidence_strength": "standard",
-   "peak_rank": 9,
-   "first_seen_et": "Dec 18, 5:30 AM ET",
-   "last_seen_et": "Dec 18, 7:21 AM ET",
-   "first_missing_et": "Dec 18, 7:25 AM ET",
-   "minutes_on_list": 110,
-   "url": "https://www.toutiao.com/trending/7720498485074280998/",
-   "official_line": "No official comment found",
-   "official_line_zh": "未找到官方回应",
-   "evidence": [
-    "Dropped off while hot 热度高时突然消失: peak #9, last ranks #49 → #9",
-    "Re-check after 10 min 复查: still gone from the list; search link still loads (HTTP 200) at Dec 18, 7:48 AM ET",
-    "Re-check after 1 h 复查: still gone from the list; search link still loads (HTTP 200) at Dec 18, 8:28 AM ET"
    ]
   }
  ]
